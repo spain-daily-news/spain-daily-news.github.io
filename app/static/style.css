@@ -21,7 +21,9 @@
   --tinta-3: #6f747c;
   --linea: #e5e1d8;
   --linea-2: #d6d1c5;
-  --suave: #efece5;
+  --suave: #ebe8e0;
+  --seleccion: #ffffff;
+  --linea-sel: #e5e1d8;
   --marca: #1f3a5f;
   --enlace: #1f4f8a;
   --normas: #2563eb;
@@ -48,7 +50,9 @@
     --tinta-3: #8d939c;
     --linea: #2a2e34;
     --linea-2: #3a3f47;
-    --suave: #22262b;
+    --suave: #1d2024;
+    --seleccion: #3a4049;
+    --linea-sel: #4a515b;
     --marca: #e6edf7;
     --enlace: #8fb6ec;
     --normas: #7aa7ff;
@@ -158,18 +162,23 @@ body.vista-guia .filtros { display: none; }
   flex: 1; min-width: 0; display: grid; grid-template-columns: repeat(4, 1fr);
   background: var(--suave); border-radius: 10px; padding: 3px;
 }
+.segmento label { display: flex; }
 .segmento span {
-  display: block; text-align: center; cursor: pointer; white-space: nowrap;
+  flex: 1; display: flex; align-items: center; justify-content: center; cursor: pointer; white-space: nowrap;
   font-size: .82rem; font-weight: 500; color: var(--tinta-3); padding: 5px 2px; border-radius: 8px;
 }
-.segmento input:checked + span { background: var(--papel); color: var(--tinta); box-shadow: var(--sombra), 0 0 0 1px var(--linea); }
-.orden select {
-  height: 100%; font: inherit; font-size: .82rem; font-weight: 500; color: var(--tinta-2); cursor: pointer;
-  background: var(--suave); border: 0; border-radius: 10px; padding: 0 28px 0 12px;
-  appearance: none; -webkit-appearance: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%236f747c'%3E%3Cpath d='M7 10l5 5 5-5z'/%3E%3C/svg%3E");
-  background-repeat: no-repeat; background-position: right 6px center; background-size: 18px;
+.segmento span:hover { color: var(--tinta-2); }
+.segmento input:checked + span {
+  background: var(--seleccion); color: var(--tinta); font-weight: 600;
+  box-shadow: var(--sombra), 0 0 0 1px var(--linea-sel);
 }
+.orden {
+  display: inline-flex; align-items: center; gap: 6px; flex: none; cursor: pointer;
+  font: 500 .82rem var(--sans); color: var(--tinta-2);
+  background: var(--suave); border: 0; border-radius: 10px; padding: 0 14px;
+}
+.orden:hover { color: var(--tinta); }
+.orden svg { color: var(--tinta-3); }
 
 /* ============ Feed ============ */
 .feed { padding-bottom: 8px; }

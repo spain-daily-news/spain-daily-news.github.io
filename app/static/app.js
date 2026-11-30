@@ -78,7 +78,7 @@ function sincronizarFormulario() {
   const tipo = f.querySelector(`input[name=tipo][value="${estado.tipo}"]`);
   if (tipo) tipo.checked = true;
   f.querySelector(`input[name=dias][value="${estado.dias}"]`).checked = true;
-  f.orden.value = estado.orden;
+  $("#orden-texto").textContent = estado.orden === "antiguas" ? "Antiguas" : "Recientes";
 }
 
 // ---------- filtrado ----------
@@ -245,7 +245,11 @@ async function iniciar() {
     if (e.target.name === "q") return;
     estado.tipo = f.tipo.value;
     estado.dias = Number(f.dias.value);
-    estado.orden = f.orden.value;
+    actualizar();
+  });
+  $("#orden").addEventListener("click", () => {
+    estado.orden = estado.orden === "recientes" ? "antiguas" : "recientes";
+    sincronizarFormulario();
     actualizar();
   });
   let espera;

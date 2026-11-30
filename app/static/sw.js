@@ -1,11 +1,11 @@
 // Service worker (rutas relativas: funciona en usuario.github.io/daily-news/ y en un dominio propio)
 //  - estáticos: cache-first (cambian con la versión)
 //  - página y noticias.json: network-first, con la última copia si no hay red
-const VERSION = "v11";
+const VERSION = "v12";
 const STATIC_CACHE = `static-${VERSION}`;
 const PAGES_CACHE = `pages-${VERSION}`;
 const PRECACHE = [
-  "static/style.css?v=11", "static/app.js?v=11", "static/icon-192.png",
+  "static/style.css?v=12", "static/app.js?v=12", "static/icon-192.png",
   "static/fonts/inter.woff2", "static/fonts/source-serif-4.woff2",
 ];
 

@@ -17,8 +17,8 @@
   <meta name="apple-mobile-web-app-title" content="Noticias">
   <link rel="preload" href="static/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="static/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="static/style.css?v=11">
-  <script src="static/app.js?v=11" defer></script>
+  <link rel="stylesheet" href="static/style.css?v=12">
+  <script src="static/app.js?v=12" defer></script>
 </head>
 <body>
 <header class="cabecera">
@@ -61,13 +61,10 @@
         <label><input type="radio" name="dias" value="30"><span>30 días</span></label>
         <label><input type="radio" name="dias" value="0"><span>Todo</span></label>
       </div>
-      <label class="orden">
-        <span class="sr">Orden</span>
-        <select name="orden" aria-label="Orden">
-          <option value="recientes">Recientes</option>
-          <option value="antiguas">Antiguas</option>
-        </select>
-      </label>
+      <button type="button" class="orden" id="orden" title="Cambiar el orden">
+        <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M16 17.01V10h-2v7.01h-3L15 21l4-3.99h-3ZM9 3 5 6.99h3V14h2V6.99h3L9 3Z"/></svg>
+        <span id="orden-texto">Recientes</span>
+      </button>
     </div>
   </form>
 
