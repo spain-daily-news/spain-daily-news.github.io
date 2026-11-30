@@ -1,5 +1,5 @@
 from app.presentacion import partir_titulo
-from app.web import capitalizar
+from app.presentacion import capitalizar
 
 
 def test_real_decreto():

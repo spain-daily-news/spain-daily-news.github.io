@@ -20,7 +20,8 @@ from pathlib import Path
 
 import httpx
 
-from . import config, db, textos
+from . import config, textos
+from .models import tipo_de
 from .sources import boe, moncloa
 
 log = logging.getLogger("preparar")
@@ -42,7 +43,7 @@ def preparar_dia(client: httpx.Client, fecha: date, items: list, existente: dict
     previos = (existente or {}).get("items", {})
     lista = []
     for n, it in enumerate(items, 1):
-        tipo = db.tipo_de(it.fuente, it.seccion)
+        tipo = tipo_de(it.fuente, it.seccion)
         entrada = {
             "id": it.id, "tipo": tipo, "titulo": it.titulo, "organismo": it.organismo,
             "url": it.url, "resumen_oficial": it.resumen or None,

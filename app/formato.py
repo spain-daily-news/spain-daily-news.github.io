@@ -19,6 +19,33 @@ MAX_PALABRAS_RESUMEN = 60
 MAX_PALABRAS_TITULAR = 20
 
 
+def aplicar(datos: dict, ids_dia: set[str]) -> tuple[dict, dict | None]:
+    """Se queda solo con lo que cuadra con las publicaciones del día.
+
+    Devuelve ({id: {resumen, puntos, relevancia}}, {titular, puntos} | None). Las citas a ids
+    desconocidos se quitan y los puntos sin ninguna cita válida se descartan.
+    """
+    items = {}
+    for item_id, r in (datos.get("items") or {}).items():
+        if (item_id in ids_dia and isinstance(r, dict) and r.get("relevancia") in RELEVANCIAS
+                and isinstance(r.get("resumen"), str) and r["resumen"].strip()):
+            puntos = [p.strip() for p in r.get("puntos") or [] if isinstance(p, str) and p.strip()]
+            items[item_id] = {"resumen": r["resumen"].strip(), "puntos": puntos[:MAX_PUNTOS_ITEM],
+                              "relevancia": r["relevancia"]}
+    dia = datos.get("dia") or {}
+    puntos = []
+    for p in dia.get("puntos") or []:
+        if not isinstance(p, dict):
+            continue
+        fuentes = [f for f in dict.fromkeys(p.get("fuentes") or []) if f in ids_dia]
+        if fuentes and isinstance(p.get("texto"), str) and p["texto"].strip():
+            puntos.append({"texto": p["texto"].strip(), "fuentes": fuentes})
+    titular = dia.get("titular")
+    if puntos and isinstance(titular, str) and titular.strip():
+        return items, {"titular": titular.strip(), "puntos": puntos}
+    return items, None
+
+
 def _palabras(s: str) -> int:
     return len(s.split())
 

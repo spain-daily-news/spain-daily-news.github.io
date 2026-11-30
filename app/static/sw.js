@@ -1,14 +1,10 @@
-// Service worker mínimo:
+// Service worker (rutas relativas: funciona en usuario.github.io/daily-news/ y en un dominio propio)
 //  - estáticos: cache-first (cambian con la versión)
-//  - páginas y /feed: network-first, con la última copia guardada si no hay red
-const VERSION = "v5";
+//  - página y noticias.json: network-first, con la última copia si no hay red
+const VERSION = "v6";
 const STATIC_CACHE = `static-${VERSION}`;
 const PAGES_CACHE = `pages-${VERSION}`;
-const PRECACHE = [
-  "/static/style.css?v=5",
-  "/static/htmx.min.js",
-  "/static/icon-192.png",
-];
+const PRECACHE = ["static/style.css?v=6", "static/app.js?v=6", "static/icon-192.png"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(STATIC_CACHE).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
@@ -27,7 +23,7 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(req.url);
   if (req.method !== "GET" || url.origin !== location.origin) return;
 
-  if (url.pathname.startsWith("/static/")) {
+  if (url.pathname.includes("/static/")) {
     event.respondWith(
       caches.match(req).then((hit) => hit || fetch(req).then((res) => {
         const copy = res.clone();
@@ -38,18 +34,19 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  if (req.mode === "navigate" || url.pathname === "/feed") {
+  if (req.mode === "navigate" || url.pathname.endsWith("/noticias.json")) {
+    // Todas las navegaciones comparten una copia (la URL lleva los filtros en ?query)
+    const clave = req.mode === "navigate" ? new URL("./", location).href : req;
     event.respondWith(
       fetch(req)
         .then((res) => {
-          // No guardar redirecciones (p. ej. al login de Cloudflare Access)
-          if (res.ok && !res.redirected) {
+          if (res.ok) {
             const copy = res.clone();
-            caches.open(PAGES_CACHE).then((c) => c.put(req, copy));
+            caches.open(PAGES_CACHE).then((c) => c.put(clave, copy));
           }
           return res;
         })
-        .catch(() => caches.match(req).then((hit) => hit || caches.match("/")))
+        .catch(() => caches.match(clave))
     );
   }
 });

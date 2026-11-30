@@ -38,6 +38,19 @@ def _mayuscula(s: str) -> str:
     return s[:1].upper() + s[1:]
 
 
+MINUSCULAS = {"de", "del", "la", "las", "el", "los", "y", "e", "a", "en", "para", "con", "por"}
+
+
+def capitalizar(texto: str) -> str:
+    """'MINISTERIO DE HACIENDA' -> 'Ministerio de Hacienda' (solo las palabras en mayúsculas)."""
+    palabras = texto.split(" ")
+    for i, w in enumerate(palabras):
+        if w.isupper():
+            low = w.lower()
+            palabras[i] = low if i and low in MINUSCULAS else low.capitalize()
+    return " ".join(palabras)
+
+
 def partir_titulo(titulo: str) -> Titulo:
     if m := _LEY.match(titulo):
         tipo = m["ref"].rsplit(" ", 1)[0]  # "Ley Orgánica"

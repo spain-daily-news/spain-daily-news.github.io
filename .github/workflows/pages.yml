@@ -1,0 +1,95 @@
+name: Pages
+
+on:
+  schedule:
+    # 08:00 UTC = 09:00 en Madrid (10:00 en verano). Va después de la tarea programada de
+    # Claude Code que escribe los resúmenes (07:00 UTC) para incluirlos el mismo día.
+    - cron: "0 8 * * *"
+  workflow_dispatch:
+    inputs:
+      dias:
+        description: "Días de BOE que se revisan (30 para cargar historial)"
+        default: "3"
+  push:
+    branches: ["main"]
+    paths-ignore:
+      - "**.md"
+
+permissions:
+  contents: write   # guardar el historial en la rama "datos"
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Dependencias y tests
+        run: |
+          pip install -q -r requirements.txt pytest
+          pytest -q
+
+      - name: Preparar rama de datos
+        run: |
+          if git ls-remote --exit-code --heads origin datos >/dev/null; then
+            git fetch -q origin datos
+            git worktree add -q -B datos ../rama-datos origin/datos
+          else
+            git worktree add -q --detach ../rama-datos
+            cd ../rama-datos
+            git checkout -q --orphan datos
+            git rm -rq --cached . && git clean -fdq
+          fi
+
+      - name: Recoger publicaciones
+        run: python -m app.recoger --datos ../rama-datos/datos --dias "${{ inputs.dias || '3' }}"
+
+      - name: Guardar historial
+        working-directory: ../rama-datos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Sin publicaciones nuevas"
+          else
+            git commit -q -m "Datos $(date -u +%Y-%m-%d)"
+            git push -q origin HEAD:datos
+          fi
+
+      - name: Traer resúmenes
+        run: |
+          if git ls-remote --exit-code --heads origin claude/resumenes >/dev/null; then
+            git fetch -q origin claude/resumenes
+            git worktree add -q --detach ../rama-resumenes origin/claude/resumenes
+          else
+            echo "Aún no hay resúmenes publicados"
+          fi
+
+      - name: Generar sitio
+        run: python -m app.sitio --datos ../rama-datos/datos --resumenes ../rama-resumenes/resumenes --salida _site
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
