@@ -96,3 +96,4 @@ def test_sin_credenciales_no_hace_nada(monkeypatch):
     monkeypatch.delenv("ANTHROPIC_API_KEY", raising=False)
     monkeypatch.delenv("ANTHROPIC_AUTH_TOKEN", raising=False)
     assert config.resumenes_activos() is False
+    assert config.modo_resumenes() == "repo"  # sin API key, se importan del repo

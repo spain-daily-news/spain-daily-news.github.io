@@ -36,8 +36,18 @@ TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "")
 # Solo se notifican elementos con nivel <= este valor
 TELEGRAM_NIVEL_MAX = int(os.getenv("TELEGRAM_NIVEL_MAX", "2"))
 
-# ---------- Resúmenes con IA (se activan si hay credenciales de la API de Claude) ----------
-RESUMENES = os.getenv("RESUMENES", "auto")  # auto | on | off
+# ---------- Resúmenes con IA ----------
+# De dónde salen los resúmenes:
+#   repo -> los escribe una tarea programada de Claude Code (incluida en la suscripción) y se
+#           importan desde la rama claude/resumenes del repo
+#   api  -> la propia app llama a la API de Claude (requiere ANTHROPIC_API_KEY, de pago)
+#   auto -> api si hay credenciales de la API, si no repo
+#   off  -> sin resúmenes
+RESUMENES = os.getenv("RESUMENES", "auto")
+RESUMENES_REPO_URL = os.getenv(
+    "RESUMENES_REPO_URL",
+    "https://raw.githubusercontent.com/r-dvl/daily-news/claude/resumenes/resumenes/{fecha}.json",
+)
 RESUMEN_MODELO = os.getenv("RESUMEN_MODELO", "claude-haiku-5-5")  # resumen de cada noticia
 RESUMEN_DIA_MODELO = os.getenv("RESUMEN_DIA_MODELO", "claude-opus-5-5")  # resumen del día
 # Qué tipos se resumen uno a uno (los nombramientos se entienden con el título)
@@ -47,9 +57,15 @@ RESUMEN_MAX_POR_EJECUCION = int(os.getenv("RESUMEN_MAX_POR_EJECUCION", "50"))  #
 RESUMEN_MAX_CARACTERES = int(os.getenv("RESUMEN_MAX_CARACTERES", "300000"))  # ~75k tokens por documento
 
 
+def modo_resumenes() -> str:
+    """'api', 'repo' u 'off'."""
+    if RESUMENES in ("api", "repo", "off"):
+        return RESUMENES
+    if RESUMENES == "on":  # valor antiguo
+        return "api"
+    return "api" if (os.getenv("ANTHROPIC_API_KEY") or os.getenv("ANTHROPIC_AUTH_TOKEN")) else "repo"
+
+
 def resumenes_activos() -> bool:
-    if RESUMENES == "off":
-        return False
-    if RESUMENES == "on":
-        return True
-    return bool(os.getenv("ANTHROPIC_API_KEY") or os.getenv("ANTHROPIC_AUTH_TOKEN"))
+    """Si la app debe llamar ella misma a la API de Claude."""
+    return modo_resumenes() == "api"

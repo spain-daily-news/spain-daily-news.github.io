@@ -57,14 +57,23 @@ kubectl -n daily-news exec deploy/daily-news -- python -m app.ingest boe --dias 
 
 ## Resúmenes con IA
 
-Si el entorno tiene `ANTHROPIC_API_KEY`, cada ejecución de la ingesta:
+Hay dos formas de generarlos (variable `RESUMENES`):
+
+- **`repo` (por defecto sin API key, sin coste extra):** una tarea programada de Claude Code
+  (incluida en la suscripción) sigue [TAREA_RESUMENES.md](TAREA_RESUMENES.md) cada mañana:
+  `app.preparar` descarga lo pendiente, Claude escribe los resúmenes, `app.validar` los comprueba
+  y `scripts/rama_resumenes.sh` los publica en la rama `claude/resumenes`. La ingesta de la app
+  los importa desde ahí (`app.importar`) y vuelve a validar las citas.
+- **`api`:** la propia app llama a la API de Claude (de pago, requiere `ANTHROPIC_API_KEY`):
+
+Con `RESUMENES=api`, cada ejecución de la ingesta:
 
 1. Resume una a una las **normas** del BOE y los **resúmenes del Consejo de Ministros** a partir del texto oficial completo (XML del BOE / página de La Moncloa). Los nombramientos no se resumen: el título ya lo dice.
 2. Genera el **resumen del día** con todas las publicaciones de ese día. Cada punto cita las publicaciones en las que se basa; los puntos sin una cita válida se descartan. Se regenera si llegan publicaciones nuevas ese día.
 
 | Variable | Por defecto | |
 |---|---|---|
-| `RESUMENES` | `auto` | `auto` (si hay API key), `on`, `off` |
+| `RESUMENES` | `auto` | `repo`, `api`, `off`; `auto` = `api` si hay API key, si no `repo` |
 | `RESUMEN_MODELO` | `claude-haiku-5-5` | Modelo para cada noticia |
 | `RESUMEN_DIA_MODELO` | `claude-opus-5-5` | Modelo para el resumen del día |
 | `RESUMEN_TIPOS` | `normas,consejo` | Tipos que se resumen uno a uno |

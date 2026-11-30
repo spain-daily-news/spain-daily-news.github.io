@@ -13,7 +13,7 @@ from datetime import datetime, timezone
 
 import httpx
 
-from . import config, db, notify, resumen
+from . import config, db, importar, notify, resumen
 from .sources import FUENTES, boe
 
 log = logging.getLogger("ingest")
@@ -57,9 +57,13 @@ def main(argv: list[str]) -> int:
                     db.registrar_ejecucion(conn, nombre, inicio, False, 0, repr(e))
         if not args.sin_resumenes:
             try:
-                resumen.procesar(client)
+                modo = config.modo_resumenes()
+                if modo == "api":
+                    resumen.procesar(client)
+                elif modo == "repo":
+                    importar.procesar(client)
             except Exception:
-                log.exception("Error generando resúmenes")
+                log.exception("Error con los resúmenes")
         try:
             notify.telegram(client, todos_nuevos)
         except Exception:
