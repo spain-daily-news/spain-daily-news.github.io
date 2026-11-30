@@ -170,9 +170,22 @@ function actualizar() {
   pintar();
 }
 
+// ---------- pestañas (Noticias / Guía), con el hash de la URL ----------
+
+function mostrarVista() {
+  const vista = location.hash === "#guia" ? "guia" : "feed";
+  $("#feed").hidden = vista !== "feed";
+  $("#vista-guia").hidden = vista !== "guia";
+  document.body.classList.toggle("vista-guia", vista === "guia");
+  document.querySelectorAll(".tab").forEach((t) => t.classList.toggle("activa", t.dataset.vista === vista));
+  scrollTo(0, 0);
+}
+addEventListener("hashchange", mostrarVista);
+
 // ---------- arranque ----------
 
 async function iniciar() {
+  mostrarVista();
   leerURL();
   sincronizarFormulario();
   const f = $("#filtros");
