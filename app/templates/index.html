@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Cambios políticos</title>
+  <title>Noticias</title>
   <meta name="description" content="Cambios políticos en España desde fuentes oficiales">
   <meta name="theme-color" content="#1f3a5f">
   <meta name="color-scheme" content="light dark">
@@ -14,7 +14,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="Política">
+  <meta name="apple-mobile-web-app-title" content="Noticias">
   <link rel="stylesheet" href="/static/style.css?v=5">
   <script src="/static/htmx.min.js" defer></script>
 </head>
@@ -23,7 +23,7 @@
   <div class="topbar-in">
     <img src="/static/icon-192.png" alt="" class="logo" width="32" height="32">
     <div class="titulo">
-      <h1>Cambios políticos</h1>
+      <h1>Noticias</h1>
       <p class="estado {{ '' if estado.ok else 'ko' }}"
          title="{% for e in estado.ejecuciones %}{{ FUENTES.get(e.fuente, e.fuente) }}: {{ e.inicio[:16].replace('T', ' ') }} UTC {{ 'OK' if e.ok else 'ERROR ' ~ e.error }}&#10;{% endfor %}">
         <span class="punto"></span>

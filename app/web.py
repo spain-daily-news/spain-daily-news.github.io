@@ -157,8 +157,8 @@ def feed(
 def manifest() -> JSONResponse:
     return JSONResponse(
         {
-            "name": "Cambios políticos en España",
-            "short_name": "Política",
+            "name": "Noticias",
+            "short_name": "Noticias",
             "description": "Cambios políticos en España desde fuentes oficiales",
             "lang": "es",
             "start_url": "/",
