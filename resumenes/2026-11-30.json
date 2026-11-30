@@ -1,0 +1,104 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {
+  "boe:BOE-A-2026-25082": {
+   "resumen": "Un real decreto modifica la regulación del tabaco para incluir por primera vez las bolsas de nicotina y los productos de hierbas calentadas, y regula los cigarrillos electrónicos, también los que no llevan nicotina.",
+   "puntos": [
+    "Entra en vigor el día siguiente al de su publicación",
+    "Los cigarrillos electrónicos ya comercializados deben notificarse en seis meses desde la entrada en vigor",
+    "Productos con el etiquetado anterior pueden fabricarse 10 meses y comercializarse hasta 18 meses después",
+    "Bolsas de nicotina y productos de hierbas calentadas también tienen esos plazos"
+   ],
+   "relevancia": "alta"
+  },
+  "boe:BOE-A-2026-25083": {
+   "resumen": "Una orden ejecuta una sentencia del Tribunal Supremo e incorpora al precio de referencia del gas natural en Canarias y Melilla el coste de transporte marítimo y puesta en puerto.",
+   "puntos": [
+    "Valor transitorio del componente: 9,8744 euros/MWh",
+    "Se fijará después por resolución de la Secretaría de Estado de Energía",
+    "Entra en vigor el día siguiente al de su publicación"
+   ],
+   "relevancia": "media"
+  }
+ },
+ "dia": {
+  "titular": "Nueva regulación del tabaco con bolsas de nicotina y vapeadores sin nicotina; precio del gas en Canarias.",
+  "puntos": [
+   {
+    "texto": "Un real decreto modifica la regulación de productos del tabaco: regula por primera vez desde la salud pública las bolsas de nicotina y los productos de hierbas calentadas, y extiende las normas a los cigarrillos electrónicos sin nicotina. Según el texto, desarrolla una medida del Plan Integral de Prevención y Control del Tabaquismo 2024-2027.",
+    "fuentes": [
+     "boe:BOE-A-2026-25082"
+    ]
+   },
+   {
+    "texto": "Una orden del Ministerio para la Transición Ecológica incorpora el coste de transporte marítimo y puesta en puerto al precio de referencia del gas natural en Canarias y Melilla, en cumplimiento de una sentencia del Tribunal Supremo. Fija con carácter transitorio 9,8744 euros/MWh.",
+    "fuentes": [
+     "boe:BOE-A-2026-25083"
+    ]
+   },
+   {
+    "texto": "Se publican numerosos nombramientos y destinos de personal funcionario, entre ellos del Instituto Nacional de Toxicología y Ciencias Forenses, y miembros del Consejo Escolar del Estado y del Consejo Consultivo de la Agencia Española de Seguridad Alimentaria y Nutrición.",
+    "fuentes": [
+     "boe:BOE-A-2026-25084",
+     "boe:BOE-A-2026-25085",
+     "boe:BOE-A-2026-25091",
+     "boe:BOE-A-2026-25095",
+     "boe:BOE-A-2026-25098",
+     "boe:BOE-A-2026-25099"
+    ]
+   },
+   {
+    "texto": "También se publican nombramientos de catedráticos y profesorado titular en universidades como Carlos III, La Laguna, Sevilla, Granada o Málaga, además de un cese en el Instituto Social de las Fuerzas Armadas.",
+    "fuentes": [
+     "boe:BOE-A-2026-25101",
+     "boe:BOE-A-2026-25102",
+     "boe:BOE-A-2026-25104",
+     "boe:BOE-A-2026-25107",
+     "boe:BOE-A-2026-25109",
+     "boe:BOE-A-2026-25114",
+     "boe:BOE-A-2026-25088"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-11-30",
+ "ids": [
+  "boe:BOE-A-2026-25082",
+  "boe:BOE-A-2026-25083",
+  "boe:BOE-A-2026-25084",
+  "boe:BOE-A-2026-25085",
+  "boe:BOE-A-2026-25086",
+  "boe:BOE-A-2026-25087",
+  "boe:BOE-A-2026-25088",
+  "boe:BOE-A-2026-25089",
+  "boe:BOE-A-2026-25090",
+  "boe:BOE-A-2026-25091",
+  "boe:BOE-A-2026-25092",
+  "boe:BOE-A-2026-25093",
+  "boe:BOE-A-2026-25094",
+  "boe:BOE-A-2026-25095",
+  "boe:BOE-A-2026-25096",
+  "boe:BOE-A-2026-25097",
+  "boe:BOE-A-2026-25098",
+  "boe:BOE-A-2026-25099",
+  "boe:BOE-A-2026-25100",
+  "boe:BOE-A-2026-25101",
+  "boe:BOE-A-2026-25102",
+  "boe:BOE-A-2026-25103",
+  "boe:BOE-A-2026-25104",
+  "boe:BOE-A-2026-25105",
+  "boe:BOE-A-2026-25106",
+  "boe:BOE-A-2026-25107",
+  "boe:BOE-A-2026-25108",
+  "boe:BOE-A-2026-25109",
+  "boe:BOE-A-2026-25110",
+  "boe:BOE-A-2026-25111",
+  "boe:BOE-A-2026-25112",
+  "boe:BOE-A-2026-25113",
+  "boe:BOE-A-2026-25114",
+  "boe:BOE-A-2026-25115",
+  "boe:BOE-A-2026-25116",
+  "boe:BOE-A-2026-25117",
+  "boe:BOE-A-2026-25118"
+ ]
+}
