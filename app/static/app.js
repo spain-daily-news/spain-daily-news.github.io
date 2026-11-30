@@ -2,34 +2,40 @@
 // y "cargar más". Todo en el navegador; la web es estática (GitHub Pages).
 "use strict";
 
-const PAGINA = 30;
+const PAGINA = 20; // bloques por página (una tarjeta o un grupo de nombramientos)
+const MAX_CITAS = 3;
 const TIPOS = { normas: "Normas", nombramientos: "Nombramientos", consejo: "Consejo de Ministros", parlamento: "Parlamento" };
 const ORDEN_TIPO = { consejo: 0, parlamento: 1, normas: 2, nombramientos: 3 };
+const ENLACE_PRINCIPAL = { boe: "Leer en el BOE", senado: "Ver tramitación", moncloa: "Ver en La Moncloa" };
 const DIAS = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"];
 const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
                "septiembre", "octubre", "noviembre", "diciembre"];
 const ICONO = {
-  externo: '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7ZM19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7Z"/></svg>',
-  pdf: '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6Zm4 18H6V4h7v5h5v11ZM8 12h8v2H8v-2Zm0 4h8v2H8v-2Z"/></svg>',
-  enlace: '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M3.9 12a3.1 3.1 0 0 1 3.1-3.1h4V7H7a5 5 0 0 0 0 10h4v-1.9H7A3.1 3.1 0 0 1 3.9 12ZM8 13h8v-2H8v2Zm9-6h-4v1.9h4a3.1 3.1 0 0 1 0 6.2h-4V17h4a5 5 0 0 0 0-10Z"/></svg>',
-  vacio: '<svg viewBox="0 0 24 24" width="48" height="48" aria-hidden="true"><path fill="currentColor" d="M20 3H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Zm0 16H4V5h16v14ZM6 7h12v3H6V7Zm0 5h5v2H6v-2Zm0 3h5v2H6v-2Zm7-3h5v5h-5v-5Z"/></svg>',
+  externo: '<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path fill="currentColor" d="M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7ZM19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7Z"/></svg>',
+  vacio: '<svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true"><path fill="currentColor" d="M20 3H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Zm0 16H4V5h16v14ZM6 7h12v3H6V7Zm0 5h5v2H6v-2Zm0 3h5v2H6v-2Zm7-3h5v5h-5v-5Z"/></svg>',
 };
 
 const $ = (sel) => document.querySelector(sel);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const normalizar = (s) => String(s ?? "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+const plural = (n, uno, varios) => `${n} ${n === 1 ? uno : varios}`;
 
 // "Hoy" según la hora de Madrid, como YYYY-MM-DD
 const hoyMadrid = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Madrid" }).format(new Date());
 const restarDias = (iso, n) => { const d = new Date(iso + "T12:00:00Z"); d.setUTCDate(d.getUTCDate() - n); return d.toISOString().slice(0, 10); };
 
-function fechaHumana(iso) {
+function fechaLarga(iso) {
+  const d = new Date(iso + "T12:00:00Z");
+  let t = `${DIAS[d.getUTCDay()]}, ${d.getUTCDate()} de ${MESES[d.getUTCMonth()]}`;
+  if (iso.slice(0, 4) !== hoyMadrid().slice(0, 4)) t += ` de ${iso.slice(0, 4)}`;
+  return t;
+}
+
+function fechaTitulo(iso) {
   const hoy = hoyMadrid();
   if (iso === hoy) return "Hoy";
   if (iso === restarDias(hoy, 1)) return "Ayer";
-  const d = new Date(iso + "T12:00:00Z");
-  let t = `${DIAS[d.getUTCDay()]} ${d.getUTCDate()} de ${MESES[d.getUTCMonth()]}`;
-  if (iso.slice(0, 4) !== hoy.slice(0, 4)) t += ` de ${iso.slice(0, 4)}`;
+  const t = fechaLarga(iso);
   return t.charAt(0).toUpperCase() + t.slice(1);
 }
 
@@ -63,13 +69,14 @@ function escribirURL() {
   if (estado.dias !== 7) p.set("dias", estado.dias);
   if (estado.orden !== "recientes") p.set("orden", estado.orden);
   const qs = p.toString();
-  history.replaceState(null, "", qs ? `?${qs}` : location.pathname);
+  history.replaceState(null, "", (qs ? `?${qs}` : location.pathname) + location.hash);
 }
 
 function sincronizarFormulario() {
   const f = $("#filtros");
   f.q.value = estado.q;
-  f.querySelector(`input[name=tipo][value="${estado.tipo}"]`).checked = true;
+  const tipo = f.querySelector(`input[name=tipo][value="${estado.tipo}"]`);
+  if (tipo) tipo.checked = true;
   f.querySelector(`input[name=dias][value="${estado.dias}"]`).checked = true;
   f.orden.value = estado.orden;
 }
@@ -90,75 +97,120 @@ function filtrar() {
   });
   const dir = estado.orden === "antiguas" ? 1 : -1;
   filtrados.sort((a, b) => (a.fecha < b.fecha ? -dir : a.fecha > b.fecha ? dir : 0)
-    || ORDEN_TIPO[a.tipo] - ORDEN_TIPO[b.tipo] || (a.id < b.id ? -1 : 1));
+    || ORDEN_TIPO[a.tipo] - ORDEN_TIPO[b.tipo]
+    || (b.ia?.relevancia === "alta") - (a.ia?.relevancia === "alta")
+    || (a.id < b.id ? -1 : 1));
+}
+
+// Agrupa por día. En la vista general (sin tipo ni búsqueda), los nombramientos de cada día
+// se juntan en un único bloque desplegable.
+function bloques() {
+  const agrupar = !estado.tipo && !estado.q;
+  const dias = [];
+  for (const it of filtrados) {
+    let dia = dias[dias.length - 1];
+    if (!dia || dia.fecha !== it.fecha) dias.push(dia = { fecha: it.fecha, total: 0, bloques: [], cargos: null });
+    dia.total++;
+    if (agrupar && it.tipo === "nombramientos") {
+      if (!dia.cargos) dia.bloques.push(dia.cargos = { grupo: [] });
+      dia.cargos.grupo.push(it);
+    } else {
+      dia.bloques.push({ item: it });
+    }
+  }
+  return dias;
 }
 
 // ---------- pintado ----------
 
-function htmlResumenDia(fecha) {
+function htmlEsencial(fecha) {
   const rd = datos.dias[fecha];
-  if (!rd || estado.q) return "";
-  const MAX_CITAS = 3;
+  if (!rd || estado.q || estado.tipo) return "";
   const puntos = rd.puntos.map((p) => {
     const citas = p.fuentes.slice(0, MAX_CITAS).map((f) =>
       `<a class="cita" href="${esc(f.url)}" target="_blank" rel="noopener" title="${esc(f.titulo)}">${esc(f.fuente)}</a>`).join("");
     const resto = p.fuentes.length - MAX_CITAS;
     const mas = resto > 0
-      ? `<span class="cita" title="${esc(p.fuentes.slice(MAX_CITAS).map((f) => f.titulo).join("\n"))}">+${resto}</span>` : "";
-    return `<li>${esc(p.texto)}${citas}${mas}</li>`;
+      ? `<span class="cita cita-mas" title="${esc(p.fuentes.slice(MAX_CITAS).map((f) => f.titulo).join("\n"))}">+${resto}</span>` : "";
+    return `<li><span>${esc(p.texto)}</span> <span class="citas">${citas}${mas}</span></li>`;
   }).join("");
-  return `<section class="resumen-dia" aria-label="Resumen del día">
-    <p class="ia-etiqueta">✦ Resumen del día</p>
+  return `<section class="esencial" aria-label="Lo esencial del día">
+    <p class="esencial-et">Lo esencial <span class="marca-ia">Resumen IA</span></p>
     <h3>${esc(rd.titular)}</h3>
-    <ul>${puntos}</ul>
-    <p class="ia-nota">Generado con IA a partir de las publicaciones oficiales del día. Comprueba los detalles en las fuentes enlazadas.</p>
+    <ol>${puntos}</ol>
+    <p class="nota-ia">Generado con IA a partir de las publicaciones oficiales del día. Comprueba los detalles en las fuentes enlazadas.</p>
   </section>`;
 }
 
-function htmlTarjeta(it) {
-  const extra = Object.entries(it.extra || {}).map(([nombre, url]) =>
-    `<a class="btn" href="${esc(url)}" target="_blank" rel="noopener" title="${esc(nombre)}">${nombre === "PDF" || url.endsWith(".pdf") ? ICONO.pdf : ICONO.enlace}<span>${esc(nombre)}</span></a>`).join("");
+function htmlNota(it) {
+  const [refNombre, refFecha] = (it.ref || "").split(" · ");
+  const antetitulo = `<i class="dot"></i>${esc(TIPOS[it.tipo])}${refNombre ? `<span class="sep">·</span><span class="ref">${esc(refNombre)}</span>` : ""}`;
+  const etiquetas = `<span class="nivel n${it.nivel}">${esc(datos.niveles[it.nivel] || "")}</span>`
+    + (it.ia?.relevancia === "alta" ? '<span class="destacado">Destacado</span>' : "");
+
   let cuerpo = "";
   if (it.ia) {
-    const puntos = it.ia.puntos.length ? `<ul>${it.ia.puntos.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>` : "";
-    cuerpo = `<div class="ia"><p class="ia-etiqueta">✦ Resumen IA</p><p>${esc(it.ia.resumen)}</p>${puntos}</div>`;
+    cuerpo = `<p class="cuerpo"><span class="marca-ia">IA</span>${esc(it.ia.resumen)}</p>`;
+    if (it.ia.puntos.length) {
+      cuerpo += `<details class="puntos"><summary>Puntos clave <span class="n">${it.ia.puntos.length}</span></summary>
+        <ul>${it.ia.puntos.map((p) => `<li>${esc(p)}</li>`).join("")}</ul></details>`;
+    }
   } else if (it.resumen) {
-    cuerpo = `<p class="resumen">${esc(it.resumen)}</p>`;
+    cuerpo = `<p class="cuerpo">${esc(it.resumen)}</p>`;
   }
-  return `<article class="card t-${it.tipo}">
-    <div class="meta">
-      <span class="tag tag-tipo"><i class="dot"></i>${TIPOS[it.tipo]}</span>
-      <span class="tag tag-nivel n${it.nivel}">${it.nivel === 1 ? "✓ " : ""}${esc(datos.niveles[it.nivel] || "")}</span>
-      ${it.ia?.relevancia === "alta" ? '<span class="tag tag-destacado">★ Destacado</span>' : ""}
-    </div>
+
+  const meta = [it.org, refFecha ? refFecha.replace("con fecha ", "Fechada el ") : ""].filter(Boolean).map(esc).join(" · ");
+  const enlaces = [
+    `<a href="${esc(it.url)}" target="_blank" rel="noopener">${ENLACE_PRINCIPAL[it.fuente] || "Ver fuente"} ${ICONO.externo}</a>`,
+    ...Object.entries(it.extra || {}).map(([nombre, url]) =>
+      `<a href="${esc(url)}" target="_blank" rel="noopener" title="${esc(nombre)}">${esc(nombre.length > 32 ? nombre.slice(0, 30) + "…" : nombre)}</a>`),
+  ].join("");
+
+  return `<article class="nota t-${it.tipo}">
+    <div class="nota-cab"><p class="antetitulo">${antetitulo}</p><div class="etiquetas">${etiquetas}</div></div>
     <h3><a href="${esc(it.url)}" target="_blank" rel="noopener" title="${esc(it.titulo)}">${esc(it.titular)}</a></h3>
-    ${it.ref ? `<p class="ref">${esc(it.ref)}</p>` : ""}
-    ${it.org ? `<p class="org">${esc(it.org)}</p>` : ""}
     ${cuerpo}
-    <div class="acciones">
-      <a class="btn btn-primario" href="${esc(it.url)}" target="_blank" rel="noopener">${{ boe: "Leer en el BOE", senado: "Ver tramitación" }[it.fuente] || "Ver resumen oficial"} ${ICONO.externo}</a>
-      ${extra}
-    </div>
+    ${meta ? `<p class="meta">${meta}</p>` : ""}
+    <div class="enlaces">${enlaces}</div>
   </article>`;
+}
+
+function htmlCargos(grupo) {
+  const filas = grupo.map((it) => `<li>
+      <a href="${esc(it.url)}" target="_blank" rel="noopener" title="${esc(it.titulo)}">${esc(it.titular)}</a>
+      ${it.org ? `<span>${esc(it.org)}</span>` : ""}
+    </li>`).join("");
+  return `<details class="grupo t-nombramientos">
+    <summary>
+      <span class="antetitulo"><i class="dot"></i>Nombramientos y ceses</span>
+      <span class="grupo-n">${plural(grupo.length, "publicación", "publicaciones")}</span>
+    </summary>
+    <ul class="lista-cargos">${filas}</ul>
+  </details>`;
 }
 
 function pintar() {
   const feed = $("#feed");
   if (!filtrados.length) {
-    feed.innerHTML = `<div class="vacio">${ICONO.vacio}<p><strong>Nada por aquí</strong></p><p>No hay cambios con estos filtros. Prueba a ampliar el periodo.</p></div>`;
+    feed.innerHTML = `<div class="vacio">${ICONO.vacio}<p><strong>Nada por aquí</strong></p><p>No hay publicaciones con estos filtros. Prueba a ampliar el periodo.</p></div>`;
     return;
   }
-  let html = "", ultima = "";
-  for (const it of filtrados.slice(0, estado.mostrados)) {
-    if (it.fecha !== ultima) {
-      html += `<h2 class="dia">${fechaHumana(it.fecha)}</h2>${htmlResumenDia(it.fecha)}`;
-      ultima = it.fecha;
-    }
-    html += htmlTarjeta(it);
+  let html = "", restantes = estado.mostrados, pendientes = 0;
+  for (const dia of bloques()) {
+    if (restantes <= 0) { pendientes += dia.bloques.length; continue; }
+    const visibles = dia.bloques.slice(0, restantes);
+    pendientes += dia.bloques.length - visibles.length;
+    restantes -= visibles.length;
+    const titulo = fechaTitulo(dia.fecha);
+    const sub = (titulo === "Hoy" || titulo === "Ayer" ? fechaLarga(dia.fecha) + " · " : "")
+      + plural(dia.total, "publicación", "publicaciones");
+    html += `<section class="dia">
+      <header class="dia-cab"><h2>${titulo}</h2><p>${sub}</p></header>
+      ${htmlEsencial(dia.fecha)}
+      ${visibles.map((b) => (b.item ? htmlNota(b.item) : htmlCargos(b.grupo))).join("")}
+    </section>`;
   }
-  if (filtrados.length > estado.mostrados) {
-    html += `<button class="btn mas" type="button" id="mas">Cargar más (${filtrados.length - estado.mostrados})</button>`;
-  }
+  if (pendientes > 0) html += `<button class="mas" type="button" id="mas">Cargar más</button>`;
   feed.innerHTML = html;
   $("#mas")?.addEventListener("click", () => { estado.mostrados += PAGINA; pintar(); });
 }

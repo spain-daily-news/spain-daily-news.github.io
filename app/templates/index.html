@@ -5,36 +5,42 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Noticias</title>
   <meta name="description" content="Cambios políticos en España desde fuentes oficiales">
-  <meta name="theme-color" content="#1f3a5f">
+  <meta name="theme-color" content="#f6f4ef" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111315" media="(prefers-color-scheme: dark)">
   <meta name="color-scheme" content="light dark">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" type="image/png" sizes="32x32" href="static/favicon-32.png">
   <link rel="apple-touch-icon" href="static/apple-touch-icon.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Noticias">
-  <link rel="stylesheet" href="static/style.css?v=10">
-  <script src="static/app.js?v=10" defer></script>
+  <link rel="preload" href="static/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="static/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="static/style.css?v=11">
+  <script src="static/app.js?v=11" defer></script>
 </head>
 <body>
-<header class="topbar">
-  <div class="topbar-in">
-    <img src="static/icon-192.png" alt="" class="logo" width="32" height="32">
-    <div class="titulo">
-      <h1>Noticias</h1>
-      <p class="estado" id="estado"><span class="punto"></span><span id="estado-texto">Cargando…</span></p>
+<header class="cabecera">
+  <div class="cabecera-in">
+    <div class="marca">
+      <img src="static/icon-192.png" alt="" class="logo" width="28" height="28">
+      <div>
+        <h1>Noticias</h1>
+        <p class="estado" id="estado"><span class="punto"></span><span id="estado-texto">Cargando…</span></p>
+      </div>
     </div>
-    <button class="icono-btn" onclick="location.reload()" aria-label="Recargar">
-      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M17.65 6.35A7.96 7.96 0 0 0 12 4a8 8 0 1 0 7.75 10h-2.08A6 6 0 1 1 12 6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35Z"/></svg>
+    <button class="icono-btn" type="button" onclick="location.reload()" aria-label="Recargar">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M17.65 6.35A7.96 7.96 0 0 0 12 4a8 8 0 1 0 7.75 10h-2.08A6 6 0 1 1 12 6c1.66 0 3.14.69 4.22 1.78L13 11h7V4l-2.35 2.35Z"/></svg>
     </button>
   </div>
-
   <nav class="tabs" aria-label="Secciones">
     <a href="#" class="tab" data-vista="feed">Noticias</a>
     <a href="#guia" class="tab" data-vista="guia">Guía</a>
   </nav>
+</header>
 
+<div class="contenedor">
   <form class="filtros" id="filtros" onsubmit="return false">
     <label class="buscar">
       <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5Zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14Z"/></svg>
@@ -44,8 +50,8 @@
     <div class="chips" role="radiogroup" aria-label="Tipo">
       <label class="chip"><input type="radio" name="tipo" value="" checked><span>Todo</span></label>
       <label class="chip t-normas" title="Normas"><input type="radio" name="tipo" value="normas"><span><i class="dot"></i>Normas</span></label>
-      <label class="chip t-nombramientos" title="Nombramientos"><input type="radio" name="tipo" value="nombramientos"><span><i class="dot"></i>Cargos</span></label>
       <label class="chip t-consejo" title="Consejo de Ministros"><input type="radio" name="tipo" value="consejo"><span><i class="dot"></i>Consejo</span></label>
+      <label class="chip t-nombramientos" title="Nombramientos"><input type="radio" name="tipo" value="nombramientos"><span><i class="dot"></i>Cargos</span></label>
     </div>
 
     <div class="fila">
@@ -58,70 +64,71 @@
       <label class="orden">
         <span class="sr">Orden</span>
         <select name="orden" aria-label="Orden">
-          <option value="recientes">↓ Recientes</option>
-          <option value="antiguas">↑ Antiguas</option>
+          <option value="recientes">Recientes</option>
+          <option value="antiguas">Antiguas</option>
         </select>
       </label>
     </div>
   </form>
-</header>
 
-<main id="feed" class="feed" aria-live="polite"></main>
+  <main id="feed" class="feed" aria-live="polite"></main>
 
-<main id="vista-guia" class="feed guia" hidden>
-  <h2 class="dia">Cómo leer esta web</h2>
+  <main id="vista-guia" class="guia" hidden>
+    <h2 class="guia-titulo">Cómo leer esta web</h2>
+    <p class="guia-intro">Todo procede de fuentes oficiales y cada entrada enlaza a su documento original. Así se organiza:</p>
 
-  <section class="card t-consejo">
-    <div class="meta"><span class="tag tag-tipo"><i class="dot"></i>Consejo de Ministros</span></div>
-    <h3>Consejo</h3>
-    <p>El resumen semanal de la reunión del Gobierno (normalmente los martes): proyectos de ley que envía al Congreso, reales decretos, reales decretos-ley, ayudas y acuerdos.</p>
-    <p class="importancia"><strong>Importancia: la más alta.</strong> Es la agenda del Gobierno: lo que quiere hacer, aunque aún no esté en vigor. Una entrada por semana.</p>
-  </section>
+    <section class="guia-bloque t-consejo">
+      <p class="antetitulo"><i class="dot"></i>Consejo de Ministros</p>
+      <h3>Consejo</h3>
+      <p>El resumen semanal de la reunión del Gobierno (normalmente los martes): proyectos de ley que envía al Congreso, reales decretos, reales decretos-ley, ayudas y acuerdos.</p>
+      <p class="importancia"><strong>Importancia: la más alta.</strong> Es la agenda del Gobierno: lo que quiere hacer, aunque aún no esté en vigor. Una entrada por semana.</p>
+    </section>
 
-  <section class="card t-normas">
-    <div class="meta"><span class="tag tag-tipo"><i class="dot"></i>Normas</span></div>
-    <h3>Normas</h3>
-    <p>Las reglas ya aprobadas y publicadas en el BOE (sección I), de mayor a menor rango:</p>
-    <ul>
-      <li><strong>Leyes y leyes orgánicas</strong>: aprobadas por las Cortes. También salen leyes autonómicas.</li>
-      <li><strong>Reales decretos-ley</strong>: el Gobierno los aprueba por urgencia y entran en vigor ya; el Congreso tiene 30 días para convalidarlos o tumbarlos.</li>
-      <li><strong>Reales decretos</strong>: desarrollan leyes.</li>
-      <li><strong>Órdenes y resoluciones</strong>: normalmente técnicas (precios, procedimientos, convenios).</li>
-    </ul>
-    <p class="importancia"><strong>Importancia: alta pero desigual.</strong> Aquí está lo que cambia derechos, impuestos o ayudas, mezclado con trámites. Fíjate en <span class="tag tag-destacado">★ Destacado</span>: lo marca la IA cuando afecta a mucha gente.</p>
-  </section>
+    <section class="guia-bloque t-normas">
+      <p class="antetitulo"><i class="dot"></i>Normas</p>
+      <h3>Normas</h3>
+      <p>Las reglas ya aprobadas y publicadas en el BOE (sección I), de mayor a menor rango:</p>
+      <ul>
+        <li><strong>Leyes y leyes orgánicas</strong>: aprobadas por las Cortes. También salen leyes autonómicas.</li>
+        <li><strong>Reales decretos-ley</strong>: el Gobierno los aprueba por urgencia y entran en vigor ya; el Congreso tiene 30 días para convalidarlos o tumbarlos.</li>
+        <li><strong>Reales decretos</strong>: desarrollan leyes.</li>
+        <li><strong>Órdenes y resoluciones</strong>: normalmente técnicas (precios, procedimientos, convenios).</li>
+      </ul>
+      <p class="importancia"><strong>Importancia: alta pero desigual.</strong> Aquí está lo que cambia derechos, impuestos o ayudas, mezclado con trámites. Fíjate en las marcadas como <span class="destacado">Destacado</span>: la IA las marca cuando afectan a mucha gente.</p>
+    </section>
 
-  <section class="card t-nombramientos">
-    <div class="meta"><span class="tag tag-tipo"><i class="dot"></i>Nombramientos</span></div>
-    <h3>Cargos</h3>
-    <p>Nombramientos y ceses del BOE (sección II.A). Casi todo es de funcionarios (destinos, plazas, jubilaciones), pero también salen ministros, secretarios de Estado, directores generales, embajadores o fiscales.</p>
-    <p class="importancia"><strong>Importancia: baja en general, alta de vez en cuando.</strong> No hace falta leerlos uno a uno: el resumen del día los agrupa y destaca los cargos de primer nivel.</p>
-  </section>
+    <section class="guia-bloque t-nombramientos">
+      <p class="antetitulo"><i class="dot"></i>Nombramientos</p>
+      <h3>Cargos</h3>
+      <p>Nombramientos y ceses del BOE (sección II.A). Casi todo es de funcionarios (destinos, plazas, jubilaciones), pero también salen ministros, secretarios de Estado, directores generales, embajadores o fiscales.</p>
+      <p class="importancia"><strong>Importancia: baja en general, alta de vez en cuando.</strong> En la vista general aparecen agrupados por día, y el resumen del día destaca los cargos de primer nivel.</p>
+    </section>
 
-  <section class="card">
-    <h3>Etiquetas</h3>
-    <ul>
-      <li><span class="tag tag-nivel n1">✓ En vigor</span> Publicado en el BOE: ya es una norma vigente.</li>
-      <li><span class="tag tag-nivel n2">Aprobado</span> Decidido por el Gobierno, pendiente de publicar o de tramitar.</li>
-      <li><span class="tag tag-destacado">★ Destacado</span> La IA considera que afecta a mucha gente o cambia reglas importantes.</li>
-      <li><span class="ia-etiqueta">✦ Resumen IA</span> Generado a partir del texto oficial. Comprueba los detalles en el enlace a la fuente.</li>
-    </ul>
-  </section>
+    <section class="guia-bloque">
+      <h3>Etiquetas</h3>
+      <dl class="leyenda">
+        <dt><span class="nivel n1">En vigor</span></dt><dd>Publicado en el BOE: ya es una norma vigente.</dd>
+        <dt><span class="nivel n2">Aprobado</span></dt><dd>Decidido por el Gobierno, pendiente de publicar o de tramitar.</dd>
+        <dt><span class="destacado">Destacado</span></dt><dd>La IA considera que afecta a mucha gente o cambia reglas importantes.</dd>
+        <dt><span class="marca-ia">Resumen IA</span></dt><dd>Generado a partir del texto oficial. Comprueba los detalles en el enlace a la fuente.</dd>
+      </dl>
+    </section>
 
-  <section class="card">
-    <h3>Para estar al día</h3>
-    <ol>
-      <li><strong>Cada día</strong>: lee solo el resumen del día. En un minuto sabes lo importante.</li>
-      <li><strong>Martes y miércoles</strong>: filtra por <em>Consejo</em> para ver qué ha decidido el Gobierno esa semana.</li>
-      <li><strong>Si algo te interesa</strong>: filtra por <em>Normas</em> y mira los destacados, o usa el buscador («vivienda», «IRPF», «pensiones»…).</li>
-      <li><strong>Cargos</strong>: solo si buscas a alguien concreto o quieres seguir cambios en un ministerio.</li>
-    </ol>
-  </section>
-</main>
+    <section class="guia-bloque">
+      <h3>Para estar al día</h3>
+      <ol>
+        <li><strong>Cada día</strong>: lee «Lo esencial». En un minuto sabes lo importante.</li>
+        <li><strong>Martes y miércoles</strong>: filtra por <em>Consejo</em> para ver qué ha decidido el Gobierno esa semana.</li>
+        <li><strong>Si algo te interesa</strong>: filtra por <em>Normas</em> y mira los destacados, o usa el buscador («vivienda», «IRPF», «pensiones»…).</li>
+        <li><strong>Cargos</strong>: solo si buscas a alguien concreto o quieres seguir cambios en un ministerio.</li>
+      </ol>
+    </section>
+  </main>
 
-<footer class="pie">
-  Fuentes: <a href="https://www.boe.es" target="_blank" rel="noopener">BOE</a> ·
-  <a href="https://www.lamoncloa.gob.es/consejodeministros" target="_blank" rel="noopener">La Moncloa</a>
-</footer>
+  <footer class="pie">
+    Fuentes oficiales: <a href="https://www.boe.es" target="_blank" rel="noopener">BOE</a> ·
+    <a href="https://www.lamoncloa.gob.es/consejodeministros" target="_blank" rel="noopener">La Moncloa</a>
+  </footer>
+</div>
 </body>
 </html>
