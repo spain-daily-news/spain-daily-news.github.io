@@ -1,0 +1,28 @@
+{% for it in items %}
+<article class="item">
+  <header>
+    {{ niveles[it.nivel][0] }} {{ niveles[it.nivel][1] }}
+    · {{ fuentes.get(it.fuente, it.fuente) }}
+    · <time datetime="{{ it.fecha }}">{{ it.fecha }}</time>
+    {% if it.organismo %}· {{ it.organismo }}{% endif %}
+  </header>
+  <h3><a href="{{ it.url }}" target="_blank" rel="noopener">{{ it.titulo }}</a></h3>
+  {% if it.resumen %}<p>{{ it.resumen }}</p>{% endif %}
+  {% set extra = it.url_extra | json %}
+  {% if extra %}
+  <div class="fuentes">
+    {% for nombre, url in extra.items() %}<a href="{{ url }}" target="_blank" rel="noopener">{{ nombre }} ↗</a>{% endfor %}
+  </div>
+  {% endif %}
+</article>
+{% else %}
+  {% if f.offset == 0 %}<p>No hay elementos con estos filtros.</p>{% endif %}
+{% endfor %}
+
+{% if items | length == pagina %}
+<button class="secondary outline"
+        hx-get="/feed?fuente={{ f.fuente | urlencode }}&nivel={{ f.nivel }}&q={{ f.q | urlencode }}&dias={{ f.dias }}&offset={{ f.offset + pagina }}"
+        hx-target="this" hx-swap="outerHTML">
+  Cargar más
+</button>
+{% endif %}

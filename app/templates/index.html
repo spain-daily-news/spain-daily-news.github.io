@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cambios políticos</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2.0.6/css/pico.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/htmx.org@2.0.4/dist/htmx.min.js"></script>
+  <style>
+    .item { margin-bottom: 1rem; padding: 1rem 1.25rem; }
+    .item header { margin-bottom: .5rem; padding: 0; background: none; border: 0; font-size: .85rem; color: var(--pico-muted-color); }
+    .item h3 { font-size: 1.05rem; margin: 0 0 .25rem; }
+    .item p { margin: .25rem 0; font-size: .95rem; }
+    .fuentes a { margin-right: 1rem; font-size: .85rem; }
+    .estado { font-size: .8rem; color: var(--pico-muted-color); }
+    .estado .ko { color: var(--pico-del-color); }
+    form.filtros { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: .5rem; }
+    form.filtros > * { margin-bottom: 0; }
+    .htmx-request.cargando { opacity: .5; }
+  </style>
+</head>
+<body>
+<main class="container">
+  <hgroup>
+    <h1>Cambios políticos en España</h1>
+    <p>Solo fuentes oficiales. Cada entrada enlaza a su documento original.</p>
+  </hgroup>
+
+  <form class="filtros" hx-get="/feed" hx-target="#feed" hx-trigger="change, keyup changed delay:400ms from:input[name=q]" hx-indicator="#feed">
+    <input type="search" name="q" placeholder="Buscar…" value="{{ f.q }}">
+    <select name="fuente">
+      <option value="">Todas las fuentes</option>
+      {% for k, v in fuentes.items() %}<option value="{{ k }}" {% if f.fuente == k %}selected{% endif %}>{{ v }}</option>{% endfor %}
+    </select>
+    <select name="nivel">
+      {% for n, (icono, nombre) in niveles.items() %}
+      <option value="{{ n }}" {% if f.nivel == n %}selected{% endif %}>{{ icono }} hasta «{{ nombre }}»</option>
+      {% endfor %}
+    </select>
+    <select name="dias">
+      {% for d, txt in [(1, "Último día"), (7, "Última semana"), (30, "Último mes"), (0, "Todo")] %}
+      <option value="{{ d }}" {% if f.dias == d %}selected{% endif %}>{{ txt }}</option>
+      {% endfor %}
+    </select>
+  </form>
+
+  <p class="estado">
+    Última actualización:
+    {% for e in ejecuciones %}
+      <span class="{{ '' if e.ok else 'ko' }}" title="{{ e.error }}">{{ fuentes.get(e.fuente, e.fuente) }} {{ e.inicio[:16].replace('T', ' ') }} UTC{{ '' if e.ok else ' (error)' }}</span>{% if not loop.last %} · {% endif %}
+    {% else %}
+      aún no se ha ejecutado la ingesta.
+    {% endfor %}
+  </p>
+
+  <div id="feed" class="cargando">
+    {% include "_feed.html" %}
+  </div>
+</main>
+</body>
+</html>
