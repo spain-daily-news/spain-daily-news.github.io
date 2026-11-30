@@ -9,12 +9,12 @@ No modifiques nada más del repositorio: ni el código, ni la rama `main`, ni ab
 
 ## 1. Preparar
 
-Desde la raíz del repo:
+Desde la raíz del repo (usa siempre `.venv/bin/python`: el Python del sistema no puede instalar las dependencias):
 
 ```sh
-pip install -q -r requirements.txt
+python3 -m venv .venv && .venv/bin/pip install -q -r requirements.txt
 bash scripts/rama_resumenes.sh preparar
-python -m app.preparar --resumenes ../rama-resumenes/resumenes --salida trabajo
+.venv/bin/python -m app.preparar --resumenes ../rama-resumenes/resumenes --salida trabajo
 ```
 
 El último comando imprime una fecha por línea (`AAAA-MM-DD`) con los días pendientes, o
@@ -80,7 +80,7 @@ Con todas las publicaciones del día (también los nombramientos):
 Después de escribir cada archivo:
 
 ```sh
-python -m app.validar ../rama-resumenes/resumenes/<fecha>.json trabajo/<fecha>/items.json
+.venv/bin/python -m app.validar ../rama-resumenes/resumenes/<fecha>.json trabajo/<fecha>/items.json
 ```
 
 Si hay líneas `ERROR`, corrige el archivo y vuelve a validar hasta que diga `OK`. Las líneas
