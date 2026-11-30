@@ -7,11 +7,12 @@ Es una web estática en GitHub Pages: sin servidor y sin coste.
 |---|---|---|
 | BOE (API de datos abiertos) | Secciones 1 (disposiciones generales) y 2A (nombramientos) | ✓ En vigor |
 | La Moncloa (RSS de resúmenes del Consejo de Ministros) | Lo aprobado cada semana, con enlace a la referencia oficial | Aprobado |
-| Senado (datos abiertos de iniciativas legislativas) | Iniciativas nuevas y avances en su tramitación, incluido su paso por el Congreso | En tramitación |
 
-El Congreso no está incluido: su web rechaza las descargas automatizadas (403), también desde
-GitHub Actions. El Senado limita las ráfagas, así que `app/sources/senado.py` hace como mucho
-unas pocas peticiones al día (ver su docstring).
+**Cortes Generales (desactivado):** el Congreso y el Senado rechazan (403) las descargas
+automatizadas desde GitHub Actions. El código del Senado está listo en `app/sources/senado.py`
+(pocas peticiones al día, ver su docstring) y se activa con `SENADO_ACTIVO=true` si algún día
+hay una forma permitida de acceder. Para mostrarlo en la web, volver a añadir el chip «Cortes»
+(`value="parlamento"`) en `app/templates/index.html`.
 
 ## Cómo funciona
 

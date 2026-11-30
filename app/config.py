@@ -24,5 +24,9 @@ MONCLOA_RSS = os.getenv("MONCLOA_RSS", "https://www.lamoncloa.gob.es/Paginas/rss
 HTTP_TIMEOUT = float(os.getenv("HTTP_TIMEOUT", "30"))
 USER_AGENT = os.getenv("USER_AGENT", "daily-news/0.1 (lector personal)")
 
+# Senado: desactivado porque su web rechaza (403) las peticiones desde GitHub Actions.
+# Activarlo solo si se ejecuta desde un sitio al que el Senado responda.
+SENADO_ACTIVO = os.getenv("SENADO_ACTIVO", "false").lower() == "true"
+
 # Legislatura del Senado si no se puede detectar la actual desde su catálogo
 SENADO_LEGISLATURA = int(os.getenv("SENADO_LEGISLATURA", "15"))

@@ -28,9 +28,10 @@ def main(argv: list[str]) -> int:
     with httpx.Client(timeout=config.HTTP_TIMEOUT, headers={"User-Agent": config.USER_AGENT},
                       follow_redirects=True) as client:
         estado_senado = args.datos.parent / "estado" / "senado.json"
-        fuentes = (("boe", lambda: boe.ingest(client, dias=args.dias)),
-                   ("moncloa", lambda: moncloa.ingest(client)),
-                   ("senado", lambda: senado.ingest(client, estado_senado)))
+        fuentes = [("boe", lambda: boe.ingest(client, dias=args.dias)),
+                   ("moncloa", lambda: moncloa.ingest(client))]
+        if config.SENADO_ACTIVO:
+            fuentes.append(("senado", lambda: senado.ingest(client, estado_senado)))
         for nombre, obtener in fuentes:
             try:
                 items = obtener()
