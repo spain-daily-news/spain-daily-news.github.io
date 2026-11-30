@@ -1,10 +1,10 @@
 // Service worker (rutas relativas: funciona en usuario.github.io/daily-news/ y en un dominio propio)
 //  - estáticos: cache-first (cambian con la versión)
 //  - página y noticias.json: network-first, con la última copia si no hay red
-const VERSION = "v6";
+const VERSION = "v7";
 const STATIC_CACHE = `static-${VERSION}`;
 const PAGES_CACHE = `pages-${VERSION}`;
-const PRECACHE = ["static/style.css?v=6", "static/app.js?v=6", "static/icon-192.png"];
+const PRECACHE = ["static/style.css?v=7", "static/app.js?v=7", "static/icon-192.png"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(STATIC_CACHE).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));

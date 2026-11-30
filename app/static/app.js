@@ -98,8 +98,15 @@ function filtrar() {
 function htmlResumenDia(fecha) {
   const rd = datos.dias[fecha];
   if (!rd || estado.q) return "";
-  const puntos = rd.puntos.map((p) => `<li>${esc(p.texto)}${p.fuentes.map((f) =>
-    `<a class="cita" href="${esc(f.url)}" target="_blank" rel="noopener" title="${esc(f.titulo)}">${esc(f.fuente)}</a>`).join("")}</li>`).join("");
+  const MAX_CITAS = 3;
+  const puntos = rd.puntos.map((p) => {
+    const citas = p.fuentes.slice(0, MAX_CITAS).map((f) =>
+      `<a class="cita" href="${esc(f.url)}" target="_blank" rel="noopener" title="${esc(f.titulo)}">${esc(f.fuente)}</a>`).join("");
+    const resto = p.fuentes.length - MAX_CITAS;
+    const mas = resto > 0
+      ? `<span class="cita" title="${esc(p.fuentes.slice(MAX_CITAS).map((f) => f.titulo).join("\n"))}">+${resto}</span>` : "";
+    return `<li>${esc(p.texto)}${citas}${mas}</li>`;
+  }).join("");
   return `<section class="resumen-dia" aria-label="Resumen del día">
     <p class="ia-etiqueta">✦ Resumen del día</p>
     <h3>${esc(rd.titular)}</h3>
