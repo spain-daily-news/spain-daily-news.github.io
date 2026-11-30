@@ -83,10 +83,26 @@ def registrar_ejecucion(conn, fuente: str, inicio: str, ok: bool, nuevos: int, e
     )
 
 
+# Tipo de cambio visible en la web -> condición SQL
+TIPOS_SQL = {
+    "normas": "fuente = 'boe' AND seccion LIKE 'I.%'",
+    "nombramientos": "fuente = 'boe' AND seccion LIKE 'II.%'",
+    "consejo": "fuente = 'moncloa'",
+}
+
+
+def tipo_de(fuente: str, seccion: str) -> str:
+    if fuente == "moncloa":
+        return "consejo"
+    if fuente == "boe":
+        return "nombramientos" if seccion.startswith("II.") else "normas"
+    return fuente
+
+
 def buscar(
     conn,
     *,
-    fuente: str = "",
+    tipo: str = "",
     nivel_max: int = 5,
     q: str = "",
     desde: date | None = None,
@@ -95,9 +111,8 @@ def buscar(
 ) -> list[sqlite3.Row]:
     sql = "SELECT * FROM items WHERE nivel <= ?"
     args: list = [nivel_max]
-    if fuente:
-        sql += " AND fuente = ?"
-        args.append(fuente)
+    if tipo in TIPOS_SQL:
+        sql += f" AND {TIPOS_SQL[tipo]}"
     if q:
         sql += " AND (titulo LIKE ? OR organismo LIKE ? OR resumen LIKE ?)"
         args += [f"%{q}%"] * 3
