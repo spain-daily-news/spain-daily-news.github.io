@@ -1,11 +1,11 @@
 // Service worker mínimo:
 //  - estáticos: cache-first (cambian con la versión)
 //  - páginas y /feed: network-first, con la última copia guardada si no hay red
-const VERSION = "v3";
+const VERSION = "v5";
 const STATIC_CACHE = `static-${VERSION}`;
 const PAGES_CACHE = `pages-${VERSION}`;
 const PRECACHE = [
-  "/static/style.css?v=3",
+  "/static/style.css?v=5",
   "/static/htmx.min.js",
   "/static/icon-192.png",
 ];

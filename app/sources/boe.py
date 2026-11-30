@@ -68,9 +68,9 @@ def obtener(client: httpx.Client, fecha: date) -> list[Item]:
     return parsear_sumario(r.json(), fecha, config.BOE_SECCIONES)
 
 
-def ingest(client: httpx.Client, hoy: date | None = None) -> list[Item]:
-    hoy = hoy or date.today()
+def ingest(client: httpx.Client, hoy: date | None = None, dias: int | None = None) -> list[Item]:
+    hoy = hoy or config.hoy()
     items = []
-    for d in range(config.BOE_DIAS_ATRAS):
+    for d in range(dias or config.BOE_DIAS_ATRAS):
         items += obtener(client, hoy - timedelta(days=d))
     return items

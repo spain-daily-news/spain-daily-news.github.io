@@ -5,7 +5,7 @@ from app.web import capitalizar
 def test_real_decreto():
     t = partir_titulo("Real Decreto 1044/2026, de 25 de noviembre, por el que se modifica el Real Decreto 579/2017.")
     assert t.titular == "Se modifica el Real Decreto 579/2017."
-    assert t.referencia == "Real Decreto 1044/2026 · 25 nov"
+    assert t.referencia == "Real Decreto 1044/2026 · con fecha 25 nov"
 
 
 def test_resolucion_con_emisor_y_coma():
@@ -14,13 +14,13 @@ def test_resolucion_con_emisor_y_coma():
         "por la que, en estimación de recurso, se nombra funcionaria de carrera."
     )
     assert t.titular == "En estimación de recurso, se nombra funcionaria de carrera."
-    assert t.referencia == "Resolución · 26 nov 2026"
+    assert t.referencia == "Resolución · con fecha 26 nov 2026"
 
 
 def test_ley():
     t = partir_titulo("Ley Foral 16/2026, de 5 de noviembre, de Juventud y Justicia Intergeneracional.")
     assert t.titular == "Ley Foral de Juventud y Justicia Intergeneracional."
-    assert t.referencia == "Ley Foral 16/2026 · 5 nov"
+    assert t.referencia == "Ley Foral 16/2026 · con fecha 5 nov"
 
 
 def test_sin_patron_devuelve_original():

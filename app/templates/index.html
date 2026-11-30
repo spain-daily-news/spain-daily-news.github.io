@@ -15,7 +15,7 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Política">
-  <link rel="stylesheet" href="/static/style.css?v=3">
+  <link rel="stylesheet" href="/static/style.css?v=5">
   <script src="/static/htmx.min.js" defer></script>
 </head>
 <body>
@@ -50,10 +50,20 @@
       {% endfor %}
     </div>
 
-    <div class="segmento" role="radiogroup" aria-label="Periodo">
-      {% for d, txt in PERIODOS %}
-      <label><input type="radio" name="dias" value="{{ d }}" {% if f.dias == d %}checked{% endif %}><span>{{ txt }}</span></label>
-      {% endfor %}
+    <div class="fila">
+      <div class="segmento" role="radiogroup" aria-label="Periodo">
+        {% for d, txt in PERIODOS %}
+        <label><input type="radio" name="dias" value="{{ d }}" {% if f.dias == d %}checked{% endif %}><span>{{ txt }}</span></label>
+        {% endfor %}
+      </div>
+      <label class="orden">
+        <span class="sr">Orden</span>
+        <select name="orden" aria-label="Orden">
+          {% for k, txt in ORDEN_ETIQUETAS.items() %}
+          <option value="{{ k }}" {% if f.orden == k %}selected{% endif %}>{{ txt }}</option>
+          {% endfor %}
+        </select>
+      </label>
     </div>
   </form>
 </header>

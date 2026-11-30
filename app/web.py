@@ -8,7 +8,8 @@ from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, PlainTex
 from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 
-from . import db
+from . import config, db
+from .db import ORDENES
 from .models import NIVELES
 from .presentacion import partir_titulo
 
@@ -25,6 +26,7 @@ TIPOS = {
 # Texto corto de cada nivel para la etiqueta de la tarjeta
 NIVEL_CORTO = {1: "En vigor", 2: "Aprobado", 3: "En tramitación", 4: "Anunciado", 5: "Prensa"}
 PERIODOS = [(1, "Hoy"), (7, "7 días"), (30, "30 días"), (0, "Todo")]
+ORDEN_ETIQUETAS = {"recientes": "↓ Recientes", "antiguas": "↑ Antiguas"}
 FUENTES = {"boe": "BOE", "moncloa": "La Moncloa"}
 
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
@@ -48,7 +50,7 @@ templates = Jinja2Templates(directory=BASE / "templates")
 
 def fecha_humana(iso: str) -> str:
     d = date.fromisoformat(iso)
-    hoy = date.today()
+    hoy = config.hoy()
     if d == hoy:
         return "Hoy"
     if d == hoy - timedelta(days=1):
@@ -87,21 +89,33 @@ def hace(iso: str) -> str:
 templates.env.filters.update(json=json.loads, fecha_humana=fecha_humana, capitalizar=capitalizar, hace=hace)
 templates.env.globals.update(
     NIVELES=NIVELES, TIPOS=TIPOS, PERIODOS=PERIODOS, FUENTES=FUENTES, tipo_de=db.tipo_de,
-    partir_titulo=partir_titulo, NIVEL_CORTO=NIVEL_CORTO,
+    partir_titulo=partir_titulo, NIVEL_CORTO=NIVEL_CORTO, ORDEN_ETIQUETAS=ORDEN_ETIQUETAS,
 )
 
 
 # ---------- páginas ----------
 
-def _filtros(tipo: str, q: str, dias: int, offset: int, ultima: str = "") -> dict:
+def _filtros(tipo: str, q: str, dias: int, orden: str, offset: int, ultima: str = "") -> dict:
     return {"tipo": tipo if tipo in TIPOS else "", "q": q.strip(), "dias": dias,
-            "offset": offset, "ultima": ultima}
+            "orden": orden if orden in ORDENES else "recientes", "offset": offset, "ultima": ultima}
 
 
-def _items(f: dict):
-    desde = date.today() - timedelta(days=f["dias"] - 1) if f["dias"] else None
+def _contexto(f: dict) -> dict:
+    """Items de la página y, para cada día que aparece, su resumen IA (si existe)."""
+    desde = config.hoy() - timedelta(days=f["dias"] - 1) if f["dias"] else None
     with db.connect() as conn:
-        return db.buscar(conn, tipo=f["tipo"], q=f["q"], desde=desde, limit=PAGINA, offset=f["offset"])
+        items = db.buscar(conn, tipo=f["tipo"], q=f["q"], desde=desde, orden=f["orden"],
+                          limit=PAGINA, offset=f["offset"])
+        resumenes = db.resumenes_dias(conn, sorted({it["fecha"] for it in items}))
+    # Para enlazar cada punto del resumen del día con su noticia
+    titulos = {}
+    if resumenes:
+        ids = {i for r in resumenes.values() for p in json.loads(r["puntos"]) for i in p["fuentes"]}
+        with db.connect() as conn:
+            marcas = ",".join("?" * len(ids))
+            titulos = {r["id"]: r for r in conn.execute(
+                f"SELECT id, titulo, url, fuente FROM items WHERE id IN ({marcas})", list(ids))}
+    return {"items": items, "f": f, "pagina": PAGINA, "resumenes": resumenes, "fuentes_resumen": titulos}
 
 
 def _estado() -> dict:
@@ -112,9 +126,9 @@ def _estado() -> dict:
 
 
 @app.get("/", response_class=HTMLResponse)
-def index(request: Request, tipo: str = "", q: str = "", dias: int = Query(7, ge=0)):
-    f = _filtros(tipo, q, dias, 0)
-    ctx = {"items": _items(f), "f": f, "pagina": PAGINA}
+def index(request: Request, tipo: str = "", q: str = "", dias: int = Query(7, ge=0), orden: str = "recientes"):
+    f = _filtros(tipo, q, dias, orden, 0)
+    ctx = _contexto(f)
     # Los filtros piden "/" con htmx (para que la URL quede compartible) y solo necesitan el feed
     if request.headers.get("HX-Request") and not request.headers.get("HX-History-Restore-Request"):
         return templates.TemplateResponse(request, "_feed.html", ctx, headers={"Vary": "HX-Request"})
@@ -128,12 +142,13 @@ def feed(
     tipo: str = "",
     q: str = "",
     dias: int = Query(7, ge=0),
+    orden: str = "recientes",
     offset: int = Query(0, ge=0),
     ultima: str = "",  # última fecha ya pintada, para no repetir la cabecera del día al paginar
 ):
-    """Fragmento HTML para HTMX (filtros y 'cargar más')."""
-    f = _filtros(tipo, q, dias, offset, ultima)
-    return templates.TemplateResponse(request, "_feed.html", {"items": _items(f), "f": f, "pagina": PAGINA})
+    """Fragmento HTML para HTMX ('cargar más')."""
+    f = _filtros(tipo, q, dias, orden, offset, ultima)
+    return templates.TemplateResponse(request, "_feed.html", _contexto(f))
 
 
 # ---------- PWA ----------

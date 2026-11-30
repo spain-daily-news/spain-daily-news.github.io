@@ -3,6 +3,22 @@
   {% if it.fecha != ns.ultima %}
     <h2 class="dia">{{ it.fecha | fecha_humana }}</h2>
     {% set ns.ultima = it.fecha %}
+    {% set rd = resumenes.get(it.fecha) %}
+    {% if rd and not f.q %}
+    <section class="resumen-dia" aria-label="Resumen del día">
+      <p class="ia-etiqueta">✦ Resumen del día</p>
+      <h3>{{ rd.titular }}</h3>
+      <ul>
+        {% for p in rd.puntos | json %}
+        <li>
+          {{ p.texto }}
+          {% for fid in p.fuentes %}{% set src = fuentes_resumen.get(fid) %}{% if src %}<a class="cita" href="{{ src.url }}" target="_blank" rel="noopener" title="{{ src.titulo }}">{{ FUENTES.get(src.fuente, src.fuente) }}</a>{% endif %}{% endfor %}
+        </li>
+        {% endfor %}
+      </ul>
+      <p class="ia-nota">Generado con IA a partir de las publicaciones oficiales del día. Comprueba los detalles en las fuentes enlazadas.</p>
+    </section>
+    {% endif %}
   {% endif %}
   {% set tipo = tipo_de(it.fuente, it.seccion) %}
   {% set extra = it.url_extra | json %}
@@ -11,14 +27,24 @@
     <div class="meta">
       <span class="tag tag-tipo"><i class="dot"></i>{{ TIPOS[tipo][0] }}</span>
       <span class="tag tag-nivel n{{ it.nivel }}">{% if it.nivel == 1 %}✓ {% endif %}{{ NIVEL_CORTO[it.nivel] }}</span>
+      {% if it.ia_relevancia == 'alta' %}<span class="tag tag-destacado">★ Destacado</span>{% endif %}
     </div>
     <h3><a href="{{ it.url }}" target="_blank" rel="noopener" title="{{ it.titulo }}">{{ t[0] }}</a></h3>
     {% if t[1] %}<p class="ref">{{ t[1] }}</p>{% endif %}
     {% if it.organismo and it.fuente != 'moncloa' %}<p class="org">{{ it.organismo | capitalizar }}</p>{% endif %}
-    {% if it.resumen %}<p class="resumen">{{ it.resumen }}</p>{% endif %}
+    {% if it.ia_resumen %}
+    <div class="ia">
+      <p class="ia-etiqueta">✦ Resumen IA</p>
+      <p>{{ it.ia_resumen }}</p>
+      {% set puntos = it.ia_puntos | json %}
+      {% if puntos %}<ul>{% for p in puntos %}<li>{{ p }}</li>{% endfor %}</ul>{% endif %}
+    </div>
+    {% elif it.resumen %}
+    <p class="resumen">{{ it.resumen }}</p>
+    {% endif %}
     <div class="acciones">
       <a class="btn btn-primario" href="{{ it.url }}" target="_blank" rel="noopener">
-        {{ 'Leer en el BOE' if it.fuente == 'boe' else 'Ver resumen' }}
+        {{ 'Leer en el BOE' if it.fuente == 'boe' else 'Ver resumen oficial' }}
         <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7ZM19 19H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2v7Z"/></svg>
       </a>
       {% for nombre, url in extra.items() %}
@@ -45,7 +71,7 @@
 
 {% if items | length == pagina %}
 <button class="btn mas"
-        hx-get="/feed?tipo={{ f.tipo | urlencode }}&q={{ f.q | urlencode }}&dias={{ f.dias }}&offset={{ f.offset + pagina }}&ultima={{ ns.ultima }}"
+        hx-get="/feed?tipo={{ f.tipo | urlencode }}&q={{ f.q | urlencode }}&dias={{ f.dias }}&orden={{ f.orden }}&offset={{ f.offset + pagina }}&ultima={{ ns.ultima }}"
         hx-target="this" hx-swap="outerHTML">
   Cargar más
 </button>

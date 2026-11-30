@@ -1,21 +1,36 @@
-"""Punto de entrada del CronJob: python -m app.ingest [fuente ...]"""
+"""Punto de entrada del CronJob.
 
+  python -m app.ingest                 # todas las fuentes + resúmenes IA
+  python -m app.ingest boe             # solo una fuente
+  python -m app.ingest --dias 30       # carga inicial: revisa 30 días de BOE
+  python -m app.ingest --sin-resumenes
+"""
+
+import argparse
 import logging
 import sys
 from datetime import datetime, timezone
 
 import httpx
 
-from . import config, db, notify
-from .sources import FUENTES
+from . import config, db, notify, resumen
+from .sources import FUENTES, boe
 
 log = logging.getLogger("ingest")
 
 
-def main(nombres: list[str]) -> int:
+def main(argv: list[str]) -> int:
+    parser = argparse.ArgumentParser(prog="python -m app.ingest")
+    parser.add_argument("fuentes", nargs="*", help=f"por defecto todas: {', '.join(FUENTES)}")
+    parser.add_argument("--dias", type=int, help="días hacia atrás que se revisan en el BOE")
+    parser.add_argument("--sin-resumenes", action="store_true")
+    args = parser.parse_args(argv)
+    if desconocidas := set(args.fuentes) - set(FUENTES):
+        parser.error(f"fuentes desconocidas: {', '.join(sorted(desconocidas))}")
+
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s")
     db.init()
-    nombres = nombres or list(FUENTES)
+    nombres = args.fuentes or list(FUENTES)
     fallos = 0
     todos_nuevos = []
     with httpx.Client(
@@ -26,7 +41,10 @@ def main(nombres: list[str]) -> int:
         for nombre in nombres:
             inicio = datetime.now(timezone.utc).isoformat(timespec="seconds")
             try:
-                items = FUENTES[nombre](client)
+                if nombre == "boe" and args.dias:
+                    items = boe.ingest(client, dias=args.dias)
+                else:
+                    items = FUENTES[nombre](client)
                 with db.connect() as conn:
                     nuevos = db.guardar(conn, items)
                     db.registrar_ejecucion(conn, nombre, inicio, True, len(nuevos))
@@ -37,6 +55,11 @@ def main(nombres: list[str]) -> int:
                 log.exception("%s: error", nombre)
                 with db.connect() as conn:
                     db.registrar_ejecucion(conn, nombre, inicio, False, 0, repr(e))
+        if not args.sin_resumenes:
+            try:
+                resumen.procesar(client)
+            except Exception:
+                log.exception("Error generando resúmenes")
         try:
             notify.telegram(client, todos_nuevos)
         except Exception:

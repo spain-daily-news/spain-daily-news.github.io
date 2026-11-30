@@ -39,6 +39,12 @@ helm upgrade --install daily-news my-homelab-charts/daily-news -n daily-news --c
 kubectl -n daily-news create job --from=cronjob/daily-news-ingest primera-carga
 ```
 
+Para cargar historial del BOE (por ejemplo, 30 días):
+
+```sh
+kubectl -n daily-news exec deploy/daily-news -- python -m app.ingest boe --dias 30 --sin-resumenes
+```
+
 ## Configuración (variables de entorno)
 
 | Variable | Por defecto | |
@@ -48,6 +54,24 @@ kubectl -n daily-news create job --from=cronjob/daily-news-ingest primera-carga
 | `BOE_DIAS_ATRAS` | `3` | Días revisados en cada ejecución |
 | `TELEGRAM_BOT_TOKEN` / `TELEGRAM_CHAT_ID` | vacío | Si se definen, avisa de novedades |
 | `TELEGRAM_NIVEL_MAX` | `2` | Solo avisa de niveles ≤ este |
+
+## Resúmenes con IA
+
+Si el entorno tiene `ANTHROPIC_API_KEY`, cada ejecución de la ingesta:
+
+1. Resume una a una las **normas** del BOE y los **resúmenes del Consejo de Ministros** a partir del texto oficial completo (XML del BOE / página de La Moncloa). Los nombramientos no se resumen: el título ya lo dice.
+2. Genera el **resumen del día** con todas las publicaciones de ese día. Cada punto cita las publicaciones en las que se basa; los puntos sin una cita válida se descartan. Se regenera si llegan publicaciones nuevas ese día.
+
+| Variable | Por defecto | |
+|---|---|---|
+| `RESUMENES` | `auto` | `auto` (si hay API key), `on`, `off` |
+| `RESUMEN_MODELO` | `claude-haiku-5-5` | Modelo para cada noticia |
+| `RESUMEN_DIA_MODELO` | `claude-opus-5-5` | Modelo para el resumen del día |
+| `RESUMEN_TIPOS` | `normas,consejo` | Tipos que se resumen uno a uno |
+| `RESUMEN_DIAS` | `3` | Solo se resume lo de los últimos N días |
+| `RESUMEN_MAX_POR_EJECUCION` | `50` | Tope de noticias resumidas por ejecución |
+
+Generar los resúmenes a mano: `python -m app.resumen`.
 
 ## Añadir una fuente
 

@@ -41,7 +41,7 @@ def _mayuscula(s: str) -> str:
 def partir_titulo(titulo: str) -> Titulo:
     if m := _LEY.match(titulo):
         tipo = m["ref"].rsplit(" ", 1)[0]  # "Ley Orgánica"
-        return Titulo(f"{tipo} {m['resto']}", f"{m['ref']} · {_fecha_corta(m['fecha'])}")
+        return Titulo(f"{tipo} {m['resto']}", f"{m['ref']} · con fecha {_fecha_corta(m['fecha'])}")
     if m := _DISPOSICION.match(titulo):
-        return Titulo(_mayuscula(m["resto"].strip()), f"{m['ref']} · {_fecha_corta(m['fecha'])}")
+        return Titulo(_mayuscula(m["resto"].strip()), f"{m['ref']} · con fecha {_fecha_corta(m['fecha'])}")
     return Titulo(titulo, "")
