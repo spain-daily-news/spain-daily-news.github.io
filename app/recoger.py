@@ -12,7 +12,7 @@ from pathlib import Path
 import httpx
 
 from . import almacen, config
-from .sources import boe, moncloa
+from .sources import boe, moncloa, senado
 
 log = logging.getLogger("recoger")
 
@@ -27,8 +27,11 @@ def main(argv: list[str]) -> int:
     fallos = 0
     with httpx.Client(timeout=config.HTTP_TIMEOUT, headers={"User-Agent": config.USER_AGENT},
                       follow_redirects=True) as client:
-        for nombre, obtener in (("boe", lambda: boe.ingest(client, dias=args.dias)),
-                                ("moncloa", lambda: moncloa.ingest(client))):
+        estado_senado = args.datos.parent / "estado" / "senado.json"
+        fuentes = (("boe", lambda: boe.ingest(client, dias=args.dias)),
+                   ("moncloa", lambda: moncloa.ingest(client)),
+                   ("senado", lambda: senado.ingest(client, estado_senado)))
+        for nombre, obtener in fuentes:
             try:
                 items = obtener()
             except Exception:  # una fuente caída no debe tumbar la otra
@@ -36,7 +39,7 @@ def main(argv: list[str]) -> int:
                 log.exception("%s: error", nombre)
                 continue
             log.info("%s: %d leídos, %d nuevos", nombre, len(items), almacen.guardar(args.datos, items))
-    return 1 if fallos == 2 else 0
+    return 1 if fallos == len(fuentes) else 0
 
 
 if __name__ == "__main__":

@@ -24,7 +24,7 @@ from .presentacion import capitalizar, partir_titulo
 log = logging.getLogger("sitio")
 BASE = Path(__file__).parent
 DIAS_PUBLICADOS = 365  # historial que se incluye en noticias.json
-FUENTES = {"boe": "BOE", "moncloa": "La Moncloa"}
+FUENTES = {"boe": "BOE", "moncloa": "La Moncloa", "senado": "Senado"}
 
 MANIFEST = {
     "name": "Noticias",

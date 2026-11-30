@@ -14,8 +14,8 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Noticias">
-  <link rel="stylesheet" href="static/style.css?v=8">
-  <script src="static/app.js?v=8" defer></script>
+  <link rel="stylesheet" href="static/style.css?v=9">
+  <script src="static/app.js?v=9" defer></script>
 </head>
 <body>
 <header class="topbar">
@@ -46,6 +46,7 @@
       <label class="chip t-normas" title="Normas"><input type="radio" name="tipo" value="normas"><span><i class="dot"></i>Normas</span></label>
       <label class="chip t-nombramientos" title="Nombramientos"><input type="radio" name="tipo" value="nombramientos"><span><i class="dot"></i>Cargos</span></label>
       <label class="chip t-consejo" title="Consejo de Ministros"><input type="radio" name="tipo" value="consejo"><span><i class="dot"></i>Consejo</span></label>
+      <label class="chip t-parlamento" title="Tramitación en las Cortes"><input type="radio" name="tipo" value="parlamento"><span><i class="dot"></i>Cortes</span></label>
     </div>
 
     <div class="fila">
@@ -78,6 +79,13 @@
     <p class="importancia"><strong>Importancia: la más alta.</strong> Es la agenda del Gobierno: lo que quiere hacer, aunque aún no esté en vigor. Una entrada por semana.</p>
   </section>
 
+  <section class="card t-parlamento">
+    <div class="meta"><span class="tag tag-tipo"><i class="dot"></i>Parlamento</span></div>
+    <h3>Cortes</h3>
+    <p>Leyes en tramitación, según los datos abiertos del Senado. Cada entrada es un paso de una ley: cuando se presenta, cuando sale de una comisión, cuando la aprueba un pleno… Incluye también su paso por el Congreso, porque el Senado recoge el recorrido completo de las leyes que llegan a él.</p>
+    <p class="importancia"><strong>Importancia: alta para anticipar lo que viene.</strong> Aquí ves las leyes antes de que entren en vigor y cómo cambian por el camino. Las que solo se tramitan en el Congreso no aparecen hasta que pasan al Senado.</p>
+  </section>
+
   <section class="card t-normas">
     <div class="meta"><span class="tag tag-tipo"><i class="dot"></i>Normas</span></div>
     <h3>Normas</h3>
@@ -103,6 +111,7 @@
     <ul>
       <li><span class="tag tag-nivel n1">✓ En vigor</span> Publicado en el BOE: ya es una norma vigente.</li>
       <li><span class="tag tag-nivel n2">Aprobado</span> Decidido por el Gobierno, pendiente de publicar o de tramitar.</li>
+      <li><span class="tag tag-nivel n3">En tramitación</span> Ley en marcha en las Cortes: todavía puede cambiar o no aprobarse.</li>
       <li><span class="tag tag-destacado">★ Destacado</span> La IA considera que afecta a mucha gente o cambia reglas importantes.</li>
       <li><span class="ia-etiqueta">✦ Resumen IA</span> Generado a partir del texto oficial. Comprueba los detalles en el enlace a la fuente.</li>
     </ul>
@@ -121,7 +130,8 @@
 
 <footer class="pie">
   Fuentes: <a href="https://www.boe.es" target="_blank" rel="noopener">BOE</a> ·
-  <a href="https://www.lamoncloa.gob.es/consejodeministros" target="_blank" rel="noopener">La Moncloa</a>
+  <a href="https://www.lamoncloa.gob.es/consejodeministros" target="_blank" rel="noopener">La Moncloa</a> ·
+  <a href="https://www.senado.es/web/relacionesciudadanos/datosabiertos/catalogodatos/index.html" target="_blank" rel="noopener">Senado</a>
 </footer>
 </body>
 </html>

@@ -1,0 +1,508 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<fichaExpediente>
+<datosCabecera>
+<titulo><![CDATA[Proyecto de Ley por la que se establecen un Impuesto Complementario para garantizar un nivel mínimo global de imposición para los grupos multinacionales y los grupos nacionales de gran magnitud, un Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras y un Impuesto sobre los líquidos para cigarrillos electrónicos y otros productos relacionados con el tabaco, y se modifican otras normas tributarias. ]]></titulo>
+<situacion><![CDATA[Aprobado con modificaciones en el Senado]]></situacion>
+<tipo><![CDATA[Proyecto de Ley.]]></tipo>
+<fechaPresentacion><![CDATA[28-NOV-2024]]></fechaPresentacion>
+<fechaCalificacion><![CDATA[03-DIC-2024]]></fechaCalificacion>
+<legislatura><![CDATA[15]]></legislatura>
+<numero><![CDATA[621/000010]]></numero>
+<expRelacionados><![CDATA[SI]]></expRelacionados>
+<procedimiento><![CDATA[Urgente]]></procedimiento>
+<observaciones><![CDATA[El Pleno del Congreso de los Diputados, en su sesión del 19 de diciembre de 2024, ha aprobado parcialmente las enmiendas introducidas por el Senado. En concreto, se han rechazado las relativas a: Preámbulo, en lo relativo al apartado II, párrafo sexagésimo séptimo; disposición adicional segunda; disposición adicional (nueva) relativa a las donaciones a trabajadores afectados por la DANA; disposición adicional (nueva) relativa a la modificación de la Ley 37/1992 y disposición final (nueva) en lo relativo a la modificación de la Ley 38/2022. ]]></observaciones>
+<autores>
+<autor>
+<autorTratam><![CDATA[GOBIERNO]]></autorTratam>
+<autorNombre><![CDATA[1]]></autorNombre>
+<autorCargo><![CDATA[]]></autorCargo>
+</autor>
+</autores>
+<organosCompetentes>
+<organoCompetente><![CDATA[Comisión de Hacienda]]></organoCompetente>
+</organosCompetentes>
+<areasTematicas>
+<areaTematica><![CDATA[Empresa]]></areaTematica>
+<areaTematica><![CDATA[Agricultura. Ganadería]]></areaTematica>
+<areaTematica><![CDATA[Industria]]></areaTematica>
+<areaTematica><![CDATA[Hacienda pública. Presupuestos]]></areaTematica>
+<areaTematica><![CDATA[Política financiera y monetaria]]></areaTematica>
+</areasTematicas>
+</datosCabecera>
+<publicaciones>
+<boletines>
+<boletin>
+<bolCamara><![CDATA[C]]></bolCamara>
+<bolSerie><![CDATA[A]]></bolSerie>
+<bolNumpag><![CDATA[1]]></bolNumpag>
+<bolNumero><![CDATA[23-1]]></bolNumero>
+<bolFecha><![CDATA[14-JUN-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Iniciativa]]></bolDescripcion>
+<bolURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-23-1.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[C]]></bolCamara>
+<bolSerie><![CDATA[A]]></bolSerie>
+<bolNumpag><![CDATA[1]]></bolNumpag>
+<bolNumero><![CDATA[23-2]]></bolNumero>
+<bolFecha><![CDATA[03-OCT-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Avocación por el Pleno del debate y votación]]></bolDescripcion>
+<bolURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-23-2.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[C]]></bolCamara>
+<bolSerie><![CDATA[A]]></bolSerie>
+<bolNumpag><![CDATA[1]]></bolNumpag>
+<bolNumero><![CDATA[23-3]]></bolNumero>
+<bolFecha><![CDATA[07-NOV-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Enmiendas e índice de enmiendas al articulado]]></bolDescripcion>
+<bolURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-23-3.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[C]]></bolCamara>
+<bolSerie><![CDATA[A]]></bolSerie>
+<bolNumpag><![CDATA[1]]></bolNumpag>
+<bolNumero><![CDATA[23-4]]></bolNumero>
+<bolFecha><![CDATA[19-NOV-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Informe de la Ponencia]]></bolDescripcion>
+<bolURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-23-4.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[C]]></bolCamara>
+<bolSerie><![CDATA[A]]></bolSerie>
+<bolNumpag><![CDATA[1]]></bolNumpag>
+<bolNumero><![CDATA[23-5]]></bolNumero>
+<bolFecha><![CDATA[25-NOV-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Dictamen de la Comisión, escritos de mantenimiento de enmiendas para su defensa ante el Pleno y votos particulares]]></bolDescripcion>
+<bolURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-23-5.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[C]]></bolCamara>
+<bolSerie><![CDATA[A]]></bolSerie>
+<bolNumpag><![CDATA[1]]></bolNumpag>
+<bolNumero><![CDATA[23-6]]></bolNumero>
+<bolFecha><![CDATA[28-NOV-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Aprobación por el Pleno]]></bolDescripcion>
+<bolURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-23-6.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[C]]></bolCamara>
+<bolSerie><![CDATA[A]]></bolSerie>
+<bolNumpag><![CDATA[1]]></bolNumpag>
+<bolNumero><![CDATA[23-7]]></bolNumero>
+<bolFecha><![CDATA[30-DIC-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Enmiendas del Senado mediante mensaje motivado]]></bolDescripcion>
+<bolURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-23-7.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[C]]></bolCamara>
+<bolSerie><![CDATA[A]]></bolSerie>
+<bolNumpag><![CDATA[1]]></bolNumpag>
+<bolNumero><![CDATA[23-8]]></bolNumero>
+<bolFecha><![CDATA[10-ENE-2025]]></bolFecha>
+<bolDescripcion><![CDATA[Aprobación definitiva por el Congreso]]></bolDescripcion>
+<bolURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/BOCG/A/BOCG-15-A-23-8.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[S]]></bolCamara>
+<bolSerie><![CDATA[BOCG]]></bolSerie>
+<bolNumpag><![CDATA[]]></bolNumpag>
+<bolNumero><![CDATA[BOCG_D_15_189_1822]]></bolNumero>
+<bolFecha><![CDATA[28-NOV-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Texto remitido por el Congreso de los Diputados]]></bolDescripcion>
+<bolURL><![CDATA[/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_189_1822.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[S]]></bolCamara>
+<bolSerie><![CDATA[BOCG]]></bolSerie>
+<bolNumpag><![CDATA[]]></bolNumpag>
+<bolNumero><![CDATA[BOCG_D_15_196_1864]]></bolNumero>
+<bolFecha><![CDATA[10-DIC-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Propuestas de veto]]></bolDescripcion>
+<bolURL><![CDATA[/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_196_1864.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[S]]></bolCamara>
+<bolSerie><![CDATA[BOCG]]></bolSerie>
+<bolNumpag><![CDATA[]]></bolNumpag>
+<bolNumero><![CDATA[BOCG_D_15_196_1869]]></bolNumero>
+<bolFecha><![CDATA[10-DIC-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Enmiendas]]></bolDescripcion>
+<bolURL><![CDATA[/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_196_1869.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[S]]></bolCamara>
+<bolSerie><![CDATA[BOCG]]></bolSerie>
+<bolNumpag><![CDATA[]]></bolNumpag>
+<bolNumero><![CDATA[BOCG_D_15_196_1877]]></bolNumero>
+<bolFecha><![CDATA[10-DIC-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Enmiendas no admitidas a trámite]]></bolDescripcion>
+<bolURL><![CDATA[/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_196_1877.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[S]]></bolCamara>
+<bolSerie><![CDATA[BOCG]]></bolSerie>
+<bolNumpag><![CDATA[]]></bolNumpag>
+<bolNumero><![CDATA[BOCG_D_15_196_1878]]></bolNumero>
+<bolFecha><![CDATA[10-DIC-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Índice de enmiendas]]></bolDescripcion>
+<bolURL><![CDATA[/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_196_1878.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[S]]></bolCamara>
+<bolSerie><![CDATA[BOCG]]></bolSerie>
+<bolNumpag><![CDATA[]]></bolNumpag>
+<bolNumero><![CDATA[BOCG_D_15_197_1887]]></bolNumero>
+<bolFecha><![CDATA[11-DIC-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Disconformidad del Gobierno con la tramitación de enmiendas]]></bolDescripcion>
+<bolURL><![CDATA[/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_197_1887.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[S]]></bolCamara>
+<bolSerie><![CDATA[BOCG]]></bolSerie>
+<bolNumpag><![CDATA[]]></bolNumpag>
+<bolNumero><![CDATA[BOCG_D_15_199_1900]]></bolNumero>
+<bolFecha><![CDATA[17-DIC-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Enmiendas retiradas]]></bolDescripcion>
+<bolURL><![CDATA[/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_199_1900.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[S]]></bolCamara>
+<bolSerie><![CDATA[BOCG]]></bolSerie>
+<bolNumpag><![CDATA[]]></bolNumpag>
+<bolNumero><![CDATA[BOCG_D_15_199_1901]]></bolNumero>
+<bolFecha><![CDATA[17-DIC-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Votos particulares]]></bolDescripcion>
+<bolURL><![CDATA[/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_199_1901.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[S]]></bolCamara>
+<bolSerie><![CDATA[BOCG]]></bolSerie>
+<bolNumpag><![CDATA[]]></bolNumpag>
+<bolNumero><![CDATA[BOCG_D_15_199_1902]]></bolNumero>
+<bolFecha><![CDATA[17-DIC-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Informe de la Ponencia]]></bolDescripcion>
+<bolURL><![CDATA[/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_199_1902.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[S]]></bolCamara>
+<bolSerie><![CDATA[BOCG]]></bolSerie>
+<bolNumpag><![CDATA[]]></bolNumpag>
+<bolNumero><![CDATA[BOCG_D_15_199_1903]]></bolNumero>
+<bolFecha><![CDATA[17-DIC-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Dictamen de la Comisión]]></bolDescripcion>
+<bolURL><![CDATA[/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_199_1903.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[S]]></bolCamara>
+<bolSerie><![CDATA[BOCG]]></bolSerie>
+<bolNumpag><![CDATA[]]></bolNumpag>
+<bolNumero><![CDATA[BOCG_D_15_203_1926]]></bolNumero>
+<bolFecha><![CDATA[27-DIC-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Enmiendas retiradas (Continuación)]]></bolDescripcion>
+<bolURL><![CDATA[/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_203_1926.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[S]]></bolCamara>
+<bolSerie><![CDATA[BOCG]]></bolSerie>
+<bolNumpag><![CDATA[]]></bolNumpag>
+<bolNumero><![CDATA[BOCG_D_15_203_1927]]></bolNumero>
+<bolFecha><![CDATA[27-DIC-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Texto aprobado por el Senado]]></bolDescripcion>
+<bolURL><![CDATA[/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_203_1927.PDF]]></bolURL>
+</boletin>
+<boletin>
+<bolCamara><![CDATA[S]]></bolCamara>
+<bolSerie><![CDATA[BOCG]]></bolSerie>
+<bolNumpag><![CDATA[]]></bolNumpag>
+<bolNumero><![CDATA[BOCG_D_15_203_1933]]></bolNumero>
+<bolFecha><![CDATA[27-DIC-2024]]></bolFecha>
+<bolDescripcion><![CDATA[Enmiendas del Senado mediante mensaje motivado]]></bolDescripcion>
+<bolURL><![CDATA[/legis15/publicaciones/pdf/senado/bocg/BOCG_D_15_203_1933.PDF]]></bolURL>
+</boletin>
+</boletines>
+<diariosSesiones>
+<diarioSesiones>
+<dsCamara><![CDATA[C]]></dsCamara>
+<dsOrgano><![CDATA[Pleno y Diputación Permanente Congreso]]></dsOrgano>
+<dsNumpag><![CDATA[6]]></dsNumpag>
+<dsNumero><![CDATA[64]]></dsNumero>
+<dsFecha><![CDATA[24-SEP-2024]]></dsFecha>
+<dsDescripcion><![CDATA[Inclusión en el orden del día]]></dsDescripcion>
+<dsURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-64.PDF]]></dsURL>
+</diarioSesiones>
+<diarioSesiones>
+<dsCamara><![CDATA[C]]></dsCamara>
+<dsOrgano><![CDATA[Pleno y Diputación Permanente Congreso]]></dsOrgano>
+<dsNumpag><![CDATA[78]]></dsNumpag>
+<dsNumero><![CDATA[66]]></dsNumero>
+<dsFecha><![CDATA[26-SEP-2024]]></dsFecha>
+<dsDescripcion><![CDATA[Avocación por el Pleno]]></dsDescripcion>
+<dsURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-66.PDF]]></dsURL>
+</diarioSesiones>
+<diarioSesiones>
+<dsCamara><![CDATA[C]]></dsCamara>
+<dsOrgano><![CDATA[Pleno y Diputación Permanente Congreso]]></dsOrgano>
+<dsNumpag><![CDATA[49]]></dsNumpag>
+<dsNumero><![CDATA[82]]></dsNumero>
+<dsFecha><![CDATA[21-NOV-2024]]></dsFecha>
+<dsDescripcion><![CDATA[Aprobación]]></dsDescripcion>
+<dsURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-82.PDF]]></dsURL>
+</diarioSesiones>
+<diarioSesiones>
+<dsCamara><![CDATA[C]]></dsCamara>
+<dsOrgano><![CDATA[Pleno y Diputación Permanente Congreso]]></dsOrgano>
+<dsNumpag><![CDATA[74]]></dsNumpag>
+<dsNumero><![CDATA[91]]></dsNumero>
+<dsFecha><![CDATA[19-DIC-2024]]></dsFecha>
+<dsDescripcion><![CDATA[Debate y votación de enmiendas o veto del Senado]]></dsDescripcion>
+<dsURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/DS/PL/DSCD-15-PL-91.PDF]]></dsURL>
+</diarioSesiones>
+<diarioSesiones>
+<dsCamara><![CDATA[C]]></dsCamara>
+<dsOrgano><![CDATA[Comisión de Hacienda y Función Pública]]></dsOrgano>
+<dsNumpag><![CDATA[2]]></dsNumpag>
+<dsNumero><![CDATA[217]]></dsNumero>
+<dsFecha><![CDATA[18-NOV-2024]]></dsFecha>
+<dsDescripcion><![CDATA[Ratificación de la Ponencia. Dictamen]]></dsDescripcion>
+<dsURL><![CDATA[http://www.congreso.es/public_oficiales/L15/CONG/DS/CO/DSCD-15-CO-217.PDF]]></dsURL>
+</diarioSesiones>
+<diarioSesiones>
+<dsCamara><![CDATA[S]]></dsCamara>
+<dsOrgano><![CDATA[Pleno]]></dsOrgano>
+<dsNumpag><![CDATA[56]]></dsNumpag>
+<dsNumero><![CDATA[62]]></dsNumero>
+<dsFecha><![CDATA[17-DIC-2024]]></dsFecha>
+<dsDescripcion><![CDATA[Aprobación del Dictamen de la Comisión]]></dsDescripcion>
+<dsURL><![CDATA[/legis15/publicaciones/pdf/senado/ds/DS_P_15_62.PDF]]></dsURL>
+</diarioSesiones>
+<diarioSesiones>
+<dsCamara><![CDATA[S]]></dsCamara>
+<dsOrgano><![CDATA[Comisión de Hacienda]]></dsOrgano>
+<dsNumpag><![CDATA[2]]></dsNumpag>
+<dsNumero><![CDATA[264]]></dsNumero>
+<dsFecha><![CDATA[11-DIC-2024]]></dsFecha>
+<dsDescripcion><![CDATA[Ratificación de la Ponencia. Dictamen]]></dsDescripcion>
+<dsURL><![CDATA[/legis15/publicaciones/pdf/senado/ds/DS_C_15_264.PDF]]></dsURL>
+</diarioSesiones>
+<diarioSesiones>
+<dsCamara><![CDATA[S]]></dsCamara>
+<dsOrgano><![CDATA[Comisión de Hacienda]]></dsOrgano>
+<dsNumpag><![CDATA[3]]></dsNumpag>
+<dsNumero><![CDATA[326]]></dsNumero>
+<dsFecha><![CDATA[13-MAR-2025]]></dsFecha>
+<dsDescripcion><![CDATA[Corrección de errores]]></dsDescripcion>
+<dsURL><![CDATA[/legis15/publicaciones/pdf/senado/ds/DS_C_15_326.PDF]]></dsURL>
+</diarioSesiones>
+</diariosSesiones>
+<boes>
+<boe>
+<boeAnnio><![CDATA[21-DIC-2024]]></boeAnnio>
+<boeNumero><![CDATA[307]]></boeNumero>
+<boeNumeroLey><![CDATA[15]]></boeNumeroLey>
+<boeFecha><![CDATA[20-DIC-2024]]></boeFecha>
+<boeNumpag><![CDATA[]]></boeNumpag>
+<boeTipoLey><![CDATA[N]]></boeTipoLey>
+<boeTipoPub><![CDATA[]]></boeTipoPub>
+<boeCorreccionErrores><![CDATA[]]></boeCorreccionErrores>
+<boeURL><![CDATA[http://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-26694]]></boeURL>
+</boe>
+</boes>
+</publicaciones>
+<plazos>
+</plazos>
+<tramitaciones>
+<tramitacion>
+<tramFecha><![CDATA[28-NOV-2024]]></tramFecha>
+<tramDescripcion><![CDATA[Entrada en registro]]></tramDescripcion>
+</tramitacion>
+<tramitacion>
+<tramFecha><![CDATA[03-DIC-2024]]></tramFecha>
+<tramDescripcion><![CDATA[Calificación de la Mesa]]></tramDescripcion>
+</tramitacion>
+<tramitacion>
+<tramFecha><![CDATA[11-DIC-2024]]></tramFecha>
+<tramDescripcion><![CDATA[Ratificación de la Ponencia]]></tramDescripcion>
+</tramitacion>
+<tramitacion>
+<tramFecha><![CDATA[11-DIC-2024]]></tramFecha>
+<tramDescripcion><![CDATA[Reunión de la Ponencia]]></tramDescripcion>
+</tramitacion>
+<tramitacion>
+<tramFecha><![CDATA[11-DIC-2024]]></tramFecha>
+<tramDescripcion><![CDATA[Informe de la Ponencia con modificaciones]]></tramDescripcion>
+</tramitacion>
+<tramitacion>
+<tramFecha><![CDATA[11-DIC-2024]]></tramFecha>
+<tramDescripcion><![CDATA[Reunión de la Comisión para dictaminar]]></tramDescripcion>
+</tramitacion>
+<tramitacion>
+<tramFecha><![CDATA[11-DIC-2024]]></tramFecha>
+<tramDescripcion><![CDATA[Dictamen sin modificaciones]]></tramDescripcion>
+</tramitacion>
+<tramitacion>
+<tramFecha><![CDATA[17-DIC-2024]]></tramFecha>
+<tramDescripcion><![CDATA[Sesión del Pleno]]></tramDescripcion>
+</tramitacion>
+<tramitacion>
+<tramFecha><![CDATA[17-DIC-2024]]></tramFecha>
+<tramDescripcion><![CDATA[Aprobación por el Pleno con modificaciones]]></tramDescripcion>
+</tramitacion>
+<tramitacion>
+<tramFecha><![CDATA[13-MAR-2025]]></tramFecha>
+<tramDescripcion><![CDATA[Ratificación de la Ponencia]]></tramDescripcion>
+</tramitacion>
+</tramitaciones>
+<ponentes>
+</ponentes>
+<enmiendas>
+<enmienda>
+<enmLiteral><![CDATA[Enmiendas]]></enmLiteral>
+<enmCantidad><![CDATA[61]]></enmCantidad>
+<enmURL><![CDATA[/web/actividadparlamentaria/iniciativas/enmiendas/index.html?legis=15=621=000010]]></enmURL>
+</enmienda>
+<enmienda>
+<enmLiteral><![CDATA[Propuestas de veto]]></enmLiteral>
+<enmCantidad><![CDATA[1]]></enmCantidad>
+<enmURL><![CDATA[/web/actividadparlamentaria/iniciativas/enmiendas/index.html?legis=15=621=000010]]></enmURL>
+</enmienda>
+<enmienda>
+<enmLiteral><![CDATA[Votos particulares]]></enmLiteral>
+<enmCantidad><![CDATA[8]]></enmCantidad>
+<enmURL><![CDATA[]]></enmURL>
+</enmienda>
+</enmiendas>
+<votaciones>
+</votaciones>
+<sesiones>
+<sesion>
+<sesNombreOrgano><![CDATA[Comisión de Hacienda]]></sesNombreOrgano>
+<sesCodOrgano><![CDATA[S011016]]></sesCodOrgano>
+<sesNumero><![CDATA[9]]></sesNumero>
+<sesNumeroConv><![CDATA[2]]></sesNumeroConv>
+<sesTipo><![CDATA[Proyecto de Ley por la que se establecen un Impuesto Complementario para garantizar un nivel mínimo global de imposición para los grupos multinacionales y los grupos nacionales de gran magnitud, un Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras y un Impuesto sobre los líquidos para cigarrillos electrónicos y otros productos relacionados con el tabaco, y se modifican otras normas tributarias.]]></sesTipo>
+<sesFecha><![CDATA[11-DIC-2024]]></sesFecha>
+<sesEstado><![CDATA[Celebrada]]></sesEstado>
+</sesion>
+<sesion>
+<sesNombreOrgano><![CDATA[Comisión de Hacienda]]></sesNombreOrgano>
+<sesCodOrgano><![CDATA[S011016]]></sesCodOrgano>
+<sesNumero><![CDATA[10]]></sesNumero>
+<sesNumeroConv><![CDATA[2]]></sesNumeroConv>
+<sesTipo><![CDATA[Reunión de Comisión]]></sesTipo>
+<sesFecha><![CDATA[11-DIC-2024]]></sesFecha>
+<sesEstado><![CDATA[Celebrada]]></sesEstado>
+</sesion>
+</sesiones>
+<intervenciones>
+<intervencion>
+<intCodAutor><![CDATA[58860]]></intCodAutor>
+<intNombre><![CDATA[BAGUÉ ROURA, JOAN BAPTISTA (GPPLU)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[2]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[59256]]></intCodAutor>
+<intNombre><![CDATA[BARCOS BERRUEZO, MIREN UXUE (GPIC)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[1]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[62774]]></intCodAutor>
+<intNombre><![CDATA[BIDEGUREN GABANTXO, IDURRE (GPERB)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[2]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[57943]]></intCodAutor>
+<intNombre><![CDATA[CAMPS DEVESA, GERARDO (GPP)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[1]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[59253]]></intCodAutor>
+<intNombre><![CDATA[CHINEA CORREA, FABIÁN (GPIC)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[1]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[58863]]></intCodAutor>
+<intNombre><![CDATA[DA SILVA MÉNDEZ, MARÍA CARMEN (GPPLU)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[1]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[62296]]></intCodAutor>
+<intNombre><![CDATA[DE FORONDA VAQUERO, SALVADOR]]></intNombre>
+<intCargo><![CDATA[PRESIDENTE DE LA COMISIÓN DE HACIENDA]]></intCargo>
+<intTotal><![CDATA[2]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[57958]]></intCodAutor>
+<intNombre><![CDATA[DE FORONDA VAQUERO, SALVADOR (GPP)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[2]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[59252]]></intCodAutor>
+<intNombre><![CDATA[DELGADO GÓMEZ, CARLA (GPIC)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[1]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[58870]]></intCodAutor>
+<intNombre><![CDATA[ETXANO VARELA, MARÍA DOLORES (GPV)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[2]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[59254]]></intCodAutor>
+<intNombre><![CDATA[FERRER MARTÍNEZ, JUANJO (GPIC)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[1]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[58904]]></intCodAutor>
+<intNombre><![CDATA[GORDILLO MORENO, ÁNGEL PELAYO (GPMX)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[2]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[58003]]></intCodAutor>
+<intNombre><![CDATA[MARCO GUAL, MARÍA AMPARO (GPS)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[2]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[58066]]></intCodAutor>
+<intNombre><![CDATA[ORTIZ VILELLA, EVA (GPP)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[1]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[58073]]></intCodAutor>
+<intNombre><![CDATA[POLANCO REBOLLEDA, CARLOS ALFONSO (GPP)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[2]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[58114]]></intCodAutor>
+<intNombre><![CDATA[QUERALT JIMÉNEZ, JOAN JOSEP (GPERB)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[1]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[58859]]></intCodAutor>
+<intNombre><![CDATA[SANGINÉS GUTIÉRREZ, PEDRO MANUEL (GPPLU)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[1]]></intTotal>
+</intervencion>
+<intervencion>
+<intCodAutor><![CDATA[58032]]></intCodAutor>
+<intNombre><![CDATA[SOLER SANTOS, MARIO (GPS)]]></intNombre>
+<intCargo><![CDATA[]]></intCargo>
+<intTotal><![CDATA[3]]></intTotal>
+</intervencion>
+</intervenciones>
+</fichaExpediente>
+

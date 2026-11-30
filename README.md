@@ -7,6 +7,11 @@ Es una web estática en GitHub Pages: sin servidor y sin coste.
 |---|---|---|
 | BOE (API de datos abiertos) | Secciones 1 (disposiciones generales) y 2A (nombramientos) | ✓ En vigor |
 | La Moncloa (RSS de resúmenes del Consejo de Ministros) | Lo aprobado cada semana, con enlace a la referencia oficial | Aprobado |
+| Senado (datos abiertos de iniciativas legislativas) | Iniciativas nuevas y avances en su tramitación, incluido su paso por el Congreso | En tramitación |
+
+El Congreso no está incluido: su web rechaza las descargas automatizadas (403), también desde
+GitHub Actions. El Senado limita las ráfagas, así que `app/sources/senado.py` hace como mucho
+unas pocas peticiones al día (ver su docstring).
 
 ## Cómo funciona
 

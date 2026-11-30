@@ -35,9 +35,11 @@ class Item:
 
 
 def tipo_de(fuente: str, seccion: str) -> str:
-    """normas | nombramientos | consejo"""
+    """normas | nombramientos | consejo | parlamento"""
     if fuente == "moncloa":
         return "consejo"
+    if fuente == "senado":
+        return "parlamento"
     if fuente == "boe":
         return "nombramientos" if seccion.startswith("II.") else "normas"
     return fuente

@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<listaIniciativasLegislativas>
+<iniciativa>
+<tipoExpediente>621</tipoExpediente>
+<numeroExpediente>000010</numeroExpediente>
+<titulo>Proyecto de Ley por la que se establecen un Impuesto Complementario para garantizar un nivel mínimo global de imposición para los grupos multinacionales y los grupos nacionales de gran magnitud, un Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras y un Impuesto sobre los líquidos para cigarrillos electrónicos y otros productos relacionados con el tabaco, y se modifican otras normas tributarias.  (621/000010)</titulo>
+<urlPagina>/web/actividadparlamentaria/iniciativas/detalleiniciativa/index.html?legis=15&amp;id1=621&amp;id2=000010</urlPagina>
+<fichero>
+<fichUrl>/web/ficopendataservlet?legis=15&amp;tipoFich=3&amp;tipoEx=621&amp;numEx=000010</fichUrl>
+<fichFormato>xml</fichFormato>
+<fichIcono>icon-xml-linea</fichIcono>
+</fichero>
+<listaEnmiendas>
+<tituloListaEnm>Enmiendas y propuestas de veto</tituloListaEnm>
+<urlListaEnm>/web/actividadparlamentaria/iniciativas/enmiendas/index.html?id1=621&amp;id2=000010&amp;legis=15</urlListaEnm>
+<fichGenEnmiendas>
+<fichUrlEnmiendas>https://www.senado.es/legis15/expedientes/621/enmiendas/global_enmiendas_vetos_15_621000010.xml</fichUrlEnmiendas>
+<fichFormatoEnmiendas>xml</fichFormatoEnmiendas>
+<fichIconoEnmiendas>icon-xml-linea</fichIconoEnmiendas>
+</fichGenEnmiendas>
+</listaEnmiendas>
+<votaciones>
+<fichGenVotaciones>
+<fichUrlVotaciones>/web/ficopendataservlet?legis=15&amp;tipoFich=12&amp;tipoEx=621&amp;numEx=000010</fichUrlVotaciones>
+<fichFormatoVotaciones>xml</fichFormatoVotaciones>
+<fichIconoVotaciones>icon-xml-linea</fichIconoVotaciones>
+</fichGenVotaciones>
+</votaciones>
+</iniciativa>
+<iniciativa>
+<tipoExpediente>600</tipoExpediente>
+<numeroExpediente>000001</numeroExpediente>
+<titulo>Proposición de Reforma del artículo 49 de la Constitución Española.  (600/000001)</titulo>
+<urlPagina>/web/actividadparlamentaria/iniciativas/detalleiniciativa/index.html?legis=15&amp;id1=600&amp;id2=000001</urlPagina>
+<fichero>
+<fichUrl>/web/ficopendataservlet?legis=15&amp;tipoFich=3&amp;tipoEx=600&amp;numEx=000001</fichUrl>
+<fichFormato>xml</fichFormato>
+<fichIcono>icon-xml-linea</fichIcono>
+</fichero>
+<listaEnmiendas>
+<tituloListaEnm>Enmiendas y propuestas de veto</tituloListaEnm>
+<urlListaEnm>/web/actividadparlamentaria/iniciativas/enmiendas/index.html?id1=600&amp;id2=000001&amp;legis=15</urlListaEnm>
+<fichGenEnmiendas>
+<fichUrlEnmiendas>https://www.senado.es/legis15/expedientes/600/enmiendas/global_enmiendas_vetos_15_600000001.xml</fichUrlEnmiendas>
+<fichFormatoEnmiendas>xml</fichFormatoEnmiendas>
+<fichIconoEnmiendas>icon-xml-linea</fichIconoEnmiendas>
+</fichGenEnmiendas>
+</listaEnmiendas>
+<votaciones>
+<fichGenVotaciones>
+<fichUrlVotaciones>/web/ficopendataservlet?legis=15&amp;tipoFich=12&amp;tipoEx=600&amp;numEx=000001</fichUrlVotaciones>
+<fichFormatoVotaciones>xml</fichFormatoVotaciones>
+<fichIconoVotaciones>icon-xml-linea</fichIconoVotaciones>
+</fichGenVotaciones>
+<votacion>
+<tituloVotacion>Votación final sobre el conjunto</tituloVotacion>
+<urlVotacion>/web/actividadparlamentaria/sesionesplenarias/pleno/rwdsesionespleno/detalle/votaciones/index.html?legis=15&amp;id1=10&amp;id2=52</urlVotacion>
+<fichVotacion>
+<fichUrlVotacion>https://www.senado.es/legis15/votaciones/ses_10_52.xml</fichUrlVotacion>
+<fichFormatoVotacion>xml</fichFormatoVotacion>
+<fichIconoVotacion>icon-xml-linea</fichIconoVotacion>
+</fichVotacion>
+</votacion>
+</votaciones>
+</iniciativa>
+<iniciativa>
+<tipoExpediente>600</tipoExpediente>
+<numeroExpediente>000002</numeroExpediente>
+<titulo>Proposición de Reforma del apartado 3 del artículo 69 de la Constitución Española, a los efectos de que la isla de Formentera elija un senador propio.  (600/000002)</titulo>
+<urlPagina>/web/actividadparlamentaria/iniciativas/detalleiniciativa/index.html?legis=15&amp;id1=600&amp;id2=000002</urlPagina>
+<fichero>
+<fichUrl>/web/ficopendataservlet?legis=15&amp;tipoFich=3&amp;tipoEx=600&amp;numEx=000002</fichUrl>
+<fichFormato>xml</fichFormato>
+<fichIcono>icon-xml-linea</fichIcono>
+</fichero>
+<votaciones>
+<fichGenVotaciones>
+<fichUrlVotaciones>/web/ficopendataservlet?legis=15&amp;tipoFich=12&amp;tipoEx=600&amp;numEx=000002</fichUrlVotaciones>
+<fichFormatoVotaciones>xml</fichFormatoVotaciones>
+<fichIconoVotaciones>icon-xml-linea</fichIconoVotaciones>
+</fichGenVotaciones>
+</votaciones>
+</iniciativa>
+</listaIniciativasLegislativas>

@@ -3,8 +3,8 @@
 "use strict";
 
 const PAGINA = 30;
-const TIPOS = { normas: "Normas", nombramientos: "Nombramientos", consejo: "Consejo de Ministros" };
-const ORDEN_TIPO = { consejo: 0, normas: 1, nombramientos: 2 };
+const TIPOS = { normas: "Normas", nombramientos: "Nombramientos", consejo: "Consejo de Ministros", parlamento: "Parlamento" };
+const ORDEN_TIPO = { consejo: 0, parlamento: 1, normas: 2, nombramientos: 3 };
 const DIAS = ["domingo", "lunes", "martes", "miércoles", "jueves", "viernes", "sábado"];
 const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
                "septiembre", "octubre", "noviembre", "diciembre"];
@@ -136,7 +136,7 @@ function htmlTarjeta(it) {
     ${it.org ? `<p class="org">${esc(it.org)}</p>` : ""}
     ${cuerpo}
     <div class="acciones">
-      <a class="btn btn-primario" href="${esc(it.url)}" target="_blank" rel="noopener">${it.fuente === "boe" ? "Leer en el BOE" : "Ver resumen oficial"} ${ICONO.externo}</a>
+      <a class="btn btn-primario" href="${esc(it.url)}" target="_blank" rel="noopener">${{ boe: "Leer en el BOE", senado: "Ver tramitación" }[it.fuente] || "Ver resumen oficial"} ${ICONO.externo}</a>
       ${extra}
     </div>
   </article>`;

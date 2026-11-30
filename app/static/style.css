@@ -10,6 +10,7 @@
   --normas: #2f6fde;
   --nombramientos: #8250df;
   --consejo: #e85d4a;
+  --parlamento: #c2410c;
   --ia: #0e7c86;
   --ok: #1f9d55;
   --ko: #d93025;
@@ -29,6 +30,7 @@
     --normas: #6ea2ff;
     --nombramientos: #b392f0;
     --consejo: #ff8a75;
+    --parlamento: #fb923c;
     --ia: #4fd1c5;
     --ok: #3ccf7e;
     --ko: #ff6b5e;
@@ -173,6 +175,7 @@ body.vista-guia .filtros { display: none; }
 .t-normas { --c: var(--normas); }
 .t-nombramientos { --c: var(--nombramientos); }
 .t-consejo { --c: var(--consejo); }
+.t-parlamento { --c: var(--parlamento); }
 
 .meta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
 .tag {
