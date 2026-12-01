@@ -1,0 +1,76 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {},
+ "dia": {
+  "titular": "El BOE publica los ceses del presidente del Gobierno y de los miembros del Gobierno",
+  "puntos": [
+   {
+    "texto": "Dos reales decretos de 30 de noviembre declaran el cese de Pedro Sánchez Pérez-Castejón como presidente del Gobierno y el cese de los miembros del Gobierno.",
+    "fuentes": [
+     "boe:BOE-A-2026-25185",
+     "boe:BOE-A-2026-25186"
+    ]
+   },
+   {
+    "texto": "Se nombran vocales del Consejo Consultivo de la Agencia Española de Protección de Datos mediante una orden del Ministerio de la Presidencia, Justicia y Relaciones con las Cortes.",
+    "fuentes": [
+     "boe:BOE-A-2026-25189"
+    ]
+   },
+   {
+    "texto": "La Fiscal General del Estado dispone ceses y nombramientos de fiscales delegados en las fiscalías de Barcelona, Valladolid, Ávila, A Coruña y Cantabria.",
+    "fuentes": [
+     "boe:BOE-A-2026-25194",
+     "boe:BOE-A-2026-25195",
+     "boe:BOE-A-2026-25196",
+     "boe:BOE-A-2026-25197",
+     "boe:BOE-A-2026-25198"
+    ]
+   },
+   {
+    "texto": "Se publican jubilaciones de la magistrada Esperanza Brox Martorell y de la fiscal María Begoña López Leonor, de la Fiscalía Provincial de Madrid.",
+    "fuentes": [
+     "boe:BOE-A-2026-25187",
+     "boe:BOE-A-2026-25190"
+    ]
+   },
+   {
+    "texto": "Se resuelven convocatorias de libre designación y un concurso específico en varios organismos, y se nombra personal funcionario de carrera en la Escala de Titulados Superiores de Organismos Autónomos del Ministerio de Industria, Comercio y Turismo.",
+    "fuentes": [
+     "boe:BOE-A-2026-25188",
+     "boe:BOE-A-2026-25191",
+     "boe:BOE-A-2026-25192",
+     "boe:BOE-A-2026-25193"
+    ]
+   },
+   {
+    "texto": "Las universidades de La Laguna, Politécnica de Cartagena y Valladolid nombran o integran profesorado titular.",
+    "fuentes": [
+     "boe:BOE-A-2026-25199",
+     "boe:BOE-A-2026-25200",
+     "boe:BOE-A-2026-25201"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-01",
+ "ids": [
+  "boe:BOE-A-2026-25185",
+  "boe:BOE-A-2026-25186",
+  "boe:BOE-A-2026-25187",
+  "boe:BOE-A-2026-25188",
+  "boe:BOE-A-2026-25189",
+  "boe:BOE-A-2026-25190",
+  "boe:BOE-A-2026-25191",
+  "boe:BOE-A-2026-25192",
+  "boe:BOE-A-2026-25193",
+  "boe:BOE-A-2026-25194",
+  "boe:BOE-A-2026-25195",
+  "boe:BOE-A-2026-25196",
+  "boe:BOE-A-2026-25197",
+  "boe:BOE-A-2026-25198",
+  "boe:BOE-A-2026-25199",
+  "boe:BOE-A-2026-25200",
+  "boe:BOE-A-2026-25201"
+ ]
+}
