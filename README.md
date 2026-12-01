@@ -20,7 +20,7 @@ hay una forma permitida de acceder. Para mostrarlo en la web, volver a añadir e
 07:00 UTC  Tarea programada de Claude Code (incluida en la suscripción)
              └─ sigue TAREA_RESUMENES.md: prepara lo pendiente, lo resume, valida y
                 publica resumenes/<fecha>.json en la rama claude/resumenes
-08:00 UTC  GitHub Action "Pages" (.github/workflows/pages.yml)
+08:17 UTC  GitHub Action "Pages" (y 10:17 de respaldo) (.github/workflows/pages.yml)
              ├─ app.recoger: descarga BOE y Moncloa → datos/<fecha>.json en la rama datos
              ├─ app.sitio: junta datos y resúmenes (validando las citas) → _site
              └─ publica _site en GitHub Pages
