@@ -17,20 +17,22 @@ hay una forma permitida de acceder. Para mostrarlo en la web, volver a añadir e
 ## Cómo funciona
 
 ```
-07:00 UTC  Tarea programada de Claude Code (incluida en la suscripción)
-             └─ sigue TAREA_RESUMENES.md: prepara lo pendiente, lo resume, valida y
-                publica resumenes/<fecha>.json en la rama claude/resumenes
-08:17 UTC  GitHub Action "Pages" (y 10:17 de respaldo) (.github/workflows/pages.yml)
-             ├─ app.recoger: descarga BOE y Moncloa → datos/<fecha>.json en la rama datos
-             ├─ app.sitio: junta datos y resúmenes (validando las citas) → _site
-             └─ publica _site en GitHub Pages
+08:00 Madrid  Tarea programada de Claude Code (incluida en la suscripción)
+                └─ sigue TAREA_RESUMENES.md: prepara lo pendiente, lo resume, valida y
+                   publica resumenes/<fecha>.json en la rama claude/resumenes
+      ↓ el push a claude/resumenes lanza su workflow «Publicar web», que lanza «Pages» en main
+      GitHub Action "Pages" (.github/workflows/pages.yml)
+                ├─ app.recoger: descarga BOE y Moncloa → datos/<fecha>.json en la rama datos
+                ├─ app.sitio: junta datos y resúmenes (validando las citas) → _site
+                └─ publica _site en GitHub Pages
+08:17 y 10:17 UTC  Respaldo por cron (el cron de GitHub no es fiable: a veces no se lanza)
 ```
 
 | Rama | Contenido | La escribe |
 |---|---|---|
 | `main` | Código | Tú |
 | `datos` | Historial: un JSON por día con las publicaciones | La Action |
-| `claude/resumenes` | Un JSON por día con los resúmenes | La tarea de Claude Code |
+| `claude/resumenes` | Un JSON por día con los resúmenes, y el workflow «Publicar web» | La tarea de Claude Code |
 
 Si la tarea de Claude falla un día, la web se publica igual, sin resúmenes, y la tarea recupera
 los días pendientes (últimos 3) en la siguiente ejecución.
