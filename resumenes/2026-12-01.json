@@ -1,6 +1,16 @@
 {
  "modelo": "claude-sonnet-5-5",
- "items": {},
+ "items": {
+  "moncloa:https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/011226-rueda-prensa-ministros.aspx": {
+   "resumen": "El Consejo de Ministros acuerda recurrir ante el Tribunal Constitucional nueve artículos de la Ley Universitaria para Andalucía. Según el Gobierno en funciones, invaden competencias estatales en Seguridad Social, legislación laboral y normativa básica universitaria.",
+   "puntos": [
+    "Se recurren nueve artículos de la ley universitaria andaluza, tras el informe del Consejo de Estado.",
+    "Según el Gobierno en funciones, la ley vulnera además la autonomía universitaria.",
+    "El Gobierno informa de 2.362 solicitudes de ayudas en Ceuta, con 1.730 acordadas por 14,76 millones de euros (a 26 de noviembre)."
+   ],
+   "relevancia": "media"
+  }
+ },
  "dia": {
   "titular": "El BOE publica los ceses del presidente del Gobierno y de los miembros del Gobierno",
   "puntos": [
@@ -9,6 +19,12 @@
     "fuentes": [
      "boe:BOE-A-2026-25185",
      "boe:BOE-A-2026-25186"
+    ]
+   },
+   {
+    "texto": "El Consejo de Ministros acuerda interponer un recurso de inconstitucionalidad contra nueve artículos de la Ley Universitaria para Andalucía; según el Gobierno en funciones, invaden competencias del Estado.",
+    "fuentes": [
+     "moncloa:https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/011226-rueda-prensa-ministros.aspx"
     ]
    },
    {
@@ -35,17 +51,12 @@
     ]
    },
    {
-    "texto": "Se resuelven convocatorias de libre designación y un concurso específico en varios organismos, y se nombra personal funcionario de carrera en la Escala de Titulados Superiores de Organismos Autónomos del Ministerio de Industria, Comercio y Turismo.",
+    "texto": "Se resuelven convocatorias de libre designación y un concurso específico en varios organismos, y se nombra personal funcionario de carrera en la Escala de Titulados Superiores de Organismos Autónomos del Ministerio de Industria, Comercio y Turismo. Además, las universidades de La Laguna, Politécnica de Cartagena y Valladolid nombran o integran profesorado titular.",
     "fuentes": [
      "boe:BOE-A-2026-25188",
      "boe:BOE-A-2026-25191",
      "boe:BOE-A-2026-25192",
-     "boe:BOE-A-2026-25193"
-    ]
-   },
-   {
-    "texto": "Las universidades de La Laguna, Politécnica de Cartagena y Valladolid nombran o integran profesorado titular.",
-    "fuentes": [
+     "boe:BOE-A-2026-25193",
      "boe:BOE-A-2026-25199",
      "boe:BOE-A-2026-25200",
      "boe:BOE-A-2026-25201"
@@ -71,6 +82,7 @@
   "boe:BOE-A-2026-25198",
   "boe:BOE-A-2026-25199",
   "boe:BOE-A-2026-25200",
-  "boe:BOE-A-2026-25201"
+  "boe:BOE-A-2026-25201",
+  "moncloa:https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/011226-rueda-prensa-ministros.aspx"
  ]
 }

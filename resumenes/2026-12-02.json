@@ -1,0 +1,62 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {},
+ "dia": {
+  "titular": "El BOE publica solo nombramientos: jueces, letrado del Supremo, funcionarios y profesorado universitario",
+  "puntos": [
+   {
+    "texto": "El Pleno del CGPJ nombra a un juez sustituto en Castilla y León, una jueza sustituta en Cataluña para el año judicial 2026/2027 y un letrado titular del Gabinete Técnico del Tribunal Supremo en el orden penal.",
+    "fuentes": [
+     "boe:BOE-A-2026-25287",
+     "boe:BOE-A-2026-25288",
+     "boe:BOE-A-2026-25289"
+    ]
+   },
+   {
+    "texto": "Se resuelven concursos específicos y convocatorias de libre designación en los ministerios de Presidencia y Justicia, Industria y Turismo, Agricultura e Inclusión y Seguridad Social.",
+    "fuentes": [
+     "boe:BOE-A-2026-25290",
+     "boe:BOE-A-2026-25291",
+     "boe:BOE-A-2026-25292",
+     "boe:BOE-A-2026-25294"
+    ]
+   },
+   {
+    "texto": "Se nombran miembros de la Comisión de Normas Españolas de Descripción Archivística y personal funcionario de carrera del Cuerpo Especial de Instituciones Penitenciarias por promoción interna.",
+    "fuentes": [
+     "boe:BOE-A-2026-25293",
+     "boe:BOE-A-2026-25295"
+    ]
+   },
+   {
+    "texto": "Las universidades de Vigo, Valladolid, Alicante y Málaga nombran profesorado titular y catedrático; La Laguna anula su resolución de 16 de noviembre de 2026 de nombramientos.",
+    "fuentes": [
+     "boe:BOE-A-2026-25296",
+     "boe:BOE-A-2026-25297",
+     "boe:BOE-A-2026-25298",
+     "boe:BOE-A-2026-25299",
+     "boe:BOE-A-2026-25300",
+     "boe:BOE-A-2026-25301"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-02",
+ "ids": [
+  "boe:BOE-A-2026-25287",
+  "boe:BOE-A-2026-25288",
+  "boe:BOE-A-2026-25289",
+  "boe:BOE-A-2026-25290",
+  "boe:BOE-A-2026-25291",
+  "boe:BOE-A-2026-25292",
+  "boe:BOE-A-2026-25293",
+  "boe:BOE-A-2026-25294",
+  "boe:BOE-A-2026-25295",
+  "boe:BOE-A-2026-25296",
+  "boe:BOE-A-2026-25297",
+  "boe:BOE-A-2026-25298",
+  "boe:BOE-A-2026-25299",
+  "boe:BOE-A-2026-25300",
+  "boe:BOE-A-2026-25301"
+ ]
+}
