@@ -1,0 +1,15 @@
+# Cuando la tarea programada de Claude publica resúmenes en esta rama, lanza el workflow
+# "Pages" de main para que la web se actualice en el momento (sin depender del cron de GitHub).
+name: Publicar web
+on:
+  push:
+    branches: ["claude/resumenes"]
+permissions:
+  actions: write
+jobs:
+  lanzar:
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh workflow run pages.yml --ref main -R "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}
