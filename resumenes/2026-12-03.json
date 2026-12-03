@@ -1,0 +1,180 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {
+  "boe:BOE-A-2026-25356": {
+   "resumen": "El Pleno del CGPJ extiende a la Carrera Judicial dos novedades de la reducción de jornada por cuidado: podrá prorrogarse en casos de gran discapacidad o gran dependencia y compartirse entre ambos progenitores.",
+   "puntos": [
+    "La prórroga va más allá de los límites de edad previstos, mientras persista la necesidad de cuidado acreditada y la convivencia.",
+    "Ambos progenitores, adoptantes, guardadores o acogedores pueden compartir hasta un máximo del 100 % de reducción.",
+    "Responde a la reforma del Estatuto Básico del Empleado Público por la Ley 4/2026, de 1 de octubre."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-25357": {
+   "resumen": "Se publica la entrada en vigor del acuerdo de cooperación científica entre España y Estados Unidos sobre la estación de seguimiento de la NASA, firmado en Madrid el 10 de junio de 2024.",
+   "puntos": [
+    "Entró en vigor el 23 de abril de 2025, fecha de la última nota del canje de notas."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-25358": {
+   "resumen": "Hacienda modifica los modelos 695 y 696 de la tasa judicial: el 696 solo recogerá la tasa del orden civil y ambos modelos se presentarán únicamente por internet.",
+   "puntos": [
+    "Se eliminan las casillas de la cuantía variable y de las tasas declaradas nulas.",
+    "Desaparece la vía de predeclaración.",
+    "Se aplica a los modelos presentados desde el 1 de enero de 2027; la orden entra en vigor al día siguiente de su publicación."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-25359": {
+   "resumen": "Hacienda regula cómo los ayuntamientos y diputaciones pedirán al Estado la compensación por la exención del IBI y la reducción del IAE por la DANA Adam en la Comunitat Valenciana.",
+   "puntos": [
+    "Las solicitudes se tramitan solo por la Oficina Virtual para la Coordinación Financiera con las Entidades Locales, con firma electrónica.",
+    "Deben ir con una relación de recibos y su situación de cobro.",
+    "Las cuantías compensadas de cuotas cobradas y pendientes de devolución se destinan a devolverlas a los contribuyentes.",
+    "El plazo es el general de prescripción de cuatro años."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-25360": {
+   "resumen": "Se publica el acuerdo del Consejo de Ministros que declara obligaciones de servicio público en las rutas aéreas directas El Hierro-La Gomera, El Hierro-La Palma y La Gomera-La Palma.",
+   "puntos": [
+    "Mínimo de dos frecuencias semanales de ida y vuelta, en días distintos.",
+    "Tarifa de referencia de 84 euros por trayecto de ida en las tres rutas; las tarifas flexibles no pueden superarla en más de un 30 %.",
+    "Vigencia de un año desde el inicio de las operaciones.",
+    "Aplicable desde el día siguiente a la publicación de la nota informativa en el DOUE, y efectiva tras aprobarse los programas de servicios."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-25361": {
+   "resumen": "Se corrigen cinco errores de la Ley 8/2026 de Ordenación del Transporte Marítimo de Cantabria, sobre todo la expresión «marítimo o fluvial», que pasa a «marítimo o en aguas continentales».",
+   "puntos": [
+    "Afecta al preámbulo y a las disposiciones adicional primera, transitoria única y finales primera y cuarta.",
+    "La transitoria única remite ahora al apartado 5 del artículo 25."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-25362": {
+   "resumen": "Navarra adapta su normativa del IVA y del impuesto sobre el valor de la producción de energía eléctrica a las medidas estatales, para aplicar las mismas normas que en el resto del Estado.",
+   "puntos": [
+    "IVA del 10 % para electricidad (hasta 10 kW o bono social con vulnerabilidad severa), gas natural, pellets y leña en noviembre y diciembre de 2026, si el IPC correspondiente supera el 15 % interanual.",
+    "Desde el 1 de diciembre de 2026, los alquileres de viviendas amuebladas de menos de 30 días dejan de estar exentos y tributan al 10 %.",
+    "Desde el 1 de enero de 2028, no hay que autoliquidar el IVPEE cuando el tipo sea del 0 %.",
+    "Entra en vigor el día de su publicación en el Boletín Oficial de Navarra."
+   ],
+   "relevancia": "alta"
+  },
+  "boe:BOE-A-2026-25363": {
+   "resumen": "Baleares modifica la Ley de capitalidad de Palma: eleva a 60 millones de euros anuales la aportación mínima autonómica por costes de capitalidad y refuerza la colaboración y financiación de servicios.",
+   "puntos": [
+    "La aportación mínima anual pasa de 30 a 60 millones de euros y se actualizará con los precios y la población.",
+    "Si la administración competente no presta servicios de interés concurrente, la comunidad y el Consejo Insular deberán financiar los que presta el Ayuntamiento.",
+    "Se prevén agentes cívicos con funciones de información y vigilancia.",
+    "Se añaden principios de igualdad y perspectiva de género a la actuación municipal."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-25364": {
+   "resumen": "Baleares aprueba una ley sobre las relaciones económicas del matrimonio, aplicable a los matrimonios regidos por su derecho civil, con reglas sobre cargas familiares, vivienda familiar y responsabilidad ante terceros.",
+   "puntos": [
+    "Los cónyuges tienen los mismos derechos y deberes domésticos y deben informarse sobre ingresos y patrimonio.",
+    "Disponer o gravar la vivienda familiar exige el consentimiento expreso del otro cónyuge o autorización judicial.",
+    "Los actos sin ese consentimiento son anulables; la acción caduca a los cuatro años.",
+    "Texto recortado: solo se resume la parte disponible."
+   ],
+   "relevancia": "media"
+  }
+ },
+ "dia": {
+  "titular": "Navarra adapta el IVA energético y de alquileres; Hacienda regula compensaciones por la DANA.",
+  "puntos": [
+   {
+    "texto": "Navarra adapta su normativa a las medidas estatales: IVA del 10 % en energía en noviembre y diciembre de 2026 según el IPC, y alquileres de viviendas amuebladas de menos de 30 días sujetos al 10 % desde el 1 de diciembre.",
+    "fuentes": [
+     "boe:BOE-A-2026-25362"
+    ]
+   },
+   {
+    "texto": "Hacienda regula el procedimiento para compensar a los ayuntamientos por la exención del IBI y la reducción del IAE tras la DANA Adam en la Comunitat Valenciana.",
+    "fuentes": [
+     "boe:BOE-A-2026-25359"
+    ]
+   },
+   {
+    "texto": "La tasa judicial (modelos 695 y 696) pasará a presentarse solo por internet y el 696 solo recogerá el orden civil, desde el 1 de enero de 2027.",
+    "fuentes": [
+     "boe:BOE-A-2026-25358"
+    ]
+   },
+   {
+    "texto": "Baleares aprueba la ley del régimen patrimonial del matrimonio y eleva a 60 millones de euros anuales la aportación mínima por la capitalidad de Palma.",
+    "fuentes": [
+     "boe:BOE-A-2026-25364",
+     "boe:BOE-A-2026-25363"
+    ]
+   },
+   {
+    "texto": "El Consejo de Ministros declara obligaciones de servicio público en tres rutas aéreas directas entre El Hierro, La Gomera y La Palma, con tarifa de referencia de 84 euros por trayecto.",
+    "fuentes": [
+     "boe:BOE-A-2026-25360"
+    ]
+   },
+   {
+    "texto": "El CGPJ extiende a jueces y juezas la prórroga y el reparto de la reducción de jornada en casos de gran dependencia. Además se publican nombramientos y destinos en ministerios y universidades.",
+    "fuentes": [
+     "boe:BOE-A-2026-25356",
+     "boe:BOE-A-2026-25375",
+     "boe:BOE-A-2026-25379"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-03",
+ "ids": [
+  "boe:BOE-A-2026-25356",
+  "boe:BOE-A-2026-25357",
+  "boe:BOE-A-2026-25358",
+  "boe:BOE-A-2026-25359",
+  "boe:BOE-A-2026-25360",
+  "boe:BOE-A-2026-25361",
+  "boe:BOE-A-2026-25362",
+  "boe:BOE-A-2026-25363",
+  "boe:BOE-A-2026-25364",
+  "boe:BOE-A-2026-25365",
+  "boe:BOE-A-2026-25366",
+  "boe:BOE-A-2026-25367",
+  "boe:BOE-A-2026-25368",
+  "boe:BOE-A-2026-25369",
+  "boe:BOE-A-2026-25370",
+  "boe:BOE-A-2026-25371",
+  "boe:BOE-A-2026-25372",
+  "boe:BOE-A-2026-25373",
+  "boe:BOE-A-2026-25374",
+  "boe:BOE-A-2026-25375",
+  "boe:BOE-A-2026-25376",
+  "boe:BOE-A-2026-25377",
+  "boe:BOE-A-2026-25378",
+  "boe:BOE-A-2026-25379",
+  "boe:BOE-A-2026-25380",
+  "boe:BOE-A-2026-25381",
+  "boe:BOE-A-2026-25382",
+  "boe:BOE-A-2026-25383",
+  "boe:BOE-A-2026-25384",
+  "boe:BOE-A-2026-25385",
+  "boe:BOE-A-2026-25386",
+  "boe:BOE-A-2026-25387",
+  "boe:BOE-A-2026-25388",
+  "boe:BOE-A-2026-25389",
+  "boe:BOE-A-2026-25390",
+  "boe:BOE-A-2026-25391",
+  "boe:BOE-A-2026-25392",
+  "boe:BOE-A-2026-25393",
+  "boe:BOE-A-2026-25394",
+  "boe:BOE-A-2026-25395",
+  "boe:BOE-A-2026-25396",
+  "boe:BOE-A-2026-25397",
+  "boe:BOE-A-2026-25398",
+  "boe:BOE-A-2026-25399",
+  "boe:BOE-A-2026-25400"
+ ]
+}
