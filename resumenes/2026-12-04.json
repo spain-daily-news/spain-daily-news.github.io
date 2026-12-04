@@ -1,0 +1,156 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {
+  "boe:BOE-A-2026-25476": {
+   "resumen": "España y Panamá acuerdan que el Instituto del Patrimonio Cultural de España investigue y restaure la «Bandera Herida» panameña, símbolo ligado a la separación de Colombia en 1903.",
+   "puntos": [
+    "España aportará hasta 88.697,84 euros para diagnóstico, estudios y restauración, con cargo al presupuesto de 2027.",
+    "Panamá cubrirá seguro, embalaje, traslados de la pieza y de sus técnicos, y permisos aduaneros.",
+    "Entró en vigor el 24 de noviembre de 2026 y dura hasta el fin de 2027."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-25477": {
+   "resumen": "Se crea en el Centro de Estudios Jurídicos una División que gestionará las becas y ayudas para preparar oposiciones a la carrera judicial y fiscal, letrados de Justicia y abogados del Estado.",
+   "puntos": [
+    "Las becas pasaron de 245 en 2022 a 1.425 en 2026, con un presupuesto de 17.955.000 euros en 2026.",
+    "Cada beca individual es de 12.600 euros en 2026.",
+    "Entra en vigor el día siguiente a su publicación en el BOE."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-25478": {
+   "resumen": "Se actualiza el formulario 035 del IVA (regímenes especiales de servicios y ventas a distancia a consumidores) según el reglamento de la UE 2026/1869, y se cambia la descripción de la clave 13 de los libros registro de facturas recibidas.",
+   "puntos": [
+    "Entra en vigor el 1 de enero de 2027.",
+    "Se aplica a los formularios 035 presentados y a los registros de facturas recibidas remitidos desde esa fecha."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-25479": {
+   "resumen": "Hacienda actualiza varios modelos informativos: 346 (subvenciones a agricultores), 198, 190, 187, 289 y el anexo del modelo 210 de no residentes, con nuevos campos y claves.",
+   "puntos": [
+    "Modelo 346: nuevo campo «Ayudas directas desacopladas».",
+    "Modelo 198: nueva clave para escisiones parciales sin reducción de capital y nuevo campo de resultado de la operación.",
+    "Modelo 289: se añaden Mongolia y Papúa Nueva Guinea y se suprimen Túnez y Liberia.",
+    "Se aplica a las declaraciones del ejercicio 2026 que se presenten desde el 1 de enero de 2027."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-25480": {
+   "resumen": "Se fijan los costes tipo de 2025 para compensar el transporte de mercancías (no incluidas en el anexo I del TFUE) con origen o destino en Canarias, por vía marítima y aérea.",
+   "puntos": [
+    "Rutas: tráfico interinsular y Canarias-Cádiz (marítimo) y Canarias-Madrid (aéreo).",
+    "Las cuantías figuran en el anexo de la orden.",
+    "Entra en vigor el día siguiente a su publicación en el BOE."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-25481": {
+   "resumen": "Se fijan los costes tipo de 2025 para compensar el transporte de mercancías incluidas en el anexo I del TFUE con origen o destino en Canarias, por vía marítima y aérea.",
+   "puntos": [
+    "Rutas: tráfico interinsular y Canarias-Cádiz (marítimo) y Madrid-Canarias (aéreo).",
+    "Las cuantías figuran en el anexo de la orden.",
+    "Entra en vigor el día siguiente a su publicación en el BOE."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-25482": {
+   "resumen": "Se actualizan los modelos de información que las gestoras de fondos de pensiones envían al supervisor, con nuevos campos de sostenibilidad y nuevos modelos de flujos de caja y de derivados.",
+   "puntos": [
+    "Los promotores de determinados planes de pensiones deberán remitir información a las gestoras.",
+    "Incluye fondos de empleo de promoción pública abiertos y planes de pensiones simplificados.",
+    "Entra en vigor el día siguiente a su publicación en el BOE."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-25483": {
+   "resumen": "El Consorcio de Compensación de Seguros reasegurará también los gastos de defensa jurídica, judiciales e intereses legales de la responsabilidad civil por daños nucleares reclamados entre el año décimo y el trigésimo tras un accidente.",
+   "puntos": [
+    "Adapta la cobertura de Ascó I y II a una sola póliza y un solo límite de responsabilidad.",
+    "Entra en vigor el día siguiente a su publicación y se aplica a operaciones de seguro iniciadas desde el 1 de enero de 2026."
+   ],
+   "relevancia": "baja"
+  }
+ },
+ "dia": {
+  "titular": "Hacienda actualiza modelos tributarios para 2027 y se crea una división para gestionar las becas de oposiciones de Justicia.",
+  "puntos": [
+   {
+    "texto": "Hacienda actualiza el formulario 035 del IVA y los modelos informativos 346, 198, 190, 187, 289 y 210, que se aplicarán desde el 1 de enero de 2027.",
+    "fuentes": [
+     "boe:BOE-A-2026-25478",
+     "boe:BOE-A-2026-25479"
+    ]
+   },
+   {
+    "texto": "El Centro de Estudios Jurídicos crea una División para gestionar las becas de preparación de oposiciones de Justicia: 1.425 becas y 17.955.000 euros en 2026.",
+    "fuentes": [
+     "boe:BOE-A-2026-25477"
+    ]
+   },
+   {
+    "texto": "Se fijan los costes tipo de 2025 para compensar el transporte marítimo y aéreo de mercancías con origen o destino en Canarias.",
+    "fuentes": [
+     "boe:BOE-A-2026-25480",
+     "boe:BOE-A-2026-25481"
+    ]
+   },
+   {
+    "texto": "El Consorcio de Compensación de Seguros reasegurará también gastos de defensa jurídica e intereses en daños nucleares reclamados entre los años 10 y 30 tras un accidente; también se actualizan modelos de información de fondos de pensiones.",
+    "fuentes": [
+     "boe:BOE-A-2026-25483",
+     "boe:BOE-A-2026-25482"
+    ]
+   },
+   {
+    "texto": "España y Panamá acuerdan que España restaure la «Bandera Herida» panameña, con hasta 88.697,84 euros.",
+    "fuentes": [
+     "boe:BOE-A-2026-25476"
+    ]
+   },
+   {
+    "texto": "Nombramientos y ascensos: dos ascensos en la Armada, nombramientos de funcionarios de carrera y de profesorado universitario, y resoluciones de libre designación de letrados de Justicia.",
+    "fuentes": [
+     "boe:BOE-A-2026-25484",
+     "boe:BOE-A-2026-25485",
+     "boe:BOE-A-2026-25486",
+     "boe:BOE-A-2026-25487",
+     "boe:BOE-A-2026-25489",
+     "boe:BOE-A-2026-25490",
+     "boe:BOE-A-2026-25491",
+     "boe:BOE-A-2026-25500"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-04",
+ "ids": [
+  "boe:BOE-A-2026-25476",
+  "boe:BOE-A-2026-25477",
+  "boe:BOE-A-2026-25478",
+  "boe:BOE-A-2026-25479",
+  "boe:BOE-A-2026-25480",
+  "boe:BOE-A-2026-25481",
+  "boe:BOE-A-2026-25482",
+  "boe:BOE-A-2026-25483",
+  "boe:BOE-A-2026-25484",
+  "boe:BOE-A-2026-25485",
+  "boe:BOE-A-2026-25486",
+  "boe:BOE-A-2026-25487",
+  "boe:BOE-A-2026-25488",
+  "boe:BOE-A-2026-25489",
+  "boe:BOE-A-2026-25490",
+  "boe:BOE-A-2026-25491",
+  "boe:BOE-A-2026-25492",
+  "boe:BOE-A-2026-25493",
+  "boe:BOE-A-2026-25494",
+  "boe:BOE-A-2026-25495",
+  "boe:BOE-A-2026-25496",
+  "boe:BOE-A-2026-25497",
+  "boe:BOE-A-2026-25498",
+  "boe:BOE-A-2026-25499",
+  "boe:BOE-A-2026-25500",
+  "boe:BOE-A-2026-25501"
+ ]
+}
