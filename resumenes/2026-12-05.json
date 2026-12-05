@@ -1,0 +1,188 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {
+  "boe:BOE-A-2026-25570": {
+   "resumen": "Se crea un Consulado Honorario de España en Numea, con competencia en Nueva Caledonia y Wallis y Futuna, y se eleva a Consulado Honorario la oficina de Papeete, que abarcará toda la Polinesia francesa.",
+   "puntos": [
+    "La oficina de Papeete pasa de Viceconsulado a Consulado Honorario.",
+    "Numea cubrirá Nueva Caledonia y Wallis y Futuna.",
+    "No supone incremento del gasto público.",
+    "Entra en vigor el día siguiente al de su publicación."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-25571": {
+   "resumen": "Se crea el Consulado Honorario de España en Santo Domingo Este (República Dominicana), con competencia en Boca Chica, Santo Domingo Este y la provincia de San Pedro de Macorís.",
+   "puntos": [
+    "Facilita la asistencia consular a españoles residentes o turistas en esa zona.",
+    "No supone incremento del gasto público."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-25572": {
+   "resumen": "Se crea un Viceconsulado Honorario de España en Valera, con competencia en el estado venezolano de Trujillo, y se limita la circunscripción del Viceconsulado de Mérida al estado de Mérida.",
+   "puntos": [
+    "Desde 2003 la comunidad española en Trujillo dependía del Viceconsulado de Mérida.",
+    "No supone incremento del gasto público."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-25573": {
+   "resumen": "Se crean tres Consulados Honorarios de España en Eslovaquia, con sede en Banská Bystrica, Zilina y Nitra, cada uno con su circunscripción regional.",
+   "puntos": [
+    "Banská Bystrica: región de Banská Bystrica.",
+    "Zilina: regiones de Zilina y Trenčín.",
+    "Nitra: región de Nitra.",
+    "Entra en vigor el día siguiente al de su publicación."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-25574": {
+   "resumen": "Se crean tres Consulados Honorarios de España en Uruguay, con sede en Punta del Este, Colonia del Sacramento y Salto, y circunscripciones por departamentos.",
+   "puntos": [
+    "Punta del Este: Rocha, Maldonado y Lavalleja.",
+    "Colonia del Sacramento: Colonia y Soriano.",
+    "Salto: Salto, Artigas, Rivera, Tacuarembó, Paysandú y Río Negro.",
+    "Entra en vigor el día siguiente al de su publicación."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-25575": {
+   "resumen": "Se eleva a Consulado Honorario la Oficina Consular Honoraria de España en Thorshavn, que abarcará todo el territorio de las Islas Feroe.",
+   "puntos": [
+    "Entra en vigor el día siguiente al de su publicación.",
+    "No supone incremento del gasto público."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-25576": {
+   "resumen": "Se publican los nuevos precios de venta al público de determinadas labores de tabaco (cigarrillos, cigarros, picaduras y otras) en expendedurías de la Península, Baleares, Ceuta y Melilla.",
+   "puntos": [
+    "Los precios incluyen todos los tributos.",
+    "Hay listados distintos para Península e Illes Balears y para Ceuta y Melilla.",
+    "Entra en vigor el mismo día de su publicación."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-25577": {
+   "resumen": "La CNMV simplifica cuatro circulares sobre fondos de inversión y servicios de inversión, reduce obligaciones de información y deroga diez circulares antiguas.",
+   "puntos": [
+    "Los informes de cumplimiento y riesgos pasan de trimestrales a, al menos, anuales.",
+    "Los informes de auditoría interna ya no se envían a la CNMV, solo quedan a su disposición.",
+    "Se elimina el estado de posición del inversor de la Circular 4/2008, por estar regulado en MiFID II.",
+    "Entra en vigor a los veinte días de su publicación."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-25578": {
+   "resumen": "La CNMV regula la información financiera semestral de los emisores cotizados, con modelos estadísticos XBRL más reducidos, y deroga la Circular 3/2018.",
+   "puntos": [
+    "Sustituye los 14 cuadros de información seleccionada por balance, cuenta de resultados, flujos de efectivo y datos específicos.",
+    "Los estados financieros semestrales deben enviarse en formato con texto, no escaneado.",
+    "Se aplica a informes semestrales de periodos que comiencen desde el 1 de enero de 2027.",
+    "Entra en vigor el día siguiente al de su publicación."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-25579": {
+   "resumen": "Castilla-La Mancha aprueba una nueva ley de espectáculos públicos y actividades recreativas, que incluye los celebrados en espacios abiertos, y sustituye a la Ley 7/2011.",
+   "puntos": [
+    "Crea una Comisión regional y un registro autonómico de espectáculos y actividades.",
+    "Regula el personal de control de acceso y un régimen sancionador que incluye el decomiso, citando las fiestas rave.",
+    "Deroga la Ley 7/2011 y la Orden de 4 de enero de 1996 sobre horarios.",
+    "Entra en vigor a los tres meses de su publicación en el Diario Oficial de Castilla-La Mancha."
+   ],
+   "relevancia": "alta"
+  },
+  "boe:BOE-A-2026-25580": {
+   "resumen": "Castilla-La Mancha aprueba medidas urgentes para aumentar la vivienda protegida, movilizar suelo y agilizar trámites urbanísticos, modificando varias normas autonómicas de vivienda y urbanismo.",
+   "puntos": [
+    "Crea el Registro de Viviendas Protegidas y regula los parques públicos de vivienda social.",
+    "Introduce incentivos de edificabilidad, densidad y altura si el aumento se destina íntegramente a vivienda protegida.",
+    "Crea los Planes de Rehabilitación Urbana y reduce plazos de tramitación."
+   ],
+   "relevancia": "alta"
+  },
+  "boe:BOE-A-2026-25581": {
+   "resumen": "Extremadura regula una ayuda extraordinaria a explotaciones de cereza afectadas por las lluvias de mayo de 2026 y una ayuda de emergencia a explotaciones de cereal y apícolas por el aumento de costes.",
+   "puntos": [
+    "Cereza: de 1.500 euros por hectárea en las primeras 2 hectáreas a 500 euros por hectárea sobre 10 hectáreas.",
+    "Un 20 % más con seguro agrario de cereza; máximo 12.000 euros por beneficiario y mínimo 300 euros.",
+    "Modifica la Ley Agraria de Extremadura sobre el calendario de elecciones de organizaciones agrarias."
+   ],
+   "relevancia": "media"
+  }
+ },
+ "dia": {
+  "titular": "Castilla-La Mancha aprueba leyes de espectáculos y vivienda, y la CNMV simplifica sus circulares",
+  "puntos": [
+   {
+    "texto": "Castilla-La Mancha aprueba una nueva ley de espectáculos públicos y actividades recreativas, que incluye los eventos en espacios abiertos y regula el decomiso. Entra en vigor a los tres meses de su publicación.",
+    "fuentes": [
+     "boe:BOE-A-2026-25579"
+    ]
+   },
+   {
+    "texto": "Otra ley de Castilla-La Mancha establece medidas urgentes de vivienda y urbanismo: registro de viviendas protegidas, parques públicos de vivienda social e incentivos urbanísticos para vivienda protegida.",
+    "fuentes": [
+     "boe:BOE-A-2026-25580"
+    ]
+   },
+   {
+    "texto": "Extremadura regula ayudas a explotaciones de cereza afectadas por las lluvias de mayo de 2026 (hasta 12.000 euros por beneficiario) y una ayuda de emergencia para cereal y apicultura por el aumento de costes.",
+    "fuentes": [
+     "boe:BOE-A-2026-25581"
+    ]
+   },
+   {
+    "texto": "La CNMV reduce obligaciones de información de gestoras y emisores cotizados: simplifica cuatro circulares, deroga diez y fija nuevos modelos de informe semestral desde 2027.",
+    "fuentes": [
+     "boe:BOE-A-2026-25577",
+     "boe:BOE-A-2026-25578"
+    ]
+   },
+   {
+    "texto": "Se publican los nuevos precios de venta al público de labores de tabaco en expendedurías, vigentes desde el día de su publicación.",
+    "fuentes": [
+     "boe:BOE-A-2026-25576"
+    ]
+   },
+   {
+    "texto": "Asuntos Exteriores crea o eleva consulados honorarios en Nueva Caledonia, Polinesia francesa, República Dominicana, Venezuela, Eslovaquia, Uruguay e Islas Feroe. Además se publican nombramientos universitarios, del Consejo Escolar del Estado y una corrección del concurso de notarías.",
+    "fuentes": [
+     "boe:BOE-A-2026-25570",
+     "boe:BOE-A-2026-25571",
+     "boe:BOE-A-2026-25572",
+     "boe:BOE-A-2026-25573",
+     "boe:BOE-A-2026-25574",
+     "boe:BOE-A-2026-25575",
+     "boe:BOE-A-2026-25582",
+     "boe:BOE-A-2026-25583",
+     "boe:BOE-A-2026-25584",
+     "boe:BOE-A-2026-25585",
+     "boe:BOE-A-2026-25586"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-05",
+ "ids": [
+  "boe:BOE-A-2026-25570",
+  "boe:BOE-A-2026-25571",
+  "boe:BOE-A-2026-25572",
+  "boe:BOE-A-2026-25573",
+  "boe:BOE-A-2026-25574",
+  "boe:BOE-A-2026-25575",
+  "boe:BOE-A-2026-25576",
+  "boe:BOE-A-2026-25577",
+  "boe:BOE-A-2026-25578",
+  "boe:BOE-A-2026-25579",
+  "boe:BOE-A-2026-25580",
+  "boe:BOE-A-2026-25581",
+  "boe:BOE-A-2026-25582",
+  "boe:BOE-A-2026-25583",
+  "boe:BOE-A-2026-25584",
+  "boe:BOE-A-2026-25585",
+  "boe:BOE-A-2026-25586"
+ ]
+}
