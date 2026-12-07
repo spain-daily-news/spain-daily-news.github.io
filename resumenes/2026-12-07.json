@@ -1,0 +1,124 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {
+  "boe:BOE-A-2026-25630": {
+   "resumen": "Se publica la entrada en vigor del acuerdo entre España y Granada que suprime los visados para titulares de pasaportes diplomáticos. Entró en vigor el 31 de enero de 2016.",
+   "puntos": [
+    "Acuerdo hecho en Nueva York el 22 de septiembre de 2014",
+    "Entró en vigor el último día del mes siguiente a la última notificación entre las Partes (artículo 10)"
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-25631": {
+   "resumen": "Corrige dos errores de la Orden TRM/1034/2026 sobre ayudas al transporte ferroviario de mercancías: donde decía «solicitud» pasa a decir «declaración responsable».",
+   "puntos": [
+    "Afecta al apartado tercero (punto 3) y al apartado cuarto (punto 3)",
+    "Se refiere a la fecha de presentación de la declaración responsable para las locomotoras"
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-25632": {
+   "resumen": "Crea el Consejo Asesor y la Alianza de la Estrategia Deep Tech España 2026-2030, órganos de asesoramiento y colaboración público-privada adscritos al Ministerio de Ciencia, Innovación y Universidades.",
+   "puntos": [
+    "El Consejo Asesor tendrá entre 10 y 20 vocalías, con mandato de dos años elegidas por convocatoria pública",
+    "El Pleno de la Alianza tendrá 62 vocalías: 30 de administraciones públicas y 32 del ecosistema Deep Tech",
+    "Las propuestas de la Alianza no son vinculantes; se reunirá al menos una vez al año",
+    "No supone incremento del gasto público; entra en vigor el día siguiente al de su publicación"
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-25633": {
+   "resumen": "Fija los nuevos requisitos para verificar los planes de estudios del Grado que habilita para ejercer como Dentista, y deroga la orden de 2008. Las enseñanzas deberán ser solo presenciales.",
+   "puntos": [
+    "Grado de 300 créditos europeos (ECTS)",
+    "Solo modalidad presencial",
+    "Deroga la Orden CIN/2136/2008; los títulos ya obtenidos mantienen todos sus efectos",
+    "Entra en vigor el día siguiente al de su publicación"
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-25634": {
+   "resumen": "Fija los nuevos requisitos para verificar los planes de estudios del Grado que habilita para ejercer como Farmacéutico o Farmacéutica, y deroga la orden de 2008. Las enseñanzas serán solo presenciales.",
+   "puntos": [
+    "Grado de 300 créditos europeos (ECTS), con 30 créditos de prácticas tuteladas y Trabajo Fin de Grado",
+    "Solo modalidad presencial",
+    "Deroga la Orden CIN/2137/2008; los títulos ya obtenidos mantienen todos sus efectos",
+    "Entra en vigor el día siguiente al de su publicación"
+   ],
+   "relevancia": "media"
+  }
+ },
+ "dia": {
+  "titular": "Nuevos requisitos para los grados de Odontología y Farmacia y órganos de la Estrategia Deep Tech",
+  "puntos": [
+   {
+    "texto": "Dos órdenes del Ministerio de Ciencia, Innovación y Universidades establecen nuevos requisitos para verificar los planes de estudios de Dentista y Farmacéutico: grados de 300 créditos ECTS, solo presenciales. Derogan las órdenes de 2008 y los títulos ya obtenidos conservan sus efectos.",
+    "fuentes": [
+     "boe:BOE-A-2026-25633",
+     "boe:BOE-A-2026-25634"
+    ]
+   },
+   {
+    "texto": "Se crean el Consejo Asesor y la Alianza de la Estrategia Deep Tech España 2026-2030, con participación de administraciones, empresas, startups y fondos de inversión. Sus propuestas no son vinculantes.",
+    "fuentes": [
+     "boe:BOE-A-2026-25632"
+    ]
+   },
+   {
+    "texto": "Se corrige la Orden TRM/1034/2026 sobre ayudas al transporte ferroviario de mercancías: «solicitud» pasa a ser «declaración responsable» en dos apartados.",
+    "fuentes": [
+     "boe:BOE-A-2026-25631"
+    ]
+   },
+   {
+    "texto": "Se publica la entrada en vigor, desde el 31 de enero de 2016, del acuerdo con Granada que suprime visados para pasaportes diplomáticos.",
+    "fuentes": [
+     "boe:BOE-A-2026-25630"
+    ]
+   },
+   {
+    "texto": "Nombramientos y ceses: jubilaciones de magistrados y notarios, un Fiscal Delegado Antidroga y numerosos nombramientos de catedráticos y profesores titulares en varias universidades.",
+    "fuentes": [
+     "boe:BOE-A-2026-25635",
+     "boe:BOE-A-2026-25636",
+     "boe:BOE-A-2026-25637",
+     "boe:BOE-A-2026-25638",
+     "boe:BOE-A-2026-25642",
+     "boe:BOE-A-2026-25644",
+     "boe:BOE-A-2026-25654"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-07",
+ "ids": [
+  "boe:BOE-A-2026-25630",
+  "boe:BOE-A-2026-25631",
+  "boe:BOE-A-2026-25632",
+  "boe:BOE-A-2026-25633",
+  "boe:BOE-A-2026-25634",
+  "boe:BOE-A-2026-25635",
+  "boe:BOE-A-2026-25636",
+  "boe:BOE-A-2026-25637",
+  "boe:BOE-A-2026-25638",
+  "boe:BOE-A-2026-25639",
+  "boe:BOE-A-2026-25640",
+  "boe:BOE-A-2026-25641",
+  "boe:BOE-A-2026-25642",
+  "boe:BOE-A-2026-25643",
+  "boe:BOE-A-2026-25644",
+  "boe:BOE-A-2026-25645",
+  "boe:BOE-A-2026-25646",
+  "boe:BOE-A-2026-25647",
+  "boe:BOE-A-2026-25648",
+  "boe:BOE-A-2026-25649",
+  "boe:BOE-A-2026-25650",
+  "boe:BOE-A-2026-25651",
+  "boe:BOE-A-2026-25652",
+  "boe:BOE-A-2026-25653",
+  "boe:BOE-A-2026-25654",
+  "boe:BOE-A-2026-25655",
+  "boe:BOE-A-2026-25656",
+  "boe:BOE-A-2026-25657"
+ ]
+}
