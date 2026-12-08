@@ -1,0 +1,47 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {},
+ "dia": {
+  "titular": "El BOE del 8 de diciembre solo publica nombramientos, ceses, destinos y jubilaciones.",
+  "puntos": [
+   {
+    "texto": "Tres fiscales (de Gijón, de Illes Balears y del Principado de Asturias) pasan a la jubilación por resoluciones de la Dirección General para la Eficiencia del Servicio Público de Justicia.",
+    "fuentes": [
+     "boe:BOE-A-2026-25752",
+     "boe:BOE-A-2026-25753",
+     "boe:BOE-A-2026-25754"
+    ]
+   },
+   {
+    "texto": "Se resuelven convocatorias de libre designación en los ministerios de Asuntos Exteriores, Vivienda y Agenda Urbana, e Inclusión, Seguridad Social y Migraciones, y un concurso en la Secretaría General del Consejo General del Poder Judicial.",
+    "fuentes": [
+     "boe:BOE-A-2026-25750",
+     "boe:BOE-A-2026-25751",
+     "boe:BOE-A-2026-25756",
+     "boe:BOE-A-2026-25758"
+    ]
+   },
+   {
+    "texto": "Otros nombramientos: personal estatutario de Cuidados Auxiliares de Enfermería en Defensa, un vocal del Real Patronato del Museo Reina Sofía (cese y nombramiento) y una vocal del Consejo Social de la UNED.",
+    "fuentes": [
+     "boe:BOE-A-2026-25755",
+     "boe:BOE-A-2026-25757",
+     "boe:BOE-A-2026-25759"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-08",
+ "ids": [
+  "boe:BOE-A-2026-25750",
+  "boe:BOE-A-2026-25751",
+  "boe:BOE-A-2026-25752",
+  "boe:BOE-A-2026-25753",
+  "boe:BOE-A-2026-25754",
+  "boe:BOE-A-2026-25755",
+  "boe:BOE-A-2026-25756",
+  "boe:BOE-A-2026-25757",
+  "boe:BOE-A-2026-25758",
+  "boe:BOE-A-2026-25759"
+ ]
+}
