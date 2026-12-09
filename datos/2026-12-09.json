@@ -224,6 +224,18 @@
    "url_extra": {
     "PDF": "https://www.boe.es/boe/dias/2026/12/09/pdfs/BOE-A-2026-25848.pdf"
    }
+  },
+  {
+   "id": "moncloa:https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/091226-rueda-prensa-ministros.aspx",
+   "fuente": "moncloa",
+   "nivel": 2,
+   "fecha": "2026-12-09",
+   "titulo": "El Gobierno impugna ante el Constitucional dos convocatorias de ayudas al cine de Castilla y León",
+   "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/091226-rueda-prensa-ministros.aspx",
+   "seccion": "Consejo de Ministros",
+   "organismo": "Gobierno de España",
+   "resumen": "El Ejecutivo en funciones considera que determinadas cláusulas de las convocatorias vulneran la libertad ideológica, la libertad de expresión y la creación artística.",
+   "url_extra": {}
   }
  ]
 }
