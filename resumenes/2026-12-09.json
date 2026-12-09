@@ -1,0 +1,84 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {
+  "boe:BOE-A-2026-25833": {
+   "resumen": "Se publican las enmiendas de 2024 al mantenimiento y examen anual de botes salvavidas y de rescate, que añaden el sistema de ventilación a los elementos que se revisan. Entraron en vigor en España el 1 de enero de 2026.",
+   "puntos": [
+    "Resolución MSC.559(108) del Comité de Seguridad Marítima, adoptada el 23 de mayo de 2024.",
+    "El examen minucioso anual incluirá el sistema de ventilación, si el bote lo lleva.",
+    "Entraron en vigor, de forma general y para España, el 1 de enero de 2026."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-25834": {
+   "resumen": "La Ley Foral 17/2026 concede en el Presupuesto de Navarra de 2026 un suplemento de crédito de 346.333 euros y un crédito extraordinario de 5.271.250 euros para varios departamentos.",
+   "puntos": [
+    "Suplemento de 346.333 euros para la Fundación I+D Automoción y Mecatrónica.",
+    "De los 5.271.250 euros de crédito extraordinario, 5.000.000 son para ayudas al sector agrario ante crisis extraordinarias, financiados con el Fondo de Contingencia.",
+    "El resto financia transferencias a los ayuntamientos de Cirauqui, Villava y Antsoain y un convenio con la Fundación Civil San Francisco Javier.",
+    "Entra en vigor el día siguiente a su publicación en el Boletín Oficial de Navarra."
+   ],
+   "relevancia": "media"
+  }
+ },
+ "dia": {
+  "titular": "Navarra aprueba 5,27 millones en crédito extraordinario, con 5 millones para ayudas al sector agrario",
+  "puntos": [
+   {
+    "texto": "La Ley Foral 17/2026 de Navarra concede un crédito extraordinario de 5.271.250 euros, de los que 5.000.000 se destinan a ayudas al sector agrario para crisis extraordinarias, y un suplemento de crédito de 346.333 euros para la Fundación I+D Automoción y Mecatrónica.",
+    "fuentes": [
+     "boe:BOE-A-2026-25834"
+    ]
+   },
+   {
+    "texto": "Se publican las enmiendas de 2024 sobre el examen anual de botes salvavidas y de rescate, que incorporan el sistema de ventilación. Están en vigor en España desde el 1 de enero de 2026.",
+    "fuentes": [
+     "boe:BOE-A-2026-25833"
+    ]
+   },
+   {
+    "texto": "Nombramientos de profesorado universitario (titulares y catedráticos) en las universidades de Zaragoza, Rey Juan Carlos, Politècnica de València, Almería, León y Murcia.",
+    "fuentes": [
+     "boe:BOE-A-2026-25840",
+     "boe:BOE-A-2026-25841",
+     "boe:BOE-A-2026-25842",
+     "boe:BOE-A-2026-25843",
+     "boe:BOE-A-2026-25844",
+     "boe:BOE-A-2026-25845",
+     "boe:BOE-A-2026-25846",
+     "boe:BOE-A-2026-25847",
+     "boe:BOE-A-2026-25848"
+    ]
+   },
+   {
+    "texto": "Resoluciones de concursos y libre designación en los ministerios de Educación, Industria y Economía, y una orden de nombramiento de personal a propuesta de Canarias.",
+    "fuentes": [
+     "boe:BOE-A-2026-25835",
+     "boe:BOE-A-2026-25836",
+     "boe:BOE-A-2026-25837",
+     "boe:BOE-A-2026-25838",
+     "boe:BOE-A-2026-25839"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-09",
+ "ids": [
+  "boe:BOE-A-2026-25833",
+  "boe:BOE-A-2026-25834",
+  "boe:BOE-A-2026-25835",
+  "boe:BOE-A-2026-25836",
+  "boe:BOE-A-2026-25837",
+  "boe:BOE-A-2026-25838",
+  "boe:BOE-A-2026-25839",
+  "boe:BOE-A-2026-25840",
+  "boe:BOE-A-2026-25841",
+  "boe:BOE-A-2026-25842",
+  "boe:BOE-A-2026-25843",
+  "boe:BOE-A-2026-25844",
+  "boe:BOE-A-2026-25845",
+  "boe:BOE-A-2026-25846",
+  "boe:BOE-A-2026-25847",
+  "boe:BOE-A-2026-25848"
+ ]
+}
