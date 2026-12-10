@@ -19,11 +19,33 @@
     "Entra en vigor el día siguiente a su publicación en el Boletín Oficial de Navarra."
    ],
    "relevancia": "media"
+  },
+  "moncloa:https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/091226-rueda-prensa-ministros.aspx": {
+   "resumen": "El Consejo de Ministros ha acordado impugnar ante el Tribunal Constitucional dos convocatorias de ayudas al cine de Castilla y León, por cláusulas que, según el Gobierno, restringen la libertad ideológica, de expresión y la creación artística.",
+   "puntos": [
+    "Las convocatorias son de la Consejería de Cultura, Turismo y Deporte, del 7 de octubre, para cortometrajes, largometrajes y pilotos de series.",
+    "Se impugna la cláusula que prohíbe destinar los fondos a actuaciones de adoctrinamiento ideológico, propaganda partidista o apoyo expreso a opciones políticas.",
+    "Según el Gobierno, la cláusula excluye producciones artísticas de la financiación pública y podría incumplir el principio de igualdad y no discriminación.",
+    "La portavoz dio también datos sobre Ceuta, actualizados al 7 de diciembre."
+   ],
+   "relevancia": "media"
   }
  },
  "dia": {
-  "titular": "Navarra aprueba 5,27 millones en crédito extraordinario, con 5 millones para ayudas al sector agrario",
+  "titular": "El Gobierno impugna ante el Constitucional ayudas al cine de Castilla y León; Navarra aprueba crédito extraordinario",
   "puntos": [
+   {
+    "texto": "El Consejo de Ministros impugna ante el Tribunal Constitucional dos convocatorias de ayudas al cine de Castilla y León; según el Gobierno, sus cláusulas sobre neutralidad y ausencia de adoctrinamiento vulneran libertades constitucionales.",
+    "fuentes": [
+     "moncloa:https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/091226-rueda-prensa-ministros.aspx"
+    ]
+   },
+   {
+    "texto": "La portavoz del Gobierno en funciones informó de la situación en Ceuta (datos al 7 de diciembre): 7.487 adultos han pasado por el triaje desde el 30 de julio, 5.879 plazas de acogida estatales (3.974 ocupadas) y 3.896 menores atendidos, con 407 reubicados en la península.",
+    "fuentes": [
+     "moncloa:https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/091226-rueda-prensa-ministros.aspx"
+    ]
+   },
    {
     "texto": "La Ley Foral 17/2026 de Navarra concede un crédito extraordinario de 5.271.250 euros, de los que 5.000.000 se destinan a ayudas al sector agrario para crisis extraordinarias, y un suplemento de crédito de 346.333 euros para la Fundación I+D Automoción y Mecatrónica.",
     "fuentes": [
@@ -79,6 +101,7 @@
   "boe:BOE-A-2026-25845",
   "boe:BOE-A-2026-25846",
   "boe:BOE-A-2026-25847",
-  "boe:BOE-A-2026-25848"
+  "boe:BOE-A-2026-25848",
+  "moncloa:https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/091226-rueda-prensa-ministros.aspx"
  ]
 }

@@ -1,0 +1,48 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {},
+ "dia": {
+  "titular": "Día de nombramientos: catedráticos y profesores titulares en diez universidades y un concurso general en Educación",
+  "puntos": [
+   {
+    "texto": "La Subsecretaría de Educación, Formación Profesional y Deportes resuelve un concurso general de destinos convocado por resolución del 20 de septiembre.",
+    "fuentes": [
+     "boe:BOE-A-2026-25935"
+    ]
+   },
+   {
+    "texto": "Nombramientos de catedráticos y profesores titulares de universidad en las universidades de Girona, UNED, Politécnica de Cartagena, Alicante, Illes Balears, Málaga, Murcia y Rovira i Virgili.",
+    "fuentes": [
+     "boe:BOE-A-2026-25936",
+     "boe:BOE-A-2026-25937",
+     "boe:BOE-A-2026-25938",
+     "boe:BOE-A-2026-25939",
+     "boe:BOE-A-2026-25940",
+     "boe:BOE-A-2026-25941",
+     "boe:BOE-A-2026-25942",
+     "boe:BOE-A-2026-25943",
+     "boe:BOE-A-2026-25944",
+     "boe:BOE-A-2026-25945",
+     "boe:BOE-A-2026-25946",
+     "boe:BOE-A-2026-25947"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-10",
+ "ids": [
+  "boe:BOE-A-2026-25935",
+  "boe:BOE-A-2026-25936",
+  "boe:BOE-A-2026-25937",
+  "boe:BOE-A-2026-25938",
+  "boe:BOE-A-2026-25939",
+  "boe:BOE-A-2026-25940",
+  "boe:BOE-A-2026-25941",
+  "boe:BOE-A-2026-25942",
+  "boe:BOE-A-2026-25943",
+  "boe:BOE-A-2026-25944",
+  "boe:BOE-A-2026-25945",
+  "boe:BOE-A-2026-25946",
+  "boe:BOE-A-2026-25947"
+ ]
+}
