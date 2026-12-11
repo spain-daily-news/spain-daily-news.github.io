@@ -1,0 +1,125 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {
+  "boe:BOE-A-2026-26019": {
+   "resumen": "El Pleno del Tribunal Constitucional admite a trámite el conflicto entre órganos constitucionales promovido por el Senado contra el rechazo del Consejo de Ministros a su requerimiento sobre las comparecencias de tres ministros.",
+   "puntos": [
+    "Providencia del Pleno de 1 de diciembre de 2026.",
+    "El conflicto afecta a comparecencias de los ministros de Interior, Defensa y Asuntos Exteriores ante comisiones del Senado.",
+    "Recurre el acuerdo del Consejo de Ministros de 6 de octubre de 2026."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-26020": {
+   "resumen": "Se acuerda emitir en 2027 una moneda conmemorativa de 2 euros dedicada al Conjunto Arqueológico de Mérida, con un máximo de 1.500.000 piezas.",
+   "puntos": [
+    "Puesta en circulación durante el primer trimestre de 2027.",
+    "El anverso reproduce el Templo de Diana, en Mérida.",
+    "Entre particulares, nadie está obligado a aceptar más de 50 monedas en un único pago.",
+    "La orden produce efectos desde el día siguiente a su publicación."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-26021": {
+   "resumen": "El Tesoro actualiza la tabla mensual con el coste máximo de financiación del Estado que comunidades autónomas y entidades locales deben respetar en sus operaciones de endeudamiento.",
+   "puntos": [
+    "Datos recogidos el 3 de diciembre de 2026.",
+    "Tipo fijo anual máximo: 2,52 % a 1 mes de vida media, 3,10 % a 12 meses y 4,39 % a 360 meses.",
+    "Para plazos no tabulados se aplica interpolación lineal."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-26022": {
+   "resumen": "Se publica el acuerdo del Consejo de Ministros que fija en 360 créditos europeos, en lugar de 300, la duración de los planes de estudios de Grado que habilitan para ejercer como veterinario.",
+   "puntos": [
+    "Acuerdo del Consejo de Ministros de 24 de noviembre de 2026.",
+    "Según el texto, el aumento busca incorporar nuevos requisitos de formación y reforzar la formación práctica.",
+    "Ningún título podrá denominarse Graduado o Graduada en Veterinaria sin cumplir estas condiciones."
+   ],
+   "relevancia": "alta"
+  }
+ },
+ "dia": {
+  "titular": "Los estudios de Veterinaria pasarán de 300 a 360 créditos y el Constitucional admite un conflicto del Senado.",
+  "puntos": [
+   {
+    "texto": "El Consejo de Ministros establece que los planes de estudios de Grado que habilitan para ejercer como veterinario tendrán 360 créditos europeos en lugar de 300.",
+    "fuentes": [
+     "boe:BOE-A-2026-26022"
+    ]
+   },
+   {
+    "texto": "El Tribunal Constitucional admite a trámite el conflicto entre órganos constitucionales planteado por el Senado por las comparecencias de los ministros de Interior, Defensa y Asuntos Exteriores.",
+    "fuentes": [
+     "boe:BOE-A-2026-26019"
+    ]
+   },
+   {
+    "texto": "El Tesoro publica los costes máximos de financiación del Estado para el endeudamiento de comunidades autónomas y entidades locales; el tipo fijo máximo va del 2,52 % al 4,39 % según el plazo.",
+    "fuentes": [
+     "boe:BOE-A-2026-26021"
+    ]
+   },
+   {
+    "texto": "Se emitirá en 2027 una moneda de 2 euros conmemorativa del Conjunto Arqueológico de Mérida, con hasta 1.500.000 piezas.",
+    "fuentes": [
+     "boe:BOE-A-2026-26020"
+    ]
+   },
+   {
+    "texto": "Se publica el nombramiento de Miguel Ángel Santed Germán como Rector Magnífico de la UNED.",
+    "fuentes": [
+     "boe:BOE-A-2026-26040"
+    ]
+   },
+   {
+    "texto": "Varias resoluciones recogen nombramientos y destinos en ministerios y universidades, jubilaciones y excedencias de notarios, y el cese y nombramiento de vocales del Comité de Auditoría de Cuentas.",
+    "fuentes": [
+     "boe:BOE-A-2026-26023",
+     "boe:BOE-A-2026-26025",
+     "boe:BOE-A-2026-26030",
+     "boe:BOE-A-2026-26035",
+     "boe:BOE-A-2026-26043",
+     "boe:BOE-A-2026-26047"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-11",
+ "ids": [
+  "boe:BOE-A-2026-26019",
+  "boe:BOE-A-2026-26020",
+  "boe:BOE-A-2026-26021",
+  "boe:BOE-A-2026-26022",
+  "boe:BOE-A-2026-26023",
+  "boe:BOE-A-2026-26024",
+  "boe:BOE-A-2026-26025",
+  "boe:BOE-A-2026-26026",
+  "boe:BOE-A-2026-26027",
+  "boe:BOE-A-2026-26028",
+  "boe:BOE-A-2026-26029",
+  "boe:BOE-A-2026-26030",
+  "boe:BOE-A-2026-26031",
+  "boe:BOE-A-2026-26032",
+  "boe:BOE-A-2026-26033",
+  "boe:BOE-A-2026-26034",
+  "boe:BOE-A-2026-26035",
+  "boe:BOE-A-2026-26036",
+  "boe:BOE-A-2026-26037",
+  "boe:BOE-A-2026-26038",
+  "boe:BOE-A-2026-26039",
+  "boe:BOE-A-2026-26040",
+  "boe:BOE-A-2026-26041",
+  "boe:BOE-A-2026-26042",
+  "boe:BOE-A-2026-26043",
+  "boe:BOE-A-2026-26044",
+  "boe:BOE-A-2026-26045",
+  "boe:BOE-A-2026-26046",
+  "boe:BOE-A-2026-26047",
+  "boe:BOE-A-2026-26048",
+  "boe:BOE-A-2026-26049",
+  "boe:BOE-A-2026-26050",
+  "boe:BOE-A-2026-26051",
+  "boe:BOE-A-2026-26052"
+ ]
+}
