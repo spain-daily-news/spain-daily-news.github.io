@@ -1,0 +1,83 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {
+  "boe:BOE-A-2026-26175": {
+   "resumen": "Desde el 15 de diciembre de 2026 se fijan los nuevos precios máximos, antes de impuestos, del gas licuado del petróleo (GLP) por canalización para usuarios finales y del GLP a granel para distribuidoras.",
+   "puntos": [
+    "Usuarios finales por canalización: término fijo de 1,60 €/mes y término variable de 111,5274 c€/kg.",
+    "GLP a granel a empresas distribuidoras por canalización: 96,6106 c€/kg.",
+    "Los precios no incluyen impuestos (Impuesto sobre Hidrocarburos e IVA en Península y Baleares; otros impuestos en Canarias, Ceuta y Melilla).",
+    "Se aplican a los suministros pendientes de ejecución el 15 de diciembre, aunque el pedido sea anterior."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-26176": {
+   "resumen": "MUFACE habilita la expedición electrónica de los partes médicos de baja, confirmación y alta (incapacidad temporal y riesgo en embarazo o lactancia) mediante la plataforma eParteIT, con implantación progresiva por territorios.",
+   "puntos": [
+    "Empieza en Melilla el 17 de diciembre de 2026, tras un piloto del 16 de septiembre al 16 de diciembre.",
+    "Afecta solo a mutualistas con asistencia sanitaria en entidades concertadas; los servicios públicos de salud seguirán usando papel hasta que sea técnicamente posible.",
+    "La persona mutualista debe remitir el código o enlace de validación a su órgano de personal como máximo el cuarto día hábil desde el inicio de la situación.",
+    "En el resto de territorios se mantiene el papel hasta que una resolución publicada en el BOE fije la fecha."
+   ],
+   "relevancia": "media"
+  }
+ },
+ "dia": {
+  "titular": "Nuevos precios del gas licuado por canalización y partes médicos electrónicos de MUFACE",
+  "puntos": [
+   {
+    "texto": "Desde el 15 de diciembre cambian los precios máximos, antes de impuestos, del gas licuado del petróleo por canalización: 1,60 €/mes de término fijo y 111,5274 c€/kg de término variable para usuarios finales.",
+    "fuentes": [
+     "boe:BOE-A-2026-26175"
+    ]
+   },
+   {
+    "texto": "MUFACE habilita los partes médicos electrónicos de baja, confirmación y alta mediante eParteIT. Empieza en Melilla el 17 de diciembre y se extenderá a otros territorios según el calendario que fije su Dirección General.",
+    "fuentes": [
+     "boe:BOE-A-2026-26176"
+    ]
+   },
+   {
+    "texto": "Real Decreto de adjudicación de la plaza de Magistrada de la Sala Segunda del Tribunal Supremo (turno de especialista) a Susana Polo García, y de la plaza 7 de la Sección de lo Contencioso-Administrativo del Tribunal Central de Instancia a Eduardo Ángel Perdiguero Bautista.",
+    "fuentes": [
+     "boe:BOE-A-2026-26177",
+     "boe:BOE-A-2026-26178"
+    ]
+   },
+   {
+    "texto": "Se publican nombramientos de profesorado universitario (Jaume I, La Rioja, País Vasco, Rey Juan Carlos, Málaga y Salamanca), un nombramiento de personal funcionario docente propuesto por Aragón y una resolución de libre designación de la Subsecretaría de Transformación Digital y Función Pública.",
+    "fuentes": [
+     "boe:BOE-A-2026-26179",
+     "boe:BOE-A-2026-26180",
+     "boe:BOE-A-2026-26181",
+     "boe:BOE-A-2026-26182",
+     "boe:BOE-A-2026-26183",
+     "boe:BOE-A-2026-26184",
+     "boe:BOE-A-2026-26185",
+     "boe:BOE-A-2026-26186",
+     "boe:BOE-A-2026-26187",
+     "boe:BOE-A-2026-26188",
+     "boe:BOE-A-2026-26189"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-14",
+ "ids": [
+  "boe:BOE-A-2026-26175",
+  "boe:BOE-A-2026-26176",
+  "boe:BOE-A-2026-26177",
+  "boe:BOE-A-2026-26178",
+  "boe:BOE-A-2026-26179",
+  "boe:BOE-A-2026-26180",
+  "boe:BOE-A-2026-26181",
+  "boe:BOE-A-2026-26182",
+  "boe:BOE-A-2026-26183",
+  "boe:BOE-A-2026-26184",
+  "boe:BOE-A-2026-26185",
+  "boe:BOE-A-2026-26186",
+  "boe:BOE-A-2026-26187",
+  "boe:BOE-A-2026-26188",
+  "boe:BOE-A-2026-26189"
+ ]
+}
