@@ -1,0 +1,102 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {
+  "boe:BOE-A-2026-26253": {
+   "resumen": "El Gobierno regula dos subvenciones directas de Defensa: 60.000 euros al Real Instituto Elcano para investigación y cultura de defensa, y 12.160 euros a la UNED para estudios universitarios en el establecimiento penitenciario militar de Alcalá de Henares.",
+   "puntos": [
+    "Las entidades tienen 20 días desde la entrada en vigor para presentar la solicitud por sede electrónica.",
+    "La resolución debe dictarse en dos meses; si no, se entiende desestimada por silencio administrativo.",
+    "Se abona el 100 % por adelantado y no se exigen garantías.",
+    "Entra en vigor el día siguiente a su publicación en el BOE."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-26254": {
+   "resumen": "El Comisionado para el Mercado de Tabacos publica los precios de venta al público de determinados cigarros y cigarritos (marcas como Don Julian, Reig, Al Capone o Moods) en las expendedurías de Ceuta y Melilla.",
+   "puntos": [
+    "Precios por unidad entre 0,34 € (Reig 1) y 4,40 € (D. Julian n.º 1).",
+    "Precios por envase de 2,70 € (Al Capone, 10 unidades) a 7,20 € (D. Julian Mini, 20 unidades).",
+    "Entra en vigor el día de su publicación en el BOE."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-26255": {
+   "resumen": "Transición Ecológica fija para 2027 el objetivo de ahorro energético en 850 ktep, la tasa del 1,118 % y la equivalencia financiera de 2,33 millones de euros por ktep. Afecta a comercializadoras y distribuidoras de gas, electricidad y productos petrolíferos obligadas por el sistema.",
+   "puntos": [
+    "Al menos el 5 % de la obligación 2027 debe pagarse al Fondo Nacional de Eficiencia Energética; el resto, con aportaciones al fondo o certificados de ahorro energético (CAE).",
+    "Plazo para cumplir toda la obligación de 2027: 31 de marzo de 2028; el primer pago al fondo, antes del 30 de abril de 2027.",
+    "Previsión no vinculante: 875 ktep en 2028 y 900 ktep en 2029.",
+    "Fija en 0,0021311699 €/kWh el coste de contribución al fondo incluido en el cálculo del PVPC."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-26256": {
+   "resumen": "El Banco de España modifica varias circulares sobre la información que deben remitirle las entidades financieras: simplifica envíos, suprime algunos estados reservados y la firma electrónica de un alto cargo, y evita duplicidades con la CNMV en fondos de inversión.",
+   "puntos": [
+    "Las sociedades gestoras de fondos de inversión pasan a informar solo a la CNMV.",
+    "Las sucursales en España de proveedores de pago no residentes deberán comunicar operaciones con IBAN virtuales locales.",
+    "Con carácter general entra en vigor a los 20 días de su publicación; tres normas, el 1 de enero de 2027."
+   ],
+   "relevancia": "media"
+  }
+ },
+ "dia": {
+  "titular": "Nueva orden de ahorro energético para 2027 y cambios del Banco de España en la información financiera.",
+  "puntos": [
+   {
+    "texto": "Transición Ecológica fija para 2027 un objetivo de ahorro de 850 ktep y una tasa del 1,118 % para las empresas obligadas del sistema de eficiencia energética; al menos el 5 % de la obligación debe pagarse al Fondo Nacional de Eficiencia Energética.",
+    "fuentes": [
+     "boe:BOE-A-2026-26255"
+    ]
+   },
+   {
+    "texto": "El Banco de España modifica varias circulares para simplificar la información que le envían las entidades: suprime algunos estados reservados y la firma electrónica de un alto cargo, y evita duplicidades con la CNMV en fondos de inversión.",
+    "fuentes": [
+     "boe:BOE-A-2026-26256"
+    ]
+   },
+   {
+    "texto": "Un real decreto concede subvenciones directas de Defensa: 60.000 euros al Real Instituto Elcano y 12.160 euros a la UNED para estudios universitarios en el establecimiento penitenciario militar de Alcalá de Henares.",
+    "fuentes": [
+     "boe:BOE-A-2026-26253"
+    ]
+   },
+   {
+    "texto": "Se publican los precios de venta al público de determinados cigarros y cigarritos en las expendedurías de Ceuta y Melilla.",
+    "fuentes": [
+     "boe:BOE-A-2026-26254"
+    ]
+   },
+   {
+    "texto": "Nombramientos y ceses: jubilaciones de una magistrada y de dos notarios, resoluciones de libre designación en varios ministerios y en la AECID, una modificación de nombramientos de maestros en Murcia y el nombramiento de una Fiscal Delegada de lo Civil en Huelva.",
+    "fuentes": [
+     "boe:BOE-A-2026-26257",
+     "boe:BOE-A-2026-26258",
+     "boe:BOE-A-2026-26259",
+     "boe:BOE-A-2026-26260",
+     "boe:BOE-A-2026-26261",
+     "boe:BOE-A-2026-26262",
+     "boe:BOE-A-2026-26263",
+     "boe:BOE-A-2026-26264",
+     "boe:BOE-A-2026-26265"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-15",
+ "ids": [
+  "boe:BOE-A-2026-26253",
+  "boe:BOE-A-2026-26254",
+  "boe:BOE-A-2026-26255",
+  "boe:BOE-A-2026-26256",
+  "boe:BOE-A-2026-26257",
+  "boe:BOE-A-2026-26258",
+  "boe:BOE-A-2026-26259",
+  "boe:BOE-A-2026-26260",
+  "boe:BOE-A-2026-26261",
+  "boe:BOE-A-2026-26262",
+  "boe:BOE-A-2026-26263",
+  "boe:BOE-A-2026-26264",
+  "boe:BOE-A-2026-26265"
+ ]
+}
