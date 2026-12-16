@@ -38,37 +38,48 @@
     "Con carácter general entra en vigor a los 20 días de su publicación; tres normas, el 1 de enero de 2027."
    ],
    "relevancia": "media"
+  },
+  "moncloa:https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/151226-rueda-prensa-ministros.aspx": {
+   "resumen": "El Consejo de Ministros aprueba un real decreto-ley que revaloriza un 3,5 % las pensiones contributivas y de Clases Pasivas en 2027 y crea el Registro Central de Información sobre Violencia contra la Infancia y la Adolescencia.",
+   "puntos": [
+    "Según el Gobierno, se actualizarán cerca de 12,8 millones de pensiones y prestaciones, con más de 11,7 millones de pensionistas beneficiados.",
+    "Las pensiones mínimas suben en torno a un 8,8 % con carácter general y un 14,2 % en algunas modalidades; las no contributivas y el Ingreso Mínimo Vital, un 14,1 %.",
+    "El complemento de brecha de género sube un 3,5 %, hasta 38,2 euros mensuales por hijo o hija.",
+    "El decreto-ley debe ser convalidado por la Diputación Permanente del Congreso antes del 23 de diciembre."
+   ],
+   "relevancia": "alta"
   }
  },
  "dia": {
-  "titular": "Nueva orden de ahorro energético para 2027 y cambios del Banco de España en la información financiera.",
+  "titular": "El Gobierno en funciones aprueba subir un 3,5 % las pensiones de 2027 y crea un registro sobre violencia infantil",
   "puntos": [
    {
-    "texto": "Transición Ecológica fija para 2027 un objetivo de ahorro de 850 ktep y una tasa del 1,118 % para las empresas obligadas del sistema de eficiencia energética; al menos el 5 % de la obligación debe pagarse al Fondo Nacional de Eficiencia Energética.",
+    "texto": "Según el Gobierno, las pensiones contributivas y de Clases Pasivas subirán un 3,5 % desde el 1 de enero; las mínimas, entre un 8,8 % y un 14,2 %, y las no contributivas y el IMV, un 14,1 %. El decreto-ley debe convalidarse antes del 23 de diciembre.",
+    "fuentes": [
+     "moncloa:https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/151226-rueda-prensa-ministros.aspx"
+    ]
+   },
+   {
+    "texto": "Se crea el Registro Central de Información sobre Violencia contra la Infancia y la Adolescencia, que integrará información administrativa anonimizada sobre víctimas menores, personas agresoras y medidas adoptadas.",
+    "fuentes": [
+     "moncloa:https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/151226-rueda-prensa-ministros.aspx"
+    ]
+   },
+   {
+    "texto": "Transición Ecológica fija para 2027 un objetivo de ahorro energético de 850 ktep en el sistema de obligaciones de eficiencia energética; el plazo para cumplir la obligación es el 31 de marzo de 2028.",
     "fuentes": [
      "boe:BOE-A-2026-26255"
     ]
    },
    {
-    "texto": "El Banco de España modifica varias circulares para simplificar la información que le envían las entidades: suprime algunos estados reservados y la firma electrónica de un alto cargo, y evita duplicidades con la CNMV en fondos de inversión.",
+    "texto": "Defensa concede dos subvenciones directas: 60.000 euros al Real Instituto Elcano y 12.160 euros a la UNED. Además, el Banco de España modifica varias circulares sobre información financiera que le remiten las entidades.",
     "fuentes": [
+     "boe:BOE-A-2026-26253",
      "boe:BOE-A-2026-26256"
     ]
    },
    {
-    "texto": "Un real decreto concede subvenciones directas de Defensa: 60.000 euros al Real Instituto Elcano y 12.160 euros a la UNED para estudios universitarios en el establecimiento penitenciario militar de Alcalá de Henares.",
-    "fuentes": [
-     "boe:BOE-A-2026-26253"
-    ]
-   },
-   {
-    "texto": "Se publican los precios de venta al público de determinados cigarros y cigarritos en las expendedurías de Ceuta y Melilla.",
-    "fuentes": [
-     "boe:BOE-A-2026-26254"
-    ]
-   },
-   {
-    "texto": "Nombramientos y ceses: jubilaciones de una magistrada y de dos notarios, resoluciones de libre designación en varios ministerios y en la AECID, una modificación de nombramientos de maestros en Murcia y el nombramiento de una Fiscal Delegada de lo Civil en Huelva.",
+    "texto": "El BOE publica diversos nombramientos, destinos y jubilaciones (judicatura, notarías, Fiscalía y ministerios).",
     "fuentes": [
      "boe:BOE-A-2026-26257",
      "boe:BOE-A-2026-26258",
@@ -97,6 +108,7 @@
   "boe:BOE-A-2026-26262",
   "boe:BOE-A-2026-26263",
   "boe:BOE-A-2026-26264",
-  "boe:BOE-A-2026-26265"
+  "boe:BOE-A-2026-26265",
+  "moncloa:https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/151226-rueda-prensa-ministros.aspx"
  ]
 }

@@ -1,0 +1,74 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {
+  "boe:BOE-A-2026-26373": {
+   "resumen": "El Real Decreto-ley 46/2026 revaloriza un 3,5 % las pensiones públicas en 2027, fija sus cuantías mínimas y actualiza las bases de cotización y las reglas de cotización de autónomos. Afecta a pensionistas y cotizantes.",
+   "puntos": [
+    "Revalorización general del 3,5 % desde el 1 de enero de 2027; el complemento de brecha de género será de 38,20 euros mensuales.",
+    "Pensiones no contributivas: 10.045 euros anuales; SOVI no concurrente: 9.137,80 euros anuales.",
+    "Cuota reducida (tarifa plana) de autónomos: 80 euros; suplemento de crédito de 1.015,17 millones para reducciones de cotización.",
+    "Entra en vigor el día de su publicación, con efectos desde el 1 de enero de 2027."
+   ],
+   "relevancia": "alta"
+  },
+  "boe:BOE-A-2026-26374": {
+   "resumen": "España y ONU-Habitat renuevan el acuerdo por el que el Ministerio de Vivienda cede gratuitamente unos 85 m² de su sede en Madrid para la oficina de ONU-Habitat. No tiene contenido económico.",
+   "puntos": [
+    "Entró en vigor el 19 de octubre de 2026 y dura tres años, renovable por acuerdo expreso.",
+    "Cualquiera de las partes puede terminarlo con tres meses de preaviso."
+   ],
+   "relevancia": "baja"
+  }
+ },
+ "dia": {
+  "titular": "Publicado el real decreto-ley que sube un 3,5 % las pensiones en 2027 y actualiza cotizaciones",
+  "puntos": [
+   {
+    "texto": "El Real Decreto-ley 46/2026 fija la revalorización del 3,5 % de las pensiones públicas desde el 1 de enero de 2027, con cuantías mínimas, pensiones no contributivas y un complemento de brecha de género de 38,20 euros mensuales.",
+    "fuentes": [
+     "boe:BOE-A-2026-26373"
+    ]
+   },
+   {
+    "texto": "La misma norma actualiza las bases de cotización, mantiene las tablas de autónomos de 2025 con la cuota reducida en 80 euros y concede un suplemento de crédito de 1.015,17 millones de euros para reducciones de cotización.",
+    "fuentes": [
+     "boe:BOE-A-2026-26373"
+    ]
+   },
+   {
+    "texto": "Se renueva el acuerdo con ONU-Habitat por el que Vivienda cede gratuitamente unos 85 m² de su sede en Madrid; dura tres años y no tiene contenido económico.",
+    "fuentes": [
+     "boe:BOE-A-2026-26374"
+    ]
+   },
+   {
+    "texto": "El BOE publica nombramientos, destinos y jubilaciones, entre ellos de notarios, personal de Justicia, Defensa, Trabajo y una catedrática de universidad.",
+    "fuentes": [
+     "boe:BOE-A-2026-26375",
+     "boe:BOE-A-2026-26376",
+     "boe:BOE-A-2026-26377",
+     "boe:BOE-A-2026-26378",
+     "boe:BOE-A-2026-26379",
+     "boe:BOE-A-2026-26380",
+     "boe:BOE-A-2026-26381",
+     "boe:BOE-A-2026-26382",
+     "boe:BOE-A-2026-26383"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-16",
+ "ids": [
+  "boe:BOE-A-2026-26373",
+  "boe:BOE-A-2026-26374",
+  "boe:BOE-A-2026-26375",
+  "boe:BOE-A-2026-26376",
+  "boe:BOE-A-2026-26377",
+  "boe:BOE-A-2026-26378",
+  "boe:BOE-A-2026-26379",
+  "boe:BOE-A-2026-26380",
+  "boe:BOE-A-2026-26381",
+  "boe:BOE-A-2026-26382",
+  "boe:BOE-A-2026-26383"
+ ]
+}
