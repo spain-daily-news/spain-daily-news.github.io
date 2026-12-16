@@ -182,6 +182,20 @@
    "url_extra": {
     "PDF": "https://www.boe.es/boe/dias/2026/12/15/pdfs/BOE-A-2026-26265.pdf"
    }
+  },
+  {
+   "id": "moncloa:https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/151226-rueda-prensa-ministros.aspx",
+   "fuente": "moncloa",
+   "nivel": 2,
+   "fecha": "2026-12-15",
+   "titulo": "El Gobierno aprueba la revalorización de casi 13 millones de pensiones y prestaciones en 2027",
+   "url": "https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/151226-rueda-prensa-ministros.aspx",
+   "seccion": "Consejo de Ministros",
+   "organismo": "Gobierno de España",
+   "resumen": "Las pensiones contributivas y de Clases Pasivas del Estado subirán un 3,5% a partir del 1 de enero, y las mínimas y las no contributivas aumentarán entre un 8,8% y un 14,2%. Además, el Ejecutivo en funciones ha creado un registro central de información sobre violencia contra la infancia y la adolescencia.",
+   "url_extra": {
+    "Referencia oficial": "https://www.lamoncloa.gob.es/consejodeministros/referencias/Paginas/2026/20261215-referencia-rueda-de-prensa-ministros.aspx"
+   }
   }
  ]
 }
