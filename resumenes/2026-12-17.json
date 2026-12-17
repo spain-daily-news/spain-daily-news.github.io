@@ -1,0 +1,79 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {
+  "boe:BOE-A-2026-26419": {
+   "resumen": "Se publican las decisiones de Eurocontrol que fijan las tarifas por el uso de la red de ayudas a la navegación aérea («tasas de ruta») desde el 1 de enero de 2027 y el nuevo interés de demora, del 12,41 % anual.",
+   "puntos": [
+    "Tarifa unitaria en España continental: 68,46 euros; en Canarias: 51,29 euros.",
+    "Interés de demora por impago de las tasas: 12,41 % anual desde el 1 de enero de 2027.",
+    "Las decisiones de Eurocontrol son de 26 de noviembre de 2026 y se publican en el BOE a efectos de publicidad."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-26420": {
+   "resumen": "Una orden del Ministerio para la Transición Ecológica desarrolla el sistema de información de los registros de zonas protegidas de las cuencas hidrográficas, gestionado por la Dirección General del Agua, con contenido mínimo y formato de datos comunes.",
+   "puntos": [
+    "El sistema será de acceso público y gratuito, al menos desde el portal del Ministerio.",
+    "Incluye zonas de captación de agua potable, aguas de baño, zonas vulnerables a nitratos, zonas sensibles, Red Natura 2000 y humedales, entre otras.",
+    "La administración competente debe comunicar la declaración o modificación de una zona protegida al registro en 20 días hábiles desde su publicación.",
+    "Según la orden, no incorpora nuevas cargas administrativas para ciudadanos o empresas."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-26421": {
+   "resumen": "El Instituto Social de la Marina redefine el ámbito territorial y competencial de sus 25 direcciones provinciales y reparte entre ellas, según el país, la tramitación de prestaciones de Seguridad Social internacionales. Entra en vigor el 1 de enero de 2027.",
+   "puntos": [
+    "Las pensiones de jubilación, muerte y supervivencia e incapacidad permanente con reglamentos comunitarios se tramitan según el país: por ejemplo, Francia en Alicante y Alemania en Vilagarcía de Arousa.",
+    "Las solicitudes ya presentadas y pendientes en Gijón y Gipuzkoa seguirán tramitándose allí.",
+    "Deroga la resolución de 22 de mayo de 2026 sobre el mismo asunto."
+   ],
+   "relevancia": "media"
+  }
+ },
+ "dia": {
+  "titular": "Eurocontrol fija las tasas de ruta de 2027 y se regula el registro de zonas protegidas del agua",
+  "puntos": [
+   {
+    "texto": "Desde el 1 de enero de 2027 la tarifa unitaria de las tasas de ruta será de 68,46 euros en España continental y 51,29 en Canarias, con un interés de demora del 12,41 % anual.",
+    "fuentes": [
+     "boe:BOE-A-2026-26419"
+    ]
+   },
+   {
+    "texto": "Una orden del Ministerio para la Transición Ecológica crea el marco del sistema público de información de zonas protegidas de las demarcaciones hidrográficas, que incluye zonas de baño, captaciones de agua potable y humedales.",
+    "fuentes": [
+     "boe:BOE-A-2026-26420"
+    ]
+   },
+   {
+    "texto": "El Instituto Social de la Marina reorganiza desde el 1 de enero de 2027 las competencias de sus direcciones provinciales y asigna por país la tramitación de pensiones con legislación europea.",
+    "fuentes": [
+     "boe:BOE-A-2026-26421"
+    ]
+   },
+   {
+    "texto": "Nombramientos y ceses: se nombra presidente del Tribunal de Instancia de Getafe a Francisco Javier Achaerandio Guijarro; se declara la jubilación de tres notarios (Cullera, Madrid y La Ramallosa-Nigran); se resuelve una libre designación en el Centro de Investigaciones Energéticas, Medioambientales y Tecnológicas y se corrige un error en un nombramiento de la Universidad de Alicante.",
+    "fuentes": [
+     "boe:BOE-A-2026-26422",
+     "boe:BOE-A-2026-26423",
+     "boe:BOE-A-2026-26424",
+     "boe:BOE-A-2026-26425",
+     "boe:BOE-A-2026-26426",
+     "boe:BOE-A-2026-26427"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-17",
+ "ids": [
+  "boe:BOE-A-2026-26419",
+  "boe:BOE-A-2026-26420",
+  "boe:BOE-A-2026-26421",
+  "boe:BOE-A-2026-26422",
+  "boe:BOE-A-2026-26423",
+  "boe:BOE-A-2026-26424",
+  "boe:BOE-A-2026-26425",
+  "boe:BOE-A-2026-26426",
+  "boe:BOE-A-2026-26427"
+ ]
+}
