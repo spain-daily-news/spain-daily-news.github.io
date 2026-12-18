@@ -1,0 +1,108 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {
+  "boe:BOE-A-2026-26478": {
+   "resumen": "Se modifica el Reglamento de Armas para ajustarlo a la normativa europea: solo las armas de particular importancia histórica quedan exentas de marcado. También se refuerza la prohibición de llevar armas en establecimientos públicos y lugares de reunión.",
+   "puntos": [
+    "Las armas de coleccionismo y de sistema «Flobert» solo se eximen del marcado si son antiguas o históricas.",
+    "Quien posea legalmente armas de las categorías 6.ª y 7.ª4 tiene un año desde la entrada en vigor para marcarlas y punzonarlas.",
+    "Las autoridades de seguridad ciudadana podrán colocar carteles que recuerden la prohibición y las sanciones.",
+    "Multa de 300,51 a 601,01 euros, incautación de las armas y, en su caso, retirada de licencias por infringir esa prohibición."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-26479": {
+   "resumen": "El Consejo Superior de Deportes aprueba la Lista de sustancias y métodos prohibidos en el deporte, que sustituye a la de 2025 y se aplica a los controles antidopaje en competiciones oficiales estatales.",
+   "puntos": [
+    "La lista (Lista de Prohibiciones 2027) entra en vigor el 1 de enero de 2027.",
+    "Deroga la lista aprobada por Resolución de 2 de diciembre de 2025.",
+    "Se mantienen vigentes los anexos II (galgos) y III (competiciones hípicas) de la Resolución de 20 de diciembre de 2013.",
+    "Se aplica a competiciones oficiales de ámbito estatal y a deportistas con licencia para participar en ellas."
+   ],
+   "relevancia": "media"
+  }
+ },
+ "dia": {
+  "titular": "Reforma del Reglamento de Armas y nueva lista antidopaje 2027 en el BOE",
+  "puntos": [
+   {
+    "texto": "Un real decreto modifica el Reglamento de Armas para atender a la Comisión Europea: solo las armas de particular importancia histórica quedan exentas de marcado, con un año de plazo para marcar las ya poseídas de las categorías 6.ª y 7.ª4.",
+    "fuentes": [
+     "boe:BOE-A-2026-26478"
+    ]
+   },
+   {
+    "texto": "El mismo real decreto refuerza la ilicitud de llevar armas en establecimientos públicos y lugares de reunión, con multas de 300,51 a 601,01 euros, y permite colocar carteles que lo recuerden.",
+    "fuentes": [
+     "boe:BOE-A-2026-26478"
+    ]
+   },
+   {
+    "texto": "El Consejo Superior de Deportes aprueba la lista de sustancias y métodos prohibidos en el deporte, que entra en vigor el 1 de enero de 2027 y sustituye a la de 2025.",
+    "fuentes": [
+     "boe:BOE-A-2026-26479"
+    ]
+   },
+   {
+    "texto": "Se publican nombramientos y ceses: resoluciones de libre designación en varios ministerios, nombramientos de personal estatutario del Instituto Nacional de Gestión Sanitaria, nombramientos de profesorado en varias universidades y tres jubilaciones de fiscales; además, el cese de un almirante como miembro de la Asamblea de la Orden de San Hermenegildo.",
+    "fuentes": [
+     "boe:BOE-A-2026-26480",
+     "boe:BOE-A-2026-26481",
+     "boe:BOE-A-2026-26482",
+     "boe:BOE-A-2026-26483",
+     "boe:BOE-A-2026-26484",
+     "boe:BOE-A-2026-26485",
+     "boe:BOE-A-2026-26486",
+     "boe:BOE-A-2026-26487",
+     "boe:BOE-A-2026-26488",
+     "boe:BOE-A-2026-26489",
+     "boe:BOE-A-2026-26490",
+     "boe:BOE-A-2026-26491",
+     "boe:BOE-A-2026-26492",
+     "boe:BOE-A-2026-26493",
+     "boe:BOE-A-2026-26494",
+     "boe:BOE-A-2026-26495",
+     "boe:BOE-A-2026-26496",
+     "boe:BOE-A-2026-26497",
+     "boe:BOE-A-2026-26498",
+     "boe:BOE-A-2026-26499",
+     "boe:BOE-A-2026-26500",
+     "boe:BOE-A-2026-26501",
+     "boe:BOE-A-2026-26502",
+     "boe:BOE-A-2026-26503",
+     "boe:BOE-A-2026-26504"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-18",
+ "ids": [
+  "boe:BOE-A-2026-26478",
+  "boe:BOE-A-2026-26479",
+  "boe:BOE-A-2026-26480",
+  "boe:BOE-A-2026-26481",
+  "boe:BOE-A-2026-26482",
+  "boe:BOE-A-2026-26483",
+  "boe:BOE-A-2026-26484",
+  "boe:BOE-A-2026-26485",
+  "boe:BOE-A-2026-26486",
+  "boe:BOE-A-2026-26487",
+  "boe:BOE-A-2026-26488",
+  "boe:BOE-A-2026-26489",
+  "boe:BOE-A-2026-26490",
+  "boe:BOE-A-2026-26491",
+  "boe:BOE-A-2026-26492",
+  "boe:BOE-A-2026-26493",
+  "boe:BOE-A-2026-26494",
+  "boe:BOE-A-2026-26495",
+  "boe:BOE-A-2026-26496",
+  "boe:BOE-A-2026-26497",
+  "boe:BOE-A-2026-26498",
+  "boe:BOE-A-2026-26499",
+  "boe:BOE-A-2026-26500",
+  "boe:BOE-A-2026-26501",
+  "boe:BOE-A-2026-26502",
+  "boe:BOE-A-2026-26503",
+  "boe:BOE-A-2026-26504"
+ ]
+}
