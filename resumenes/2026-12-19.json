@@ -1,0 +1,106 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {
+  "boe:BOE-A-2026-26578": {
+   "resumen": "Se publican los precios de venta al público de varias labores de tabaco (un cigarrillo, cigarros, picaduras de liar y de pipa) en expendedurías de la Península, Baleares, Ceuta y Melilla. Entra en vigor al publicarse en el BOE.",
+   "puntos": [
+    "Richmond Superkings Green Filter: 7,55 € por cajetilla.",
+    "Picaduras de liar de 30 g: entre 7,20 y 7,50 €, según marca.",
+    "Dozaj Black Booster (200 g): 18,50 € en Península y Baleares, 9,90 € en Ceuta y Melilla.",
+    "Entra en vigor el día de su publicación en el BOE."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-26579": {
+   "resumen": "El Consejo de Gobierno de las Illes Balears fija el calendario de días inhábiles de 2027 para el cómputo de plazos administrativos: sábados, domingos, doce festivos autonómicos y nacionales y las fiestas locales de cada municipio.",
+   "puntos": [
+    "Doce festivos comunes, entre ellos el 1 de marzo (Día de las Illes Balears) y el 25, 26 y 29 de marzo.",
+    "Las fiestas locales de cada municipio también son inhábiles.",
+    "En la Sede Electrónica son inhábiles sábados, domingos y los doce festivos, pero no las fiestas locales.",
+    "Surte efectos desde el día siguiente a su publicación en el BOIB."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-26580": {
+   "resumen": "Madrid modifica la ley de fianzas de arrendamiento: la Agencia de Vivienda Social asume la inspección y sanción, se elevan las multas por infracciones leves hasta 12.000 euros y se actualiza el régimen de recursos.",
+   "puntos": [
+    "Infracciones leves: multa de hasta 12.000 euros.",
+    "Infracciones graves de las letras c) y d) del art. 8.2: multa de 12.001 a 90.151,80 euros.",
+    "Las resoluciones sancionadoras agotan la vía administrativa; cabe recurso de reposición o contencioso-administrativo.",
+    "Entra en vigor al día siguiente de su publicación en el Boletín Oficial de la Comunidad de Madrid; los procedimientos ya iniciados se rigen por la norma anterior."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-26581": {
+   "resumen": "Madrid aprueba una ley que regula los servicios al contribuyente de su Administración tributaria, crea la Oficina de Defensa del Contribuyente con sistema de quejas y sugerencias, y deroga el decreto que creó el Defensor del Contribuyente.",
+   "puntos": [
+    "Ofrece atención presencial y gratuita, portal web, Oficina Virtual Tributaria y carpeta tributaria.",
+    "Compromiso de disculpa si una sentencia firme reconoce la vulneración de derechos del contribuyente.",
+    "Las quejas se contestan en un máximo de tres meses y no interrumpen los plazos de recursos o procedimientos.",
+    "Los nuevos servicios deben implantarse en nueve meses desde la entrada en vigor, al día siguiente de su publicación en el boletín autonómico."
+   ],
+   "relevancia": "media"
+  }
+ },
+ "dia": {
+  "titular": "Madrid aprueba leyes sobre defensa del contribuyente y sanciones por fianzas de alquiler.",
+  "puntos": [
+   {
+    "texto": "La Comunidad de Madrid publica la Ley de Defensa del Contribuyente: crea la Oficina de Defensa del Contribuyente, un sistema de quejas y sugerencias y compromisos como la carpeta tributaria y la atención presencial gratuita.",
+    "fuentes": [
+     "boe:BOE-A-2026-26581"
+    ]
+   },
+   {
+    "texto": "Madrid modifica la ley de fianzas de arrendamiento: las multas por infracciones leves pasan a un máximo de 12.000 euros y la Agencia de Vivienda Social asume inspección y sanciones.",
+    "fuentes": [
+     "boe:BOE-A-2026-26580"
+    ]
+   },
+   {
+    "texto": "Baleares fija los días inhábiles de 2027 para el cómputo de plazos administrativos, con doce festivos comunes más las fiestas locales.",
+    "fuentes": [
+     "boe:BOE-A-2026-26579"
+    ]
+   },
+   {
+    "texto": "El Comisionado para el Mercado de Tabacos publica nuevos precios de venta al público de varias labores de tabaco, con efecto desde su publicación.",
+    "fuentes": [
+     "boe:BOE-A-2026-26578"
+    ]
+   },
+   {
+    "texto": "Entre los nombramientos figuran la jubilación forzosa de un magistrado por el CGPJ y varios nombramientos de catedráticos y profesores titulares en universidades como Girona, Valladolid, País Vasco, Autónoma de Barcelona, Murcia y Politécnica de Cartagena.",
+    "fuentes": [
+     "boe:BOE-A-2026-26582",
+     "boe:BOE-A-2026-26583",
+     "boe:BOE-A-2026-26584",
+     "boe:BOE-A-2026-26585",
+     "boe:BOE-A-2026-26586",
+     "boe:BOE-A-2026-26587",
+     "boe:BOE-A-2026-26588",
+     "boe:BOE-A-2026-26589",
+     "boe:BOE-A-2026-26590",
+     "boe:BOE-A-2026-26591"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-19",
+ "ids": [
+  "boe:BOE-A-2026-26578",
+  "boe:BOE-A-2026-26579",
+  "boe:BOE-A-2026-26580",
+  "boe:BOE-A-2026-26581",
+  "boe:BOE-A-2026-26582",
+  "boe:BOE-A-2026-26583",
+  "boe:BOE-A-2026-26584",
+  "boe:BOE-A-2026-26585",
+  "boe:BOE-A-2026-26586",
+  "boe:BOE-A-2026-26587",
+  "boe:BOE-A-2026-26588",
+  "boe:BOE-A-2026-26589",
+  "boe:BOE-A-2026-26590",
+  "boe:BOE-A-2026-26591"
+ ]
+}
