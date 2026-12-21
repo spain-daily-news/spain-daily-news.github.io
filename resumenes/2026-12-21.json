@@ -1,0 +1,133 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {
+  "boe:BOE-A-2026-26656": {
+   "resumen": "España se incorpora al segundo ciclo de la encuesta PaRIS de la OCDE sobre resultados y experiencias de pacientes con condiciones crónicas. El Ministerio de Sanidad aportará 317.101 euros entre 2026 y 2029.",
+   "puntos": [
+    "Pagos de 79.275 euros en 2026, 2027 y 2028, y 79.276 euros en 2029.",
+    "Incluye un estudio piloto y una encuesta principal.",
+    "El Ministerio debe designar un gestor nacional del proyecto.",
+    "En vigor desde el 5 de octubre de 2026."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-26657": {
+   "resumen": "Interior y la Organización Internacional para las Migraciones acuerdan financiar dos proyectos: retorno voluntario y reintegración desde Marruecos, y gestión fronteriza integrada (GEFMES VII), con 796.535 euros.",
+   "puntos": [
+    "346.535 euros para el proyecto de retorno voluntario desde Marruecos de migrantes vulnerables.",
+    "450.000 euros para el proyecto GEFMES VII de apoyo a las autoridades españolas en la gestión de flujos migratorios.",
+    "El acuerdo dura hasta el 31 de diciembre de 2027."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-26658": {
+   "resumen": "Se actualizan los listados de humedales y zonas de especial riesgo de la orden de protección frente a la influenza aviar, a petición de Castilla-La Mancha, la Comunitat Valenciana y Castilla y León.",
+   "puntos": [
+    "Se añade Cullera (Valencia) a las zonas de especial riesgo.",
+    "Se añaden Aguasal y Olmedo (Valladolid) al anexo III.",
+    "Se modifican los tres anexos para Castilla-La Mancha.",
+    "Produce efectos desde el día siguiente a su publicación."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-26659": {
+   "resumen": "La CNMV modifica su circular de normas contables de las infraestructuras del mercado: unifica con carácter general la frecuencia trimestral de los estados financieros e incorpora el estado de flujos de efectivo.",
+   "puntos": [
+    "Amplía el ámbito a infraestructuras autorizadas bajo el régimen piloto de tecnología de registro descentralizado.",
+    "Según la CNMV, reduce cargas administrativas sin afectar a la protección del inversor.",
+    "Entra en vigor el 1 de enero de 2027 y se aplica a periodos que se inicien desde esa fecha."
+   ],
+   "relevancia": "media"
+  },
+  "moncloa:https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/211226-rueda-prensa-ministros.aspx": {
+   "resumen": "El Consejo de Ministros se reúne en La Moncloa desde las 09:30 horas, presidido por Pedro Sánchez, jefe del Ejecutivo en funciones según el texto oficial. La información disponible no detalla los asuntos tratados.",
+   "puntos": [],
+   "relevancia": "baja"
+  }
+ },
+ "dia": {
+  "titular": "El BOE publica convenios con la OCDE y la OIM, y cambios contables de la CNMV.",
+  "puntos": [
+   {
+    "texto": "La CNMV modifica la circular contable de las infraestructuras del mercado: estados financieros trimestrales con carácter general y nuevo estado de flujos de efectivo, desde el 1 de enero de 2027.",
+    "fuentes": [
+     "boe:BOE-A-2026-26659"
+    ]
+   },
+   {
+    "texto": "Interior financiará con 796.535 euros dos proyectos de la OIM sobre retorno voluntario desde Marruecos y gestión fronteriza.",
+    "fuentes": [
+     "boe:BOE-A-2026-26657"
+    ]
+   },
+   {
+    "texto": "Sanidad participará en la encuesta PaRIS de la OCDE sobre pacientes crónicos, con una contribución de 317.101 euros entre 2026 y 2029.",
+    "fuentes": [
+     "boe:BOE-A-2026-26656"
+    ]
+   },
+   {
+    "texto": "Se actualizan las zonas de riesgo por influenza aviar en Castilla-La Mancha, Comunitat Valenciana (Cullera) y Castilla y León (Aguasal y Olmedo).",
+    "fuentes": [
+     "boe:BOE-A-2026-26658"
+    ]
+   },
+   {
+    "texto": "Nombramientos y ceses: jueces sustitutos y composición de salas de conflictos del Tribunal Supremo, jubilaciones de registradores y notario, órganos consultivos y plazas de profesorado universitario.",
+    "fuentes": [
+     "boe:BOE-A-2026-26660",
+     "boe:BOE-A-2026-26663",
+     "boe:BOE-A-2026-26664",
+     "boe:BOE-A-2026-26665",
+     "boe:BOE-A-2026-26668",
+     "boe:BOE-A-2026-26669",
+     "boe:BOE-A-2026-26670",
+     "boe:BOE-A-2026-26671",
+     "boe:BOE-A-2026-26673",
+     "boe:BOE-A-2026-26677",
+     "boe:BOE-A-2026-26689"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-21",
+ "ids": [
+  "boe:BOE-A-2026-26656",
+  "boe:BOE-A-2026-26657",
+  "boe:BOE-A-2026-26658",
+  "boe:BOE-A-2026-26659",
+  "boe:BOE-A-2026-26660",
+  "boe:BOE-A-2026-26661",
+  "boe:BOE-A-2026-26662",
+  "boe:BOE-A-2026-26663",
+  "boe:BOE-A-2026-26664",
+  "boe:BOE-A-2026-26665",
+  "boe:BOE-A-2026-26666",
+  "boe:BOE-A-2026-26667",
+  "boe:BOE-A-2026-26668",
+  "boe:BOE-A-2026-26669",
+  "boe:BOE-A-2026-26670",
+  "boe:BOE-A-2026-26671",
+  "boe:BOE-A-2026-26672",
+  "boe:BOE-A-2026-26673",
+  "boe:BOE-A-2026-26674",
+  "boe:BOE-A-2026-26675",
+  "boe:BOE-A-2026-26676",
+  "boe:BOE-A-2026-26677",
+  "boe:BOE-A-2026-26678",
+  "boe:BOE-A-2026-26679",
+  "boe:BOE-A-2026-26680",
+  "boe:BOE-A-2026-26681",
+  "boe:BOE-A-2026-26682",
+  "boe:BOE-A-2026-26683",
+  "boe:BOE-A-2026-26684",
+  "boe:BOE-A-2026-26685",
+  "boe:BOE-A-2026-26686",
+  "boe:BOE-A-2026-26687",
+  "boe:BOE-A-2026-26688",
+  "boe:BOE-A-2026-26689",
+  "boe:BOE-A-2026-26690",
+  "boe:BOE-A-2026-26691",
+  "moncloa:https://www.lamoncloa.gob.es/consejodeministros/resumenes/Paginas/2026/211226-rueda-prensa-ministros.aspx"
+ ]
+}
