@@ -1,0 +1,144 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {
+  "boe:BOE-A-2026-26785": {
+   "resumen": "El Gobierno prorroga hasta el 31 de diciembre de 2027 el control de ciertas inversiones extranjeras de residentes de la UE y la AELC, y mantiene hasta el cierre del ejercicio que se inicie en 2027 la suspensión de la causa de disolución de sociedades por pérdidas de 2020 y 2021.",
+   "puntos": [
+    "El control afecta a inversiones en empresas cotizadas en España, o en no cotizadas si la inversión supera los 500 millones de euros.",
+    "Se considera inversión directa tener un 10 % o más del capital, o adquirir el control de la sociedad.",
+    "Las pérdidas de 2020 y 2021 no cuentan para la causa de disolución hasta el cierre del ejercicio que se inicie en 2027.",
+    "Entra en vigor el día siguiente al de su publicación en el BOE."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-26786": {
+   "resumen": "Se añade un artículo 33 bis a la ley de RTVE para establecer que los tributos soportados por la Corporación que no sean deducibles ni recuperables forman parte del coste neto del servicio público y se compensan.",
+   "puntos": [
+    "También se incluyen los importes de esos tributos cuando su existencia o cuantía se determine después del ejercicio al que se refieren.",
+    "La compensación no puede dar lugar a sobrecompensación; el excedente se ingresa en el Tesoro Público.",
+    "El texto afirma que no es una condonación de deuda y que la deuda tributaria se ingresará cuando proceda.",
+    "Entra en vigor el día siguiente al de su publicación en el BOE."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-26787": {
+   "resumen": "Prorroga durante enero de 2027 las medidas del Plan de Respuesta a la Crisis en Oriente Medio: rebaja del Impuesto sobre Hidrocarburos, ayudas al transporte, al campo y a la pesca, y protección a consumidores vulnerables.",
+   "puntos": [
+    "Gasóleo como carburante: se mantiene la bajada de 20 céntimos por litro en el tipo del Impuesto sobre Hidrocarburos; en gasolina la bajada pasa a 15 céntimos por litro.",
+    "Ayuda de 5 céntimos por litro de gasóleo en enero de 2027 para vehículos con derecho a la devolución del gasóleo profesional.",
+    "Ferrocarril de mercancías: 5.000 euros por locomotora diésel; el cabotaje marítimo mantiene sus ayudas del 22 de diciembre de 2026 al 21 de enero de 2027.",
+    "Bono social eléctrico: descuentos del 42,5 % (vulnerables) y 57,5 % (vulnerables severos) y garantía de suministro hasta el 31 de enero de 2027."
+   ],
+   "relevancia": "alta"
+  },
+  "boe:BOE-A-2026-26788": {
+   "resumen": "Crea el Registro Central de información sobre violencia contra la infancia y la adolescencia, un sistema estatal de datos anonimizados que reunirá información de justicia, policía, sanidad, servicios sociales, igualdad y educación.",
+   "puntos": [
+    "Estará adscrito a la Dirección General competente en protección de menores, que publicará cada año un informe sobre la situación.",
+    "Los organismos obligados remitirán en el primer trimestre de cada año los datos del año anterior.",
+    "Empieza a suministrarse información tras fijarse las instrucciones técnicas, en un plazo máximo de 12 meses desde la entrada en vigor.",
+    "Entra en vigor a los 20 días de su publicación en el BOE."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-26789": {
+   "resumen": "El Consejo de Gobierno del Banco de España modifica su Reglamento Interno para actualizar referencias legales y estructura, y reforzar la transparencia, la rendición de cuentas y el funcionamiento de sus órganos.",
+   "puntos": [
+    "El Banco de España publicará cada año un informe de rendición de cuentas.",
+    "Las sesiones del Consejo de Gobierno podrán celebrarse a distancia y grabarse.",
+    "El Consejo de Gobierno hará una autoevaluación cada cinco años.",
+    "Se regula el Sistema Interno de Información para comunicar, incluso de forma anónima, posibles infracciones."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-26790": {
+   "resumen": "La CNMV corrige dos errores de su Circular 2/2026: donde decía «disposición final única» debe decir «disposición adicional única», y donde decía «disposición adicional primera» de la Circular 1/2021 debe decir «segunda».",
+   "puntos": [],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-26791": {
+   "resumen": "Navarra restringe el tráfico pesado en la N-121-A, la NA-1210 (puerto de Belate) y la N-121-B por el cierre del tramo entre los túneles de Belate y Almandoz, hasta que se restablezca la circulación.",
+   "puntos": [
+    "Prohibido de 06:00 a 22:00 el tránsito de camiones de cuatro o más ejes y más de 7.500 kg; de noche, paso regulado si el tiempo lo permite.",
+    "Se recomienda a ese tráfico usar la AP-15, la A-15 y la A-1.",
+    "En la NA-1210 se prohíben las mercancías peligrosas (con excepciones) y las bicicletas y vehículos especiales las 24 horas.",
+    "Exentos, entre otros, vehículos con origen o destino en las comarcas afectadas, emergencias, conservación y transporte público de viajeros."
+   ],
+   "relevancia": "media"
+  }
+ },
+ "dia": {
+  "titular": "El Gobierno aprueba tres decretos-ley: prórroga de ayudas por la crisis de Oriente Medio, RTVE y medidas económicas",
+  "puntos": [
+   {
+    "texto": "Se prorrogan durante enero de 2027 las medidas de la crisis en Oriente Medio: rebaja del Impuesto sobre Hidrocarburos (20 céntimos por litro en gasóleo y 15 en gasolina), ayudas al transporte, al campo y a la pesca, y descuentos del bono social eléctrico del 42,5 % y el 57,5 %.",
+    "fuentes": [
+     "boe:BOE-A-2026-26787"
+    ]
+   },
+   {
+    "texto": "Otro decreto-ley prorroga hasta el 31 de diciembre de 2027 el control de ciertas inversiones extranjeras de la UE y la AELC, y mantiene la suspensión de la causa de disolución de sociedades por pérdidas de 2020 y 2021.",
+    "fuentes": [
+     "boe:BOE-A-2026-26785"
+    ]
+   },
+   {
+    "texto": "Un tercer decreto-ley establece que los tributos no recuperables de RTVE forman parte del coste neto de su servicio público y se compensan, sin sobrecompensación.",
+    "fuentes": [
+     "boe:BOE-A-2026-26786"
+    ]
+   },
+   {
+    "texto": "Se crea el Registro Central de información sobre violencia contra la infancia y la adolescencia, con datos anonimizados de varios ministerios y del CGPJ; entra en vigor a los 20 días de su publicación.",
+    "fuentes": [
+     "boe:BOE-A-2026-26788"
+    ]
+   },
+   {
+    "texto": "Navarra prohíbe de 06:00 a 22:00 el tránsito de camiones pesados por el corredor N-121-A y el puerto de Belate por el cierre del tramo entre túneles, con exenciones para el tráfico local y los servicios de emergencia.",
+    "fuentes": [
+     "boe:BOE-A-2026-26791"
+    ]
+   },
+   {
+    "texto": "El BOE publica también nombramientos y destinos de funcionarios, personal sanitario y profesorado universitario, y la jubilación voluntaria anticipada de una magistrada.",
+    "fuentes": [
+     "boe:BOE-A-2026-26792",
+     "boe:BOE-A-2026-26793",
+     "boe:BOE-A-2026-26794",
+     "boe:BOE-A-2026-26795",
+     "boe:BOE-A-2026-26796",
+     "boe:BOE-A-2026-26797",
+     "boe:BOE-A-2026-26798",
+     "boe:BOE-A-2026-26799",
+     "boe:BOE-A-2026-26800",
+     "boe:BOE-A-2026-26801",
+     "boe:BOE-A-2026-26802",
+     "boe:BOE-A-2026-26803"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-22",
+ "ids": [
+  "boe:BOE-A-2026-26785",
+  "boe:BOE-A-2026-26786",
+  "boe:BOE-A-2026-26787",
+  "boe:BOE-A-2026-26788",
+  "boe:BOE-A-2026-26789",
+  "boe:BOE-A-2026-26790",
+  "boe:BOE-A-2026-26791",
+  "boe:BOE-A-2026-26792",
+  "boe:BOE-A-2026-26793",
+  "boe:BOE-A-2026-26794",
+  "boe:BOE-A-2026-26795",
+  "boe:BOE-A-2026-26796",
+  "boe:BOE-A-2026-26797",
+  "boe:BOE-A-2026-26798",
+  "boe:BOE-A-2026-26799",
+  "boe:BOE-A-2026-26800",
+  "boe:BOE-A-2026-26801",
+  "boe:BOE-A-2026-26802",
+  "boe:BOE-A-2026-26803"
+ ]
+}
