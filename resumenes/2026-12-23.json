@@ -1,0 +1,188 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {
+  "boe:BOE-A-2026-26912": {
+   "resumen": "El Tribunal Constitucional admite a trámite el recurso del presidente del Gobierno contra varios preceptos de la Ley 5/2026 de la Generalitat Valenciana, entre ellos requisitos de empadronamiento para acceder a vivienda protegida. Los preceptos recurridos quedan suspendidos.",
+   "puntos": [
+    "Recurso n.º 7784-2026, interpuesto el 10 de noviembre de 2026; admitido por providencia de 15 de diciembre.",
+    "Impugna preceptos sobre vivienda (años de empadronamiento o residencia), movilidad, función pública, salud, servicios sociales, renta valenciana de inclusión, infancia y espectáculos públicos.",
+    "Al invocarse el art. 161.2 de la Constitución, se suspende la aplicación de los preceptos impugnados, salvo el artículo 71."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-26913": {
+   "resumen": "El Tribunal Constitucional admite a trámite el recurso del presidente del Gobierno contra la Ley 5/2026 de la Comunidad de Madrid sobre reconocimiento del concebido en las medidas de apoyo a la familia. La ley queda suspendida.",
+   "puntos": [
+    "Recurso n.º 8285-2026, admitido por providencia de 15 de diciembre de 2026.",
+    "La suspensión rige para las partes desde el 26/11/2026 y para terceros desde la publicación del edicto en el BOE."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-26914": {
+   "resumen": "El Tribunal Constitucional admite a trámite la cuestión de inconstitucionalidad sobre el artículo 7.3 del Decreto-ley catalán 9/2022, de medidas urgentes en materia de alquiler de vehículos con conductor, planteada por un juzgado de Barcelona.",
+   "puntos": [
+    "Cuestión n.º 7500-2026, vinculada al procedimiento abreviado 408-2024.",
+    "Las partes de ese procedimiento pueden personarse ante el Tribunal en los quince días siguientes a la publicación del edicto."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-26915": {
+   "resumen": "Defensa modifica la organización básica del Estado Mayor de la Defensa: crea el Puesto de Mando del JEMAD, renombra la Jefatura de Recursos Humanos como Jefatura de Personal y reajusta varias unidades.",
+   "puntos": [
+    "Suprime la Célula Nacional contra Artefactos Explosivos Improvisados y crea la Jefatura de la Secretaría General.",
+    "Deroga la Orden DEF/4389/2004, sobre el sistema Helios Español.",
+    "Entra en vigor el día siguiente al de su publicación en el BOE."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-26916": {
+   "resumen": "Hacienda eleva de 400.000 a 800.000 euros los umbrales anuales de exención de la declaración Intrastat, tanto en importación como en exportación de bienes con la UE. Se liberará a miles de empresas de declarar.",
+   "puntos": [
+    "Según la orden, las empresas obligadas en exportación bajarán de unas 21.000 a unas 15.000 (−28 %).",
+    "En importación se exonera a unas 8.500 empresas (−30 %).",
+    "Entra en vigor el 1 de enero de 2027 y se aplica a periodos de referencia desde enero de 2027."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-26917": {
+   "resumen": "Hacienda aprueba el nuevo modelo 576 de autoliquidación del Impuesto Especial sobre Determinados Medios de Transporte y modifica los modelos 05 y 568, con nuevas casillas y reglas unificadas de presentación.",
+   "puntos": [
+    "El modelo 576 se presenta por vía electrónica tras solicitar la matriculación definitiva y antes de que se produzca.",
+    "Si el hecho imponible no es la matriculación, el plazo es de quince días naturales desde el devengo.",
+    "Se aplica a los modelos 576 y 05 presentados desde el 1 de febrero de 2027 y a los 568 desde el 1 de marzo de 2027."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-26918": {
+   "resumen": "El Gobierno aprueba el nuevo Plan Director de la Red de Parques Nacionales, que sustituye al de 2016 y fija las directrices básicas de planificación, conservación y coordinación de los parques.",
+   "puntos": [
+    "Los Planes Rectores de Uso y Gestión vigentes deben adaptarse al Plan en dos años desde su aprobación.",
+    "Tiene una vigencia máxima de diez años.",
+    "Entra en vigor el día siguiente al de su publicación en el BOE."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-26919": {
+   "resumen": "Un nuevo real decreto desarrolla en España el Reglamento (UE) 2023/988 sobre seguridad general de los productos, sustituye al Real Decreto 1801/2003 y refuerza la vigilancia del mercado, también en ventas en línea.",
+   "puntos": [
+    "Regula las autoridades de vigilancia del mercado y las redes de alerta, incluido el sistema europeo «Safety Gate».",
+    "Las autoridades deben dar al empresario al menos diez días hábiles para alegaciones ante un incumplimiento.",
+    "Se mantiene en seis meses el plazo máximo para resolver el procedimiento de medidas.",
+    "Deroga el Real Decreto 820/1990 y el Real Decreto 1801/2003."
+   ],
+   "relevancia": "alta"
+  },
+  "boe:BOE-A-2026-26920": {
+   "resumen": "El Gobierno concede directamente 25.000 euros a la asociación Diálogo para incentivar que jóvenes franceses y franco-españoles estudien grado o posgrado en España.",
+   "puntos": [
+    "Subvención con cargo al presupuesto del SEPIE.",
+    "Las actuaciones se desarrollan hasta el 31 de julio de 2027.",
+    "Entra en vigor el día siguiente al de su publicación en el BOE."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-26921": {
+   "resumen": "La Región de Murcia sube un 3,8 % desde el 1 de enero de 2026 los importes de plazas en conciertos sociales de mayores, discapacidad y atención temprana, y fija en 20 euros la hora de ayuda a domicilio desde 2027.",
+   "puntos": [
+    "También se aplica el 3,8 % a las plazas convenidas con ayuntamientos.",
+    "Hora de ayuda a domicilio: 20,00 euros (IVA incluido) desde el 1 de enero de 2027.",
+    "Aumenta los importes máximos de subvenciones a nueve entidades, como FAMDIF, Plena Inclusión o Cáritas Diócesis de Cartagena.",
+    "Entra en vigor al día siguiente de su publicación en el Boletín Oficial de la Región de Murcia."
+   ],
+   "relevancia": "media"
+  }
+ },
+ "dia": {
+  "titular": "Hacienda duplica el umbral de Intrastat y el Gobierno aprueba nueva norma de seguridad de productos.",
+  "puntos": [
+   {
+    "texto": "Un nuevo real decreto adapta a España el Reglamento europeo de seguridad general de los productos, sustituye a la norma de 2003 y refuerza la vigilancia del mercado, también en ventas en línea.",
+    "fuentes": [
+     "boe:BOE-A-2026-26919"
+    ]
+   },
+   {
+    "texto": "Hacienda sube de 400.000 a 800.000 euros el umbral de la declaración Intrastat desde 2027, lo que según la orden exonerará a unas 8.500 empresas importadoras y reducirá de 21.000 a unas 15.000 las exportadoras obligadas. También aprueba el nuevo modelo 576 del impuesto sobre determinados medios de transporte, aplicable desde febrero de 2027.",
+    "fuentes": [
+     "boe:BOE-A-2026-26916",
+     "boe:BOE-A-2026-26917"
+    ]
+   },
+   {
+    "texto": "El Gobierno aprueba el nuevo Plan Director de la Red de Parques Nacionales, que sustituye al de 2016, y concede 25.000 euros a la asociación Diálogo para fomentar estudios en España de jóvenes franceses.",
+    "fuentes": [
+     "boe:BOE-A-2026-26918",
+     "boe:BOE-A-2026-26920"
+    ]
+   },
+   {
+    "texto": "El Tribunal Constitucional admite recursos del presidente del Gobierno contra leyes de la Comunitat Valenciana y de la Comunidad de Madrid, con suspensión de los preceptos o la ley impugnados, y una cuestión sobre el decreto-ley catalán de vehículos con conductor.",
+    "fuentes": [
+     "boe:BOE-A-2026-26912",
+     "boe:BOE-A-2026-26913",
+     "boe:BOE-A-2026-26914"
+    ]
+   },
+   {
+    "texto": "Murcia sube un 3,8 % los importes de plazas en conciertos sociales de mayores y discapacidad con efectos desde enero de 2026, y Defensa reorganiza el Estado Mayor de la Defensa.",
+    "fuentes": [
+     "boe:BOE-A-2026-26921",
+     "boe:BOE-A-2026-26915"
+    ]
+   },
+   {
+    "texto": "Se publican nombramientos y ceses: concursos del Consejo General del Poder Judicial, destinos de libre designación en varios ministerios y el Tribunal de Cuentas, y numerosos nombramientos de profesorado titular y catedráticos de universidad.",
+    "fuentes": [
+     "boe:BOE-A-2026-26922",
+     "boe:BOE-A-2026-26923",
+     "boe:BOE-A-2026-26924",
+     "boe:BOE-A-2026-26925",
+     "boe:BOE-A-2026-26932",
+     "boe:BOE-A-2026-26933",
+     "boe:BOE-A-2026-26946",
+     "boe:BOE-A-2026-26948"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-23",
+ "ids": [
+  "boe:BOE-A-2026-26912",
+  "boe:BOE-A-2026-26913",
+  "boe:BOE-A-2026-26914",
+  "boe:BOE-A-2026-26915",
+  "boe:BOE-A-2026-26916",
+  "boe:BOE-A-2026-26917",
+  "boe:BOE-A-2026-26918",
+  "boe:BOE-A-2026-26919",
+  "boe:BOE-A-2026-26920",
+  "boe:BOE-A-2026-26921",
+  "boe:BOE-A-2026-26922",
+  "boe:BOE-A-2026-26923",
+  "boe:BOE-A-2026-26924",
+  "boe:BOE-A-2026-26925",
+  "boe:BOE-A-2026-26926",
+  "boe:BOE-A-2026-26927",
+  "boe:BOE-A-2026-26928",
+  "boe:BOE-A-2026-26929",
+  "boe:BOE-A-2026-26930",
+  "boe:BOE-A-2026-26931",
+  "boe:BOE-A-2026-26932",
+  "boe:BOE-A-2026-26933",
+  "boe:BOE-A-2026-26934",
+  "boe:BOE-A-2026-26935",
+  "boe:BOE-A-2026-26936",
+  "boe:BOE-A-2026-26937",
+  "boe:BOE-A-2026-26938",
+  "boe:BOE-A-2026-26939",
+  "boe:BOE-A-2026-26940",
+  "boe:BOE-A-2026-26941",
+  "boe:BOE-A-2026-26942",
+  "boe:BOE-A-2026-26943",
+  "boe:BOE-A-2026-26944",
+  "boe:BOE-A-2026-26945",
+  "boe:BOE-A-2026-26946",
+  "boe:BOE-A-2026-26947",
+  "boe:BOE-A-2026-26948"
+ ]
+}
