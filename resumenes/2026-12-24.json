@@ -1,0 +1,162 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {
+  "boe:BOE-A-2026-27037": {
+   "resumen": "La Diputación Permanente del Congreso convalidó el Real Decreto-ley 45/2026, que bonifica abonos y títulos multiviaje de transporte público en 2027 y prevé medidas financieras para renovar la flota por razones medioambientales.",
+   "puntos": [
+    "Acuerdo adoptado el 22 de diciembre de 2026",
+    "El real decreto-ley se publicó en el BOE el 25 de noviembre de 2026"
+   ],
+   "relevancia": "alta"
+  },
+  "boe:BOE-A-2026-27038": {
+   "resumen": "La Diputación Permanente del Congreso convalidó el Real Decreto-ley 46/2026, sobre revalorización de las pensiones públicas y otras medidas urgentes de Seguridad Social.",
+   "puntos": [
+    "Acuerdo adoptado el 22 de diciembre de 2026",
+    "El real decreto-ley se publicó en el BOE el 16 de diciembre de 2026"
+   ],
+   "relevancia": "alta"
+  },
+  "boe:BOE-A-2026-27039": {
+   "resumen": "El Congreso convalidó el Real Decreto-ley 42/2026, que modifica el Estatuto de los Trabajadores y el del Empleado Público en adaptación y reducción de jornada, permisos por duelo, ayuda para morir y nacimiento y cuidado del menor.",
+   "puntos": [
+    "Acuerdo de la Diputación Permanente del 22 de diciembre de 2026",
+    "El real decreto-ley se publicó en el BOE el 25 de noviembre de 2026"
+   ],
+   "relevancia": "alta"
+  },
+  "boe:BOE-A-2026-27040": {
+   "resumen": "El Congreso convalidó el Real Decreto-ley 43/2026, que prorroga para 2027 el impuesto sobre el margen de intereses y comisiones de ciertas entidades financieras y adopta medidas tributarias para autónomos y de competitividad.",
+   "puntos": [
+    "Acuerdo de la Diputación Permanente del 22 de diciembre de 2026",
+    "El real decreto-ley se publicó en el BOE el 25 de noviembre de 2026"
+   ],
+   "relevancia": "alta"
+  },
+  "boe:BOE-A-2026-27041": {
+   "resumen": "El Congreso convalidó el Real Decreto-ley 44/2026, sobre contratos de crédito al consumo y protección de los prestatarios en la cesión de carteras de créditos dudosos.",
+   "puntos": [
+    "Acuerdo de la Diputación Permanente del 22 de diciembre de 2026",
+    "El real decreto-ley se publicó en el BOE el 25 de noviembre de 2026"
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-27042": {
+   "resumen": "El Pleno del Tribunal Constitucional mantiene la suspensión de la Ley 1/2026, que habilita a la Comunidad de Madrid para ejercer la acción popular en determinados ámbitos, en el recurso presentado por el Presidente del Gobierno.",
+   "puntos": [
+    "Auto del Pleno de 1 de diciembre de 2026",
+    "Recurso de inconstitucionalidad n.º 5465-2026"
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-27043": {
+   "resumen": "El Constitucional admite a trámite la impugnación del Gobierno contra el apartado 4.10 de dos órdenes de subvenciones al cine de Castilla y León, con la excepción de un inciso sobre propaganda partidista. Quedan suspendidas.",
+   "puntos": [
+    "Providencia de 15 de diciembre de 2026",
+    "Suspensión desde el 9 de diciembre de 2026, al invocar el Gobierno el artículo 161.2 de la Constitución",
+    "Afecta a las convocatorias de 2026 para cortometrajes y para largometrajes, documentales y pilotos de series"
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-27044": {
+   "resumen": "Un real decreto crea la Tarjeta Europea de Discapacidad y la Tarjeta Europea de Estacionamiento para personas con discapacidad, que transpone dos directivas europeas, con formato común y reconocimiento en otros Estados miembros.",
+   "puntos": [
+    "La expedición de ambas tarjetas es gratuita; el duplicado por deterioro o extravío puede tener un coste administrativo",
+    "La tarjeta de estacionamiento se expide en un máximo de 90 días naturales y tiene vigencia máxima de diez años",
+    "Hasta el 4 de junio de 2028 se podrá seguir expidiendo el formato anterior; las tarjetas ya emitidas conservan su validez",
+    "Los titulares de la tarjeta de estacionamiento podrán acceder, circular y estacionar gratis en zonas de bajas emisiones"
+   ],
+   "relevancia": "alta"
+  },
+  "boe:BOE-A-2026-27045": {
+   "resumen": "Un real decreto modifica el Estatuto del CSIC para crear una Vicepresidencia de Innovación y Transferencia y regular sus centros en el extranjero, como la Oficina ante la Unión Europea en Bruselas.",
+   "puntos": [
+    "El CSIC tendrá cuatro Vicepresidencias",
+    "Entra en vigor el día siguiente al de su publicación en el BOE"
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-27046": {
+   "resumen": "Una orden aprueba las cuotas de 2027 que los sujetos obligados pagan a la Corporación de Reservas Estratégicas de Productos Petrolíferos (Cores) para financiar las reservas de hidrocarburos.",
+   "puntos": [
+    "Gasolinas: 0,0864 €/m³ y día; gasóleos y querosenos: 0,0929 €/m³ y día; fuelóleos: 0,1026 €/t y día",
+    "Gases licuados del petróleo: 0,115 €/t; gas natural: 5,137 €/GWh",
+    "Entra en vigor el 1 de enero de 2027",
+    "Recurso de reposición en un mes o contencioso-administrativo en dos meses"
+   ],
+   "relevancia": "media"
+  }
+ },
+ "dia": {
+  "titular": "El Congreso convalida cinco reales decretos-ley sobre pensiones, jornada laboral, transporte y autónomos",
+  "puntos": [
+   {
+    "texto": "La Diputación Permanente del Congreso convalidó cinco reales decretos-ley: pensiones y Seguridad Social, jornada y permisos laborales, bonificación del transporte público en 2027, medidas tributarias para autónomos y crédito al consumo.",
+    "fuentes": [
+     "boe:BOE-A-2026-27037",
+     "boe:BOE-A-2026-27038",
+     "boe:BOE-A-2026-27039",
+     "boe:BOE-A-2026-27040",
+     "boe:BOE-A-2026-27041"
+    ]
+   },
+   {
+    "texto": "Un real decreto crea la Tarjeta Europea de Discapacidad y la de Estacionamiento, gratuitas, con formato común europeo y acceso gratuito a zonas de bajas emisiones para los titulares de la segunda.",
+    "fuentes": [
+     "boe:BOE-A-2026-27044"
+    ]
+   },
+   {
+    "texto": "Se aprueban las cuotas de 2027 de Cores para sujetos obligados a mantener reservas de petróleo, gas licuado y gas natural; entran en vigor el 1 de enero de 2027.",
+    "fuentes": [
+     "boe:BOE-A-2026-27046"
+    ]
+   },
+   {
+    "texto": "El Tribunal Constitucional mantiene suspendida la ley madrileña sobre acción popular y suspende dos convocatorias de subvenciones al cine de Castilla y León, tras recursos del Gobierno.",
+    "fuentes": [
+     "boe:BOE-A-2026-27042",
+     "boe:BOE-A-2026-27043"
+    ]
+   },
+   {
+    "texto": "El CSIC crea una Vicepresidencia de Innovación y Transferencia al modificarse su Estatuto.",
+    "fuentes": [
+     "boe:BOE-A-2026-27045"
+    ]
+   },
+   {
+    "texto": "Se publican nombramientos de funcionarios de carrera y de profesorado universitario, y una resolución de libre designación del Ministerio de la Presidencia, Justicia y Relaciones con las Cortes.",
+    "fuentes": [
+     "boe:BOE-A-2026-27047",
+     "boe:BOE-A-2026-27048",
+     "boe:BOE-A-2026-27049",
+     "boe:BOE-A-2026-27050",
+     "boe:BOE-A-2026-27051",
+     "boe:BOE-A-2026-27052",
+     "boe:BOE-A-2026-27053"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-24",
+ "ids": [
+  "boe:BOE-A-2026-27037",
+  "boe:BOE-A-2026-27038",
+  "boe:BOE-A-2026-27039",
+  "boe:BOE-A-2026-27040",
+  "boe:BOE-A-2026-27041",
+  "boe:BOE-A-2026-27042",
+  "boe:BOE-A-2026-27043",
+  "boe:BOE-A-2026-27044",
+  "boe:BOE-A-2026-27045",
+  "boe:BOE-A-2026-27046",
+  "boe:BOE-A-2026-27047",
+  "boe:BOE-A-2026-27048",
+  "boe:BOE-A-2026-27049",
+  "boe:BOE-A-2026-27050",
+  "boe:BOE-A-2026-27051",
+  "boe:BOE-A-2026-27052",
+  "boe:BOE-A-2026-27053"
+ ]
+}
