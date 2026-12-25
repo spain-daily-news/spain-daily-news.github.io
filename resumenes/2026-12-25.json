@@ -1,0 +1,34 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {},
+ "dia": {
+  "titular": "El BOE publica solo jubilaciones de fiscales y resoluciones de libre designación.",
+  "puntos": [
+   {
+    "texto": "Se declara la jubilación de cuatro fiscales de las fiscalías provinciales de Málaga, Castellón, Sevilla y Barcelona, mediante resoluciones de 17 de diciembre de 2026 de la Dirección General para la Eficiencia del Servicio Público de Justicia.",
+    "fuentes": [
+     "boe:BOE-A-2026-27151",
+     "boe:BOE-A-2026-27152",
+     "boe:BOE-A-2026-27153",
+     "boe:BOE-A-2026-27154"
+    ]
+   },
+   {
+    "texto": "Se resuelven dos convocatorias de libre designación: una del Ministerio de Educación, Formación Profesional y Deportes (Subsecretaría) y otra de la Autoridad Independiente para la Igualdad de Trato y la No Discriminación.",
+    "fuentes": [
+     "boe:BOE-A-2026-27155",
+     "boe:BOE-A-2026-27156"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-25",
+ "ids": [
+  "boe:BOE-A-2026-27151",
+  "boe:BOE-A-2026-27152",
+  "boe:BOE-A-2026-27153",
+  "boe:BOE-A-2026-27154",
+  "boe:BOE-A-2026-27155",
+  "boe:BOE-A-2026-27156"
+ ]
+}
