@@ -1,0 +1,77 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {
+  "boe:BOE-A-2026-27235": {
+   "resumen": "España cede gratis a la Escuela Superior del Personal de la ONU (UNSSC) unas oficinas en el Paseo de la Castellana, 182, 3.ª planta, de Madrid. El acuerdo entró en vigor el 17 de diciembre de 2026.",
+   "puntos": [
+    "El Ministerio de Asuntos Exteriores mantiene los locales a su costa y asume las reparaciones importantes.",
+    "La UNSSC paga las obras menores, los suministros y servicios (luz, agua, teléfono, etc.) y la seguridad interior.",
+    "Vigente mientras lo esté el Acuerdo de Sede; cualquiera de las partes puede darlo por terminado avisando con seis meses.",
+    "La UNSSC debe contratar un seguro de responsabilidad civil frente a terceros."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-27236": {
+   "resumen": "Se publican los precios de venta al público de determinadas labores de tabaco en estancos de la Península e Illes Balears y de Ceuta y Melilla. Entra en vigor el día de su publicación en el BOE.",
+   "puntos": [
+    "Península e Illes Balears: Lucky Strike Red 6,00 €, Pall Mall International Red 6,80 €, Winfield Red 9,00 € por cajetilla.",
+    "Ceuta y Melilla: Lucky Strike Red a 4,00 € la cajetilla.",
+    "Incluye también cigarros, cigarritos y una picadura de pipa (Sayes! Cokaya, 100 g, 11,95 €).",
+    "Precios propuestos por fabricantes e importadores e incluyen todos los tributos."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-27237": {
+   "resumen": "La CNMV corrige errores de los anexos I, II y III de su Circular 1/2026 sobre informes financieros semestrales de emisores en mercados regulados, sustituyendo términos como «ejercicio» por «periodo» y «period» por «year».",
+   "puntos": [
+    "La circular se publicó en el BOE número 302, de 5 de diciembre de 2026.",
+    "Las correcciones afectan a las etiquetas de los modelos de estados financieros, en español e inglés, en varias páginas."
+   ],
+   "relevancia": "baja"
+  }
+ },
+ "dia": {
+  "titular": "El BOE publica nuevos precios del tabaco y el acuerdo de sede de la escuela de la ONU en Madrid",
+  "puntos": [
+   {
+    "texto": "Se publican los precios de venta al público de determinadas labores de tabaco en estancos de la Península, Baleares, Ceuta y Melilla, con efecto desde su publicación en el BOE.",
+    "fuentes": [
+     "boe:BOE-A-2026-27236"
+    ]
+   },
+   {
+    "texto": "Asuntos Exteriores y la Escuela Superior del Personal de la ONU firman el acuerdo por el que se ceden gratuitamente unas oficinas en el Paseo de la Castellana, 182, de Madrid.",
+    "fuentes": [
+     "boe:BOE-A-2026-27235"
+    ]
+   },
+   {
+    "texto": "La CNMV corrige errores de terminología en los modelos de informes financieros semestrales de su Circular 1/2026.",
+    "fuentes": [
+     "boe:BOE-A-2026-27237"
+    ]
+   },
+   {
+    "texto": "Nombramientos y destinos: una resolución de libre designación del Ministerio de Trabajo y cuatro resoluciones de universidades (Murcia, Sevilla, León y Zaragoza) sobre profesorado titular y catedrático.",
+    "fuentes": [
+     "boe:BOE-A-2026-27238",
+     "boe:BOE-A-2026-27239",
+     "boe:BOE-A-2026-27240",
+     "boe:BOE-A-2026-27241",
+     "boe:BOE-A-2026-27242"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-26",
+ "ids": [
+  "boe:BOE-A-2026-27235",
+  "boe:BOE-A-2026-27236",
+  "boe:BOE-A-2026-27237",
+  "boe:BOE-A-2026-27238",
+  "boe:BOE-A-2026-27239",
+  "boe:BOE-A-2026-27240",
+  "boe:BOE-A-2026-27241",
+  "boe:BOE-A-2026-27242"
+ ]
+}
