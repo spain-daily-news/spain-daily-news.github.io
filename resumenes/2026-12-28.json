@@ -1,0 +1,96 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {},
+ "dia": {
+  "titular": "El BOE publica la integración del personal de Renfe en la Agencia de Seguridad Ferroviaria",
+  "puntos": [
+   {
+    "texto": "Una orden del Ministerio de Transportes determina la integración en la Agencia Estatal de Seguridad Ferroviaria del personal al servicio de Renfe-Operadora.",
+    "fuentes": [
+     "boe:BOE-A-2026-27318"
+    ]
+   },
+   {
+    "texto": "Dos órdenes del Ministerio de Educación nombran personal funcionario de carrera del Cuerpo de Maestros, a propuesta de Castilla-La Mancha, a las personas seleccionadas en los procedimientos convocados en 2022 y 2024. Otra orden nombra a una maestra en estimación de recurso.",
+    "fuentes": [
+     "boe:BOE-A-2026-27319",
+     "boe:BOE-A-2026-27320",
+     "boe:BOE-A-2026-27321"
+    ]
+   },
+   {
+    "texto": "Universidades de toda España publican nombramientos de profesorado titular y catedrático, además de dos correcciones de errores de la Universidad del País Vasco.",
+    "fuentes": [
+     "boe:BOE-A-2026-27325",
+     "boe:BOE-A-2026-27326",
+     "boe:BOE-A-2026-27327",
+     "boe:BOE-A-2026-27328",
+     "boe:BOE-A-2026-27329",
+     "boe:BOE-A-2026-27330",
+     "boe:BOE-A-2026-27331",
+     "boe:BOE-A-2026-27332",
+     "boe:BOE-A-2026-27333",
+     "boe:BOE-A-2026-27334",
+     "boe:BOE-A-2026-27335",
+     "boe:BOE-A-2026-27336",
+     "boe:BOE-A-2026-27337",
+     "boe:BOE-A-2026-27338",
+     "boe:BOE-A-2026-27339",
+     "boe:BOE-A-2026-27340",
+     "boe:BOE-A-2026-27341",
+     "boe:BOE-A-2026-27342",
+     "boe:BOE-A-2026-27343",
+     "boe:BOE-A-2026-27344",
+     "boe:BOE-A-2026-27345",
+     "boe:BOE-A-2026-27346",
+     "boe:BOE-A-2026-27347"
+    ]
+   },
+   {
+    "texto": "Se resuelven convocatorias de libre designación en Justicia y Cultura, se adjudica un puesto reservado a funcionariado de administración local con habilitación nacional, se declara la jubilación de un fiscal de la Fiscalía Provincial de Valencia y se nombra personal estatutario fijo de Obstetricia y Ginecología.",
+    "fuentes": [
+     "boe:BOE-A-2026-27316",
+     "boe:BOE-A-2026-27322",
+     "boe:BOE-A-2026-27324",
+     "boe:BOE-A-2026-27317",
+     "boe:BOE-A-2026-27323"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-28",
+ "ids": [
+  "boe:BOE-A-2026-27316",
+  "boe:BOE-A-2026-27317",
+  "boe:BOE-A-2026-27318",
+  "boe:BOE-A-2026-27319",
+  "boe:BOE-A-2026-27320",
+  "boe:BOE-A-2026-27321",
+  "boe:BOE-A-2026-27322",
+  "boe:BOE-A-2026-27323",
+  "boe:BOE-A-2026-27324",
+  "boe:BOE-A-2026-27325",
+  "boe:BOE-A-2026-27326",
+  "boe:BOE-A-2026-27327",
+  "boe:BOE-A-2026-27328",
+  "boe:BOE-A-2026-27329",
+  "boe:BOE-A-2026-27330",
+  "boe:BOE-A-2026-27331",
+  "boe:BOE-A-2026-27332",
+  "boe:BOE-A-2026-27333",
+  "boe:BOE-A-2026-27334",
+  "boe:BOE-A-2026-27335",
+  "boe:BOE-A-2026-27336",
+  "boe:BOE-A-2026-27337",
+  "boe:BOE-A-2026-27338",
+  "boe:BOE-A-2026-27339",
+  "boe:BOE-A-2026-27340",
+  "boe:BOE-A-2026-27341",
+  "boe:BOE-A-2026-27342",
+  "boe:BOE-A-2026-27343",
+  "boe:BOE-A-2026-27344",
+  "boe:BOE-A-2026-27345",
+  "boe:BOE-A-2026-27346",
+  "boe:BOE-A-2026-27347"
+ ]
+}
