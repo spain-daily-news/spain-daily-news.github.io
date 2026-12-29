@@ -1,0 +1,132 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {
+  "boe:BOE-A-2026-27418": {
+   "resumen": "Hacienda actualiza para 2027 las tablas de precios medios de venta de vehículos, motocicletas, embarcaciones y motos náuticas que usa la Administración para comprobar su valor en varios impuestos.",
+   "puntos": [
+    "Sirven de medio de comprobación en Transmisiones Patrimoniales y Actos Jurídicos Documentados, Sucesiones y Donaciones, y el Impuesto Especial sobre Determinados Medios de Transporte.",
+    "Sustituye las tablas de los anexos I a IV de la Orden HAC/1501/2025.",
+    "Mantiene la tabla de porcentajes de depreciación por años de uso.",
+    "Entra en vigor el 1 de enero de 2027."
+   ],
+   "relevancia": "alta"
+  },
+  "boe:BOE-A-2026-27419": {
+   "resumen": "Fija los precios de los cargos del sistema eléctrico para 2027, la parte regulada de la factura de la luz, y otros costes regulados del sistema para ese ejercicio.",
+   "puntos": [
+    "Establece precios por segmento tarifario para los términos de potencia (euros/kW año) y de energía (euros/kWh), incluidos los puntos de recarga de vehículos eléctricos.",
+    "Prevé 949.903.325,21 euros para derechos de cobro pendientes del sistema (anualidad FADE y déficit 2013).",
+    "Fija la compensación de los territorios no peninsulares en 1.070.346,65 miles de euros.",
+    "Entra en vigor el 1 de enero de 2027."
+   ],
+   "relevancia": "alta"
+  },
+  "boe:BOE-A-2026-27420": {
+   "resumen": "Cataluña sustituye en una veintena de leyes terminología obsoleta sobre discapacidad, como «discapacidad psíquica» o «mental», por expresiones como «discapacidad intelectual» y «psicosocial».",
+   "puntos": [
+    "Modifica veinticuatro leyes catalanas, una por capítulo.",
+    "Obliga a que las futuras normas legales o reglamentarias usen un lenguaje respetuoso en materia de discapacidad.",
+    "Entra en vigor al día siguiente de su publicación en el Diari Oficial de la Generalitat."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-27421": {
+   "resumen": "Cataluña define las explotaciones agrarias profesionales directas y las declara destinatarias prioritarias de ayudas públicas y beneficios fiscales, con preferencia añadida para jóvenes y mujeres.",
+   "puntos": [
+    "Exige que el titular sea agricultor profesional, mayor de 18 años y que no haya alcanzado la edad ordinaria de jubilación.",
+    "Las personas jurídicas titulares deben tener como objeto exclusivo la actividad agraria y más del 50 % del capital en manos de agricultores profesionales.",
+    "Prevé una convocatoria anual de ayudas de acompañamiento a futuros agricultores jóvenes.",
+    "Entra en vigor al día siguiente de su publicación en el Diari Oficial de la Generalitat."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-27422": {
+   "resumen": "Madrid modifica su ley de turismo de 1999: amplía derechos y deberes de usuarios y empresas, regula modalidades de alojamiento como viviendas de uso turístico y actualiza el régimen sancionador.",
+   "puntos": [
+    "Recoge por ley las modalidades de alojamiento, incluidas hosterías, viviendas de uso turístico y áreas de acogida de autocaravanas.",
+    "Multas: hasta 3.000 euros (leves), de 3.001 a 30.000 (graves) y de 30.001 a 300.000 (muy graves).",
+    "Exige al Gobierno regional un informe de evaluación a los tres años.",
+    "Entra en vigor a los tres meses de su publicación en el Boletín Oficial de la Comunidad de Madrid."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-27423": {
+   "resumen": "Madrid aprueba una nueva ley de su Abogacía General, que regula el asesoramiento, la representación y la defensa en juicio de la Administración regional, y deroga la Ley 3/1999.",
+   "puntos": [
+    "Se estructura en seis capítulos, con funciones, estructura interna, Cuerpo de Letrados, informes y consultas jurídicas, y actuación ante los tribunales.",
+    "El Abogado General será nombrado por decreto del Consejo de Gobierno, con más de diez años de experiencia profesional.",
+    "Entra en vigor el día siguiente al de su publicación en el Boletín Oficial de la Comunidad de Madrid."
+   ],
+   "relevancia": "baja"
+  }
+ },
+ "dia": {
+  "titular": "Hacienda y Transición Ecológica fijan para 2027 precios de vehículos y cargos eléctricos; Cataluña y Madrid publican leyes.",
+  "puntos": [
+   {
+    "texto": "Hacienda actualiza para 2027 los precios medios de venta de vehículos, motos y embarcaciones que se usan para comprobar su valor en tres impuestos. La orden entra en vigor el 1 de enero de 2027.",
+    "fuentes": [
+     "boe:BOE-A-2026-27418"
+    ]
+   },
+   {
+    "texto": "Transición Ecológica fija los precios de los cargos del sistema eléctrico para 2027, parte regulada de la factura de la luz, también para la recarga de vehículos eléctricos. Entra en vigor el 1 de enero de 2027.",
+    "fuentes": [
+     "boe:BOE-A-2026-27419"
+    ]
+   },
+   {
+    "texto": "Cataluña publica una ley que actualiza la terminología sobre discapacidad en la legislación catalana y otra que da trato preferente en ayudas y fiscalidad a las explotaciones agrarias profesionales directas.",
+    "fuentes": [
+     "boe:BOE-A-2026-27420",
+     "boe:BOE-A-2026-27421"
+    ]
+   },
+   {
+    "texto": "Madrid modifica su ley de ordenación del turismo, con nuevas modalidades de alojamiento y un régimen sancionador actualizado, y aprueba una nueva ley de su Abogacía General.",
+    "fuentes": [
+     "boe:BOE-A-2026-27422",
+     "boe:BOE-A-2026-27423"
+    ]
+   },
+   {
+    "texto": "El BOE publica nombramientos y destinos: tres decretos de la Fiscal General del Estado que nombran delegados de fiscalía, resoluciones de concursos de ministerios y de la Administración de Justicia valenciana, y nombramientos de profesorado universitario.",
+    "fuentes": [
+     "boe:BOE-A-2026-27424",
+     "boe:BOE-A-2026-27425",
+     "boe:BOE-A-2026-27426",
+     "boe:BOE-A-2026-27427",
+     "boe:BOE-A-2026-27428",
+     "boe:BOE-A-2026-27429",
+     "boe:BOE-A-2026-27430",
+     "boe:BOE-A-2026-27431",
+     "boe:BOE-A-2026-27432",
+     "boe:BOE-A-2026-27433",
+     "boe:BOE-A-2026-27434",
+     "boe:BOE-A-2026-27435"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-29",
+ "ids": [
+  "boe:BOE-A-2026-27418",
+  "boe:BOE-A-2026-27419",
+  "boe:BOE-A-2026-27420",
+  "boe:BOE-A-2026-27421",
+  "boe:BOE-A-2026-27422",
+  "boe:BOE-A-2026-27423",
+  "boe:BOE-A-2026-27424",
+  "boe:BOE-A-2026-27425",
+  "boe:BOE-A-2026-27426",
+  "boe:BOE-A-2026-27427",
+  "boe:BOE-A-2026-27428",
+  "boe:BOE-A-2026-27429",
+  "boe:BOE-A-2026-27430",
+  "boe:BOE-A-2026-27431",
+  "boe:BOE-A-2026-27432",
+  "boe:BOE-A-2026-27433",
+  "boe:BOE-A-2026-27434",
+  "boe:BOE-A-2026-27435"
+ ]
+}
