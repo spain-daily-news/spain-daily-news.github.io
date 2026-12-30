@@ -1,0 +1,185 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {
+  "boe:BOE-A-2026-27473": {
+   "resumen": "Se publican los textos enmendados de la Lista de sustancias y métodos prohibidos y del Estándar de Autorizaciones de Uso Terapéutico de la Convención de la UNESCO contra el dopaje en el deporte, aprobados en París el 15 de noviembre de 2026.",
+   "puntos": [
+    "La Lista de Prohibiciones entra en vigor el 1 de enero de 2027.",
+    "Se actualiza cada año bajo los auspicios de la Agencia Mundial Antidopaje; si hay conflicto entre versiones, prevalece la inglesa.",
+    "Afecta a deportistas sometidos a control antidopaje."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-27474": {
+   "resumen": "Hacienda adapta los modelos 232 (operaciones vinculadas) y 237 (gravamen especial de las SOCIMI) a la nueva normativa: el 232 pasa a referirse a «jurisdicciones no cooperativas» y el 237 recoge el gravamen del 25 % sobre beneficios no distribuidos del alquiler de vivienda.",
+   "puntos": [
+    "Entra en vigor el día siguiente a su publicación en el BOE.",
+    "Cambios del modelo 232 aplicables a declaraciones de periodos iniciados desde el 1 de enero de 2026 presentadas desde esa entrada en vigor.",
+    "Quien tuviera abierto el plazo del modelo 237 antes de la entrada en vigor puede presentarlo en los dos meses siguientes.",
+    "El 232 incorpora además la clasificación CNAE-2025."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-27475": {
+   "resumen": "El Ministerio del Interior fija las condiciones para que municipios limítrofes de una misma comunidad autónoma presten servicios comunes de policía local cuando separadamente no tengan recursos suficientes, con autorización previa y convenio.",
+   "puntos": [
+    "Requisitos: municipios limítrofes, con policía local propia, recursos insuficientes acreditados y población conjunta de hasta 40.000 habitantes censados.",
+    "La autorización se resuelve en un máximo de tres meses; sin resolución expresa, se entiende desestimada.",
+    "Deroga la Orden INT/2944/2010 y entra en vigor a los veinte días de su publicación.",
+    "Los convenios vigentes mantienen su vigencia hasta cuatro años desde su firma, sin prórroga."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-27476": {
+   "resumen": "La Dirección General de Política Energética y Minas aprueba los perfiles de consumo y el método de cálculo para liquidar la energía de consumidores eléctricos sin registro horario (puntos de medida tipo 4 y 5) en 2027.",
+   "puntos": [
+    "Se aplican a partir del 1 de enero de 2027.",
+    "Hay perfiles diferenciados según el peaje: 2.0TD, 3.0TD y 3.0TDVE.",
+    "Cabe recurso de alzada ante la Secretaría de Estado de Energía en el plazo de un mes."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-27477": {
+   "resumen": "Se publican los precios sin impuestos de la tarifa de último recurso (TUR) de gas natural, en vigor desde el 1 de enero de 2027, con el coste de la materia prima limitado al 15 % de aumento respecto al vigente desde octubre de 2026.",
+   "puntos": [
+    "TUR.1 (hasta 5.000 kWh/año): término fijo de 3,82 €/mes y variable de 5,792174 cent/kWh.",
+    "TUR.2 (5.000 a 15.000 kWh/año): 8,15 €/mes y 5,582347 cent/kWh.",
+    "Deuda media unitaria acumulada: 2,067700 cent/kWh (4.º trimestre de 2026) y 1,757138 cent/kWh (1.º de 2027).",
+    "Surte efectos el 1 de enero de 2027."
+   ],
+   "relevancia": "alta"
+  },
+  "boe:BOE-A-2026-27478": {
+   "resumen": "El Gobierno aprueba el Programa anual 2027 del Plan Estadístico Nacional 2025-2028, que concreta las operaciones estadísticas oficiales que se desarrollarán ese año.",
+   "puntos": [
+    "Entra en vigor el 2 de enero de 2027.",
+    "Si el Programa anual 2028 no entrara en vigor el 2 de enero de 2028, se prorroga automáticamente el de 2027, adaptado a las dotaciones presupuestarias.",
+    "Incluye líneas como la adopción de la CNAE-2025 y el desarrollo del Padrón online."
+   ],
+   "relevancia": "baja"
+  }
+ },
+ "dia": {
+  "titular": "Nueva tarifa de último recurso del gas desde enero y cambios de Hacienda en los modelos 232 y 237",
+  "puntos": [
+   {
+    "texto": "Se publican los precios sin impuestos de la tarifa de último recurso de gas natural desde el 1 de enero de 2027, con el aumento del coste de la materia prima limitado al 15 %.",
+    "fuentes": [
+     "boe:BOE-A-2026-27477"
+    ]
+   },
+   {
+    "texto": "Hacienda modifica los modelos 232 y 237: el 232 pasa a referirse a «jurisdicciones no cooperativas» y el 237 recoge el gravamen especial del 25 % sobre beneficios no distribuidos de las SOCIMI por alquiler de vivienda. Entra en vigor el día siguiente a su publicación.",
+    "fuentes": [
+     "boe:BOE-A-2026-27474"
+    ]
+   },
+   {
+    "texto": "Interior regula la colaboración entre municipios limítrofes para prestar servicios comunes de policía local, con autorización previa, convenio y un máximo de 40.000 habitantes conjuntos.",
+    "fuentes": [
+     "boe:BOE-A-2026-27475"
+    ]
+   },
+   {
+    "texto": "Se aprueban los perfiles de consumo eléctrico para consumidores sin registro horario en 2027, y la lista antidopaje enmendada, que entra en vigor el 1 de enero de 2027.",
+    "fuentes": [
+     "boe:BOE-A-2026-27476",
+     "boe:BOE-A-2026-27473"
+    ]
+   },
+   {
+    "texto": "El Programa anual 2027 del Plan Estadístico Nacional 2025-2028 entra en vigor el 2 de enero de 2027.",
+    "fuentes": [
+     "boe:BOE-A-2026-27478"
+    ]
+   },
+   {
+    "texto": "Se publican numerosos nombramientos y destinos: personal de la Administración de Justicia en el Estado y varias comunidades autónomas, concursos de traslados del Ministerio Fiscal y nombramientos de profesorado universitario.",
+    "fuentes": [
+     "boe:BOE-A-2026-27479",
+     "boe:BOE-A-2026-27483",
+     "boe:BOE-A-2026-27487",
+     "boe:BOE-A-2026-27525"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-30",
+ "ids": [
+  "boe:BOE-A-2026-27473",
+  "boe:BOE-A-2026-27474",
+  "boe:BOE-A-2026-27475",
+  "boe:BOE-A-2026-27476",
+  "boe:BOE-A-2026-27477",
+  "boe:BOE-A-2026-27478",
+  "boe:BOE-A-2026-27479",
+  "boe:BOE-A-2026-27480",
+  "boe:BOE-A-2026-27481",
+  "boe:BOE-A-2026-27482",
+  "boe:BOE-A-2026-27483",
+  "boe:BOE-A-2026-27484",
+  "boe:BOE-A-2026-27485",
+  "boe:BOE-A-2026-27486",
+  "boe:BOE-A-2026-27487",
+  "boe:BOE-A-2026-27488",
+  "boe:BOE-A-2026-27489",
+  "boe:BOE-A-2026-27490",
+  "boe:BOE-A-2026-27491",
+  "boe:BOE-A-2026-27492",
+  "boe:BOE-A-2026-27493",
+  "boe:BOE-A-2026-27494",
+  "boe:BOE-A-2026-27495",
+  "boe:BOE-A-2026-27496",
+  "boe:BOE-A-2026-27497",
+  "boe:BOE-A-2026-27498",
+  "boe:BOE-A-2026-27499",
+  "boe:BOE-A-2026-27500",
+  "boe:BOE-A-2026-27501",
+  "boe:BOE-A-2026-27502",
+  "boe:BOE-A-2026-27503",
+  "boe:BOE-A-2026-27504",
+  "boe:BOE-A-2026-27505",
+  "boe:BOE-A-2026-27506",
+  "boe:BOE-A-2026-27507",
+  "boe:BOE-A-2026-27508",
+  "boe:BOE-A-2026-27509",
+  "boe:BOE-A-2026-27510",
+  "boe:BOE-A-2026-27511",
+  "boe:BOE-A-2026-27512",
+  "boe:BOE-A-2026-27513",
+  "boe:BOE-A-2026-27514",
+  "boe:BOE-A-2026-27515",
+  "boe:BOE-A-2026-27516",
+  "boe:BOE-A-2026-27517",
+  "boe:BOE-A-2026-27518",
+  "boe:BOE-A-2026-27519",
+  "boe:BOE-A-2026-27520",
+  "boe:BOE-A-2026-27521",
+  "boe:BOE-A-2026-27522",
+  "boe:BOE-A-2026-27523",
+  "boe:BOE-A-2026-27524",
+  "boe:BOE-A-2026-27525",
+  "boe:BOE-A-2026-27526",
+  "boe:BOE-A-2026-27527",
+  "boe:BOE-A-2026-27528",
+  "boe:BOE-A-2026-27529",
+  "boe:BOE-A-2026-27530",
+  "boe:BOE-A-2026-27531",
+  "boe:BOE-A-2026-27532",
+  "boe:BOE-A-2026-27533",
+  "boe:BOE-A-2026-27534",
+  "boe:BOE-A-2026-27535",
+  "boe:BOE-A-2026-27536",
+  "boe:BOE-A-2026-27537",
+  "boe:BOE-A-2026-27538",
+  "boe:BOE-A-2026-27539",
+  "boe:BOE-A-2026-27540",
+  "boe:BOE-A-2026-27541",
+  "boe:BOE-A-2026-27542",
+  "boe:BOE-A-2026-27543",
+  "boe:BOE-A-2026-27544",
+  "boe:BOE-A-2026-27545",
+  "boe:BOE-A-2026-27546",
+  "boe:BOE-A-2026-27547"
+ ]
+}
