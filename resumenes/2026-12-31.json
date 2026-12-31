@@ -1,0 +1,162 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {
+  "boe:BOE-A-2026-27597": {
+   "resumen": "España y Francia prorrogan dos años el convenio de explotación y mantenimiento de la línea de alta velocidad Figueres-Perpiñán y fijan el nuevo tope de financiación para 2026-2028.",
+   "puntos": [
+    "Importe máximo acumulado del convenio: 47.528.000 euros, a partes iguales (23.764.000 euros cada Estado).",
+    "Desglose provisional por Estado: 3.165.500 euros en 2026, 5.152.500 en 2027 y 4.840.000 en 2028.",
+    "La gestiona la sociedad Línea Figueras Perpignan, SA.",
+    "Entró en vigor el 3 de diciembre de 2026, fecha de la última firma."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-27598": {
+   "resumen": "Una orden aplica al puerto de Ceuta el régimen de protección portuaria del Real Decreto 1617/2007 para los buques de pasaje de clase B en tráfico nacional, dando continuidad a la protección tras el periodo transitorio.",
+   "puntos": [
+    "Se basa en un análisis de riesgos del Ministerio del Interior.",
+    "La Autoridad Portuaria de Ceuta debe incluir estos tráficos en las evaluaciones y planes de protección.",
+    "Las evaluaciones, planes y declaraciones de cumplimiento válidos se mantienen mientras cubran estos tráficos.",
+    "Entra en vigor el día siguiente al de su publicación en el BOE."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-27599": {
+   "resumen": "Un real decreto regula la concesión directa de 55.573.365 euros del SEPE a ayuntamientos de Andalucía y Extremadura afectados por fenómenos meteorológicos adversos, para contratar a personas desempleadas en tareas de reconstrucción.",
+   "puntos": [
+    "Complementa el Real Decreto 608/2026, que movilizó 50 millones de euros, para cubrir todos los municipios determinados.",
+    "Cada municipio tiene una cuantía máxima en el anexo I, con un mínimo de 11.124 euros por corporación local.",
+    "Las solicitudes se presentan en un mes desde el día siguiente a la entrada en vigor, por vía electrónica.",
+    "Cubre costes salariales y cuota empresarial a la Seguridad Social; se anticipa el 100 % de la subvención."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-27600": {
+   "resumen": "El Tribunal Supremo estima en parte el recurso de Iberenergía contra el 7.º Plan General de Residuos Radiactivos y anula dos aspectos del plan; rechaza el resto de pretensiones.",
+   "puntos": [
+    "Se anula la posibilidad de actualizar la tasa de descuento por resolución de la Secretaría de Estado de Energía.",
+    "Se anulan los costes estimados de carga de contenedores; el Gobierno debe recalcularlos con base técnica y económica acreditada.",
+    "No hay condena en costas."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-27601": {
+   "resumen": "Navarra aprueba una ley foral de industria y fomento empresarial que regula la planificación industrial, la simplificación administrativa, el fomento empresarial, la transición digital y ecológica, la innovación y la financiación.",
+   "puntos": [
+    "Crea una ventanilla única empresarial y regula proyectos de inversión de interés foral y de interés estratégico.",
+    "Prevé una Mesa de colaboración público-privada para la estrategia industrial.",
+    "Modifica la Ley Foral 4/2022 de Cambio Climático y el Decreto-ley Foral 4/2021 sobre fondos europeos."
+   ],
+   "relevancia": "media"
+  },
+  "boe:BOE-A-2026-27602": {
+   "resumen": "Navarra modifica la Ley Foral del Patrimonio para que la excepción del artículo 37.3.e) hable de «inmuebles» en polígonos industriales y no solo de parcelas y suelo.",
+   "puntos": [
+    "Afecta a inmuebles en polígonos industriales o implantaciones singulares promovidas por el Gobierno de Navarra.",
+    "Entra en vigor al día siguiente de su publicación en el Boletín Oficial de Navarra."
+   ],
+   "relevancia": "baja"
+  },
+  "boe:BOE-A-2026-27603": {
+   "resumen": "Navarra aprueba una nueva ley foral de reconocimiento y reparación de las víctimas del terrorismo, que amplía las indemnizaciones a todas las víctimas y regula ayudas, asistencia y memoria.",
+   "puntos": [
+    "Se aplica a hechos ocurridos desde el 1 de enero de 1960, salvo lo relativo a daños materiales.",
+    "Para acogerse, la Administración General del Estado debe haber reconocido antes a la persona su condición de víctima.",
+    "Plazo de solicitud: dos años desde ese reconocimiento estatal.",
+    "Incluye indemnizaciones por fallecimiento, daños físicos o psíquicos, secuestro y dependencia, además de asistencia sanitaria y psicológica, ayudas de vivienda, becas y empleo."
+   ],
+   "relevancia": "alta"
+  }
+ },
+ "dia": {
+  "titular": "Ayudas de 55,6 millones para reconstruir municipios andaluces y extremeños; nueva ley navarra de víctimas",
+  "puntos": [
+   {
+    "texto": "Un real decreto destina 55.573.365 euros del SEPE a corporaciones locales de Andalucía y Extremadura afectadas por fenómenos meteorológicos adversos, para contratar a personas desempleadas en obras y servicios de reconstrucción.",
+    "fuentes": [
+     "boe:BOE-A-2026-27599"
+    ]
+   },
+   {
+    "texto": "Navarra publica tres leyes forales: una nueva ley de reconocimiento y reparación de las víctimas del terrorismo, una ley de industria y fomento empresarial y una modificación menor de la Ley Foral del Patrimonio.",
+    "fuentes": [
+     "boe:BOE-A-2026-27603",
+     "boe:BOE-A-2026-27601",
+     "boe:BOE-A-2026-27602"
+    ]
+   },
+   {
+    "texto": "El Tribunal Supremo anula dos aspectos del 7.º Plan General de Residuos Radiactivos (la actualización de la tasa de descuento por resolución y los costes de carga de contenedores) y obliga al Gobierno a recalcular estos últimos.",
+    "fuentes": [
+     "boe:BOE-A-2026-27600"
+    ]
+   },
+   {
+    "texto": "Una orden aplica el régimen de protección portuaria al puerto de Ceuta para buques de pasaje de clase B en tráfico nacional, y España y Francia prorrogan dos años el convenio de la línea ferroviaria Figueres-Perpiñán.",
+    "fuentes": [
+     "boe:BOE-A-2026-27598",
+     "boe:BOE-A-2026-27597"
+    ]
+   },
+   {
+    "texto": "El BOE incluye nombramientos y destinos de personal funcionario, de universidades (profesorado titular y catedráticos) y de la carrera fiscal, además de una jubilación de una magistrada.",
+    "fuentes": [
+     "boe:BOE-A-2026-27604",
+     "boe:BOE-A-2026-27605",
+     "boe:BOE-A-2026-27606",
+     "boe:BOE-A-2026-27607",
+     "boe:BOE-A-2026-27608",
+     "boe:BOE-A-2026-27609",
+     "boe:BOE-A-2026-27610",
+     "boe:BOE-A-2026-27611",
+     "boe:BOE-A-2026-27612",
+     "boe:BOE-A-2026-27613",
+     "boe:BOE-A-2026-27614",
+     "boe:BOE-A-2026-27615",
+     "boe:BOE-A-2026-27616",
+     "boe:BOE-A-2026-27617",
+     "boe:BOE-A-2026-27618",
+     "boe:BOE-A-2026-27619",
+     "boe:BOE-A-2026-27620",
+     "boe:BOE-A-2026-27621",
+     "boe:BOE-A-2026-27622",
+     "boe:BOE-A-2026-27623",
+     "boe:BOE-A-2026-27624",
+     "boe:BOE-A-2026-27625"
+    ]
+   }
+  ]
+ },
+ "fecha": "2026-12-31",
+ "ids": [
+  "boe:BOE-A-2026-27597",
+  "boe:BOE-A-2026-27598",
+  "boe:BOE-A-2026-27599",
+  "boe:BOE-A-2026-27600",
+  "boe:BOE-A-2026-27601",
+  "boe:BOE-A-2026-27602",
+  "boe:BOE-A-2026-27603",
+  "boe:BOE-A-2026-27604",
+  "boe:BOE-A-2026-27605",
+  "boe:BOE-A-2026-27606",
+  "boe:BOE-A-2026-27607",
+  "boe:BOE-A-2026-27608",
+  "boe:BOE-A-2026-27609",
+  "boe:BOE-A-2026-27610",
+  "boe:BOE-A-2026-27611",
+  "boe:BOE-A-2026-27612",
+  "boe:BOE-A-2026-27613",
+  "boe:BOE-A-2026-27614",
+  "boe:BOE-A-2026-27615",
+  "boe:BOE-A-2026-27616",
+  "boe:BOE-A-2026-27617",
+  "boe:BOE-A-2026-27618",
+  "boe:BOE-A-2026-27619",
+  "boe:BOE-A-2026-27620",
+  "boe:BOE-A-2026-27621",
+  "boe:BOE-A-2026-27622",
+  "boe:BOE-A-2026-27623",
+  "boe:BOE-A-2026-27624",
+  "boe:BOE-A-2026-27625"
+ ]
+}
