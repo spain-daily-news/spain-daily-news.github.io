@@ -1,0 +1,73 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {},
+ "dia": {
+  "titular": "El BOE del 1 de enero solo publica nombramientos, ceses y jubilaciones",
+  "puntos": [
+   {
+    "texto": "El Consejo General del Poder Judicial declara la jubilación voluntaria del magistrado Luis Miguel Rodríguez Fernández y la jubilación voluntaria anticipada de la magistrada Cristina Fernández Gil.",
+    "fuentes": [
+     "boe:BOE-A-2027-4",
+     "boe:BOE-A-2027-5"
+    ]
+   },
+   {
+    "texto": "Se resuelven convocatorias de libre designación en los ministerios de Agricultura, Política Territorial, Transición Ecológica, Cultura (Instituto Nacional de las Artes Escénicas y de la Música), Economía y Transformación Digital.",
+    "fuentes": [
+     "boe:BOE-A-2027-6",
+     "boe:BOE-A-2027-8",
+     "boe:BOE-A-2027-9",
+     "boe:BOE-A-2027-10",
+     "boe:BOE-A-2027-11",
+     "boe:BOE-A-2027-13"
+    ]
+   },
+   {
+    "texto": "Cese de Pere Parramón Rubio como subdelegado del Gobierno en Girona, según resolución de la Delegación del Gobierno en Cataluña.",
+    "fuentes": [
+     "boe:BOE-A-2027-7"
+    ]
+   },
+   {
+    "texto": "Las universidades de Murcia, País Vasco, Alcalá y Granada nombran catedráticos y profesorado titular de universidad.",
+    "fuentes": [
+     "boe:BOE-A-2027-14",
+     "boe:BOE-A-2027-15",
+     "boe:BOE-A-2027-16",
+     "boe:BOE-A-2027-17",
+     "boe:BOE-A-2027-18",
+     "boe:BOE-A-2027-19",
+     "boe:BOE-A-2027-20",
+     "boe:BOE-A-2027-21"
+    ]
+   },
+   {
+    "texto": "El Instituto Nacional de Gestión Sanitaria corrige errores en la resolución que nombra personal estatutario fijo de la categoría de médico/a de emergencias.",
+    "fuentes": [
+     "boe:BOE-A-2027-12"
+    ]
+   }
+  ]
+ },
+ "fecha": "2027-01-01",
+ "ids": [
+  "boe:BOE-A-2027-10",
+  "boe:BOE-A-2027-11",
+  "boe:BOE-A-2027-12",
+  "boe:BOE-A-2027-13",
+  "boe:BOE-A-2027-14",
+  "boe:BOE-A-2027-15",
+  "boe:BOE-A-2027-16",
+  "boe:BOE-A-2027-17",
+  "boe:BOE-A-2027-18",
+  "boe:BOE-A-2027-19",
+  "boe:BOE-A-2027-20",
+  "boe:BOE-A-2027-21",
+  "boe:BOE-A-2027-4",
+  "boe:BOE-A-2027-5",
+  "boe:BOE-A-2027-6",
+  "boe:BOE-A-2027-7",
+  "boe:BOE-A-2027-8",
+  "boe:BOE-A-2027-9"
+ ]
+}
