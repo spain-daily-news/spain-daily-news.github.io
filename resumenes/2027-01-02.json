@@ -1,0 +1,35 @@
+{
+ "modelo": "claude-sonnet-5-5",
+ "items": {},
+ "dia": {
+  "titular": "El BOE del 2 de enero publica solo nombramientos y destinos, sin normas nuevas.",
+  "puntos": [
+   {
+    "texto": "El Consejo General del Poder Judicial declara la jubilación voluntaria de un magistrado, según un acuerdo de su Comisión Permanente del 8 de septiembre de 2026.",
+    "fuentes": [
+     "boe:BOE-A-2027-91"
+    ]
+   },
+   {
+    "texto": "El Ministerio para la Transformación Digital y de la Función Pública resuelve una convocatoria de libre designación para cubrir destinos.",
+    "fuentes": [
+     "boe:BOE-A-2027-92"
+    ]
+   },
+   {
+    "texto": "La Universidad de Murcia nombra a un Profesor Titular de Universidad y a varias Catedráticas de Universidad.",
+    "fuentes": [
+     "boe:BOE-A-2027-93",
+     "boe:BOE-A-2027-94"
+    ]
+   }
+  ]
+ },
+ "fecha": "2027-01-02",
+ "ids": [
+  "boe:BOE-A-2027-91",
+  "boe:BOE-A-2027-92",
+  "boe:BOE-A-2027-93",
+  "boe:BOE-A-2027-94"
+ ]
+}
